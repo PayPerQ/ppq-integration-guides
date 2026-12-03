@@ -20,7 +20,7 @@ n8n can be self-hosted, which is the route this guide follows, or used as n8n Cl
 
 ### 1. Prerequisites
 
-- A PayPerQ account and API key. Your key is shown at [ppq.ai/api-docs](https://ppq.ai/api-docs).
+- A PayPerQ account and API key. Copy the key from **Your API key** in the [API workspace](https://ppq.ai/chat?workspace=api&apiPage=overview) of the PayPerQ app.
 - Docker with the `docker compose` v2 plugin installed and running. n8n's one-line setup requires the `docker compose` v2 plugin and checks that the Docker daemon is running.
 
 > **Note:** on [n8n Cloud](https://n8n.io/pricing/) you don't need Docker. Skip to step 4 and open `/workflow/new` on your n8n Cloud address instead of `http://localhost:5678`.
@@ -102,7 +102,7 @@ The setup is complete: n8n sends prompts to PayPerQ through the Custom Endpoint 
 
 ### Troubleshooting
 
-**"Authorization failed - please check your credentials" and "Invalid API key" when you send a prompt.** What happened: PayPerQ rejected the key n8n sent. Likely cause: the key was pasted with a missing character or belongs to a revoked key. Fix: open the node, click the pencil next to **Credential**, paste the key from [ppq.ai/api-docs](https://ppq.ai/api-docs) into **API Key** and save.
+**"Authorization failed - please check your credentials" and "Invalid API key" when you send a prompt.** What happened: PayPerQ rejected the key n8n sent. Likely cause: the key was pasted with a missing character or belongs to a revoked key. Fix: open the node, click the pencil next to **Credential**, paste the key from the [API workspace](https://ppq.ai/chat?workspace=api&apiPage=overview) into **API Key** and save.
 
 **"Bad request - please check your parameters" and "… is not a valid model ID".** What happened: PayPerQ does not know the ID in the **Model** field. Fix: copy the exact `id` from [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), including the part before the slash.
 
