@@ -23,6 +23,8 @@ n8n can be self-hosted, which is the route this guide follows, or used as n8n Cl
 - A PayPerQ account and API key. Your key is shown at [ppq.ai/api-docs](https://ppq.ai/api-docs).
 - Docker with the `docker compose` v2 plugin installed and running. n8n's one-line setup requires the `docker compose` v2 plugin and checks that the Docker daemon is running.
 
+> **Note:** on [n8n Cloud](https://n8n.io/pricing/) you don't need Docker. Skip to step 4 and open `/workflow/new` on your n8n Cloud address instead of `http://localhost:5678`.
+
 ### 2. Install and start n8n
 
 Run this command in a terminal:
@@ -68,7 +70,7 @@ In the **Custom Endpoint Chat Model** window, click **Connect to Custom Model En
 2. **Authentication.** Leave **Bearer Token**.
 3. **API Key.** Paste **`<your PayPerQ API key>`**. The field is masked.
    ![Credential dialog with Base URL and masked API key](/blog-images/using-n8n-with-payperq/16-credential-filled.png)
-4. **Save.** Click **Save**, then close the dialog. The node's **Credential** field now shows **Custom Model Endpoint account**.
+4. **Save.** Click **Save**, then close the dialog. The node's **Credential** field now shows **Custom Model Endpoint account**. n8n does not test this credential when you save it; a wrong key shows up when you send the test prompt in step 7.
 
 > **Note:** n8n's documentation says to set the Base URL to "the root your gateway serves the OpenAI API from, including any version segment", which is why the URL ends in `/v1`.
 
@@ -96,13 +98,13 @@ Close the node window and save the workflow with Ctrl+S.
 
 ![Chat panel answering OK, with the three nodes marked successful](/blog-images/using-n8n-with-payperq/28-chat-answer.png)
 
-The setup is complete: n8n sends prompts to PayPerQ through the Custom Endpoint Chat Model. To use another model, change the **Model** field. Check what each request cost at [ppq.ai/account-activity](https://ppq.ai/account-activity).
+The setup is complete: n8n sends prompts to PayPerQ through the Custom Endpoint Chat Model. To use another model, change the **Model** field. To give an **AI Agent** a PayPerQ model, click the **+** under the agent's **Chat Model** connector, add a **Custom Endpoint Chat Model** and pick the same credential. Check what each request cost at [ppq.ai/account-activity](https://ppq.ai/account-activity).
 
 ### Troubleshooting
 
-**`401 Invalid API key` when you send a prompt.** What happened: PayPerQ rejected the key n8n sent. Likely cause: the key was pasted with a missing character or belongs to a revoked key. Fix: open the node, click the pencil next to **Credential**, paste the key from [ppq.ai/api-docs](https://ppq.ai/api-docs) into **API Key** and save.
+**"Authorization failed - please check your credentials" and "Invalid API key" when you send a prompt.** What happened: PayPerQ rejected the key n8n sent. Likely cause: the key was pasted with a missing character or belongs to a revoked key. Fix: open the node, click the pencil next to **Credential**, paste the key from [ppq.ai/api-docs](https://ppq.ai/api-docs) into **API Key** and save.
 
-**A `404` error from the model.** What happened: n8n's credential docs list a 404 as usually caused by a Base URL without the version segment. Fix: make sure **Base URL** is `https://api.ppq.ai/v1`.
+**"Bad request - please check your parameters" and "… is not a valid model ID".** What happened: PayPerQ does not know the ID in the **Model** field. Fix: copy the exact `id` from [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), including the part before the slash.
 
 **`The credential has no usable Base URL`.** What happened: n8n's docs list this when the Base URL is empty or not a valid HTTP/HTTPS URL. Fix: enter `https://api.ppq.ai/v1` in the credential.
 
