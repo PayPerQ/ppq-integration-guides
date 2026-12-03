@@ -2,6 +2,20 @@
   "version": 1,
   "guides": [
     {
+      "slug": "using-n8n-with-payperq",
+      "title": "Using n8n with PayPerQ",
+      "date": "2026-12-03",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-n8n-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-n8n-with-payperq/cover.jpg",
+      "intro": "Run n8n's AI workflows on pay-per-use PayPerQ models instead of a subscription, by pointing n8n's Custom Endpoint Chat Model at the PayPerQ API.",
+      "description": "",
+      "path": "guides/using-n8n-with-payperq.md"
+    },
+    {
       "slug": "using-daily-stock-analysis-with-payperq",
       "title": "Using Daily Stock Analysis with PayPerQ",
       "date": "2026-11-17",
