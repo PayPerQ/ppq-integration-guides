@@ -4,6 +4,7 @@
 //   node scripts/check.mjs --write  check guides and rewrite index.json
 // No dependencies on purpose: contributors only need Node 18+.
 import fs from 'node:fs';
+import { readEditions } from './editions.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -64,6 +65,12 @@ function proseOnly(body) {
   return body.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '');
 }
 
+function checkProse(text, body, err) {
+  const prose = proseOnly(body);
+  if (/<[a-zA-Z!/][^>]*>/.test(prose)) err('raw HTML is not rendered on ppq.ai; use Markdown (wrap examples in backticks)');
+  for (const re of FORBIDDEN) if (re.test(text)) err(`contains a forbidden word (${re.source})`);
+}
+
 const errors = [];
 const index = [];
 const files = fs.readdirSync(guidesDir).filter((f) => f.endsWith('.md')).sort();
@@ -97,11 +104,19 @@ for (const file of files) {
     else if (!fs.existsSync(path.join(root, img))) err(`image "${img}" not found in the repo`);
   }
 
-  const prose = proseOnly(body);
-  if (/<[a-zA-Z!/][^>]*>/.test(prose)) err('raw HTML is not rendered on ppq.ai; use Markdown (wrap examples in backticks)');
-  for (const re of FORBIDDEN) if (re.test(text)) err(`contains a forbidden word (${re.source})`);
+  checkProse(text, body, err);
+
+  let editions;
+  try {
+    if (data.slug === file.slice(0, -3) && SLUG.test(data.slug)) {
+      editions = readEditions(root, data.slug, text, body, checkProse);
+    }
+  } catch (error) {
+    err(error.message);
+  }
 
   index.push({
+    ...(editions ? { editions, hasInlineOverview: /^#{1,6}\s+What is PayPerQ\b/im.test(body) } : {}),
     slug: data.slug,
     title: data.title,
     date: data.date,

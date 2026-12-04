@@ -48,3 +48,9 @@ node scripts/check.mjs --write
 ```
 
 This validates every guide and updates `index.json`. Commit the updated `index.json` with your change. Requires Node 18+, no install step.
+
+## Translated guides
+
+The guide agent includes German, Spanish, French, Italian, Brazilian Portuguese and Turkish in the same pull request as the English guide. Read each edition in `translations/<slug>/<locale>.md`. Review the translated titles, summaries and tags in the adjacent `metadata.json`. Share screenshots with the English guide and preserve code, commands and link destinations. The site appends the localized PayPerQ overview.
+
+After updating a guide that has editions, update its translations against the final English file. Set `sourceHash` in the metadata to the SHA-256 of the English file, then run `node scripts/check.mjs --write` and commit the rebuilt index. Guides without editions keep their existing publishing process.
