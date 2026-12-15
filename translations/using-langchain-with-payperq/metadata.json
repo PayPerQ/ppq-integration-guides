@@ -1,0 +1,82 @@
+{
+  "sourceHash": "ddc8eb56afd891396e7f583fa87c96b1080f8eac159ca919d04191125308cb61",
+  "editions": {
+    "de": {
+      "title": "LangChain mit PayPerQ verwenden",
+      "intro": "Führe LangChain-Chains und -Agenten über PayPerQ aus, indem du das OpenAI-Chatmodell auf die PayPerQ-API verweist. Du zahlst pro Anfrage und nutzt einen einzigen Schlüssel für alle Modelle.",
+      "tags": [
+        "Drittanbieter-Integrationen"
+      ]
+    },
+    "es": {
+      "title": "Usar LangChain con PayPerQ",
+      "intro": "Ejecuta cadenas y agentes de LangChain en PayPerQ apuntando su modelo de chat de OpenAI a la API de PayPerQ: pagas por solicitud y usas una sola clave para todos los modelos.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser LangChain avec PayPerQ",
+      "intro": "Exécutez des chaînes et des agents LangChain sur PayPerQ en pointant son modèle de chat OpenAI vers l'API PayPerQ : vous payez à la requête, avec une seule clé pour tous les modèles.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare LangChain con PayPerQ",
+      "intro": "Esegui catene e agenti LangChain su PayPerQ puntando il suo modello di chat OpenAI all'API di PayPerQ, pagando a richiesta con un'unica chiave per tutti i modelli.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando o LangChain com o PayPerQ",
+      "intro": "Execute chains e agentes do LangChain no PayPerQ apontando o modelo de chat da OpenAI para a API do PayPerQ, pagando por requisição e usando uma única chave para todos os modelos.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "LangChain'i PayPerQ ile Kullanma",
+      "intro": "LangChain'in OpenAI sohbet modelini PayPerQ API'sine yönlendirerek LangChain zincirlerini ve ajanlarını PayPerQ üzerinde çalıştırın; istek başına ödeme yapın ve tüm modeller için tek bir anahtar kullanın.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 PayPerQ 上使用 LangChain",
+      "intro": "将 LangChain 的 OpenAI 聊天模型指向 PayPerQ API,即可在 PayPerQ 上运行 LangChain 的链(chain)和智能体(agent):按请求付费,一个密钥即可使用所有模型。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ에서 LangChain 사용하기",
+      "intro": "LangChain의 OpenAI 채팅 모델이 PayPerQ API를 가리키도록 설정하면, 요청마다 비용을 지불하면서 하나의 키로 모든 모델을 쓰는 LangChain 체인과 에이전트를 실행할 수 있습니다.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование LangChain с PayPerQ",
+      "intro": "Запускайте цепочки и агентов LangChain на PayPerQ: направьте его чат-модель OpenAI на API PayPerQ и платите за каждый запрос, используя один ключ для всех моделей.",
+      "tags": [
+        "Интеграции со сторонними сервисами"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ LangChain का उपयोग",
+      "intro": "LangChain के OpenAI चैट मॉडल को PayPerQ API की ओर इंगित करके PayPerQ पर LangChain चेन और एजेंट चलाएँ। हर अनुरोध के हिसाब से भुगतान करें और सभी मॉडलों के लिए एक ही कुंजी का उपयोग करें।",
+      "tags": [
+        "थर्ड-पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "PayPerQでLangChainを使う",
+      "intro": "LangChainのOpenAIチャットモデルの接続先をPayPerQ APIに向けるだけで、LangChainのチェーンやエージェントをPayPerQ上で実行できます。1つのキーですべてのモデルを利用でき、料金はリクエストごとの従量課金です。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}

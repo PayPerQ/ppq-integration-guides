@@ -2,6 +2,426 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "Das Anthropic SDK mit PayPerQ verwenden",
+          "intro": "Richten Sie das offizielle Python- oder TypeScript-SDK von Anthropic mit zwei Einstellungen auf PayPerQ aus und bezahlen Sie Claude-Modelle pro Anfrage, ganz ohne Abonnement.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "71b5377d8d2955d95b172db4fbff955fa3a3ab92c4d111c3a0699b717f849218"
+        },
+        "es": {
+          "title": "Usar el SDK de Anthropic con PayPerQ",
+          "intro": "Apunta el SDK oficial de Anthropic para Python o TypeScript a PayPerQ con dos ajustes y paga por solicitud por los modelos Claude, sin suscripción.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "b028fb19d80567c097315a4dc86830a68ef6bbb48fe01f973c626762720f50ce"
+        },
+        "fr": {
+          "title": "Utiliser le SDK Anthropic avec PayPerQ",
+          "intro": "Pointez le SDK officiel Anthropic (Python ou TypeScript) vers PayPerQ avec deux paramètres et payez à la requête les modèles Claude, sans abonnement.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "f02bc1ba3bc866f436ece31feeb9b8ff3d1d07f15ec2840ec3f10d585867cb49"
+        },
+        "it": {
+          "title": "Usare l'SDK di Anthropic con PayPerQ",
+          "intro": "Punta l'SDK ufficiale di Anthropic per Python o TypeScript su PayPerQ con due sole impostazioni e paga a richiesta per i modelli Claude, senza abbonamento.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "9da3843291397fac24aca22af3db524f2fc70c1ff38b8fa43ea6c078d2934eb5"
+        },
+        "pt": {
+          "title": "Usando o SDK da Anthropic com o PayPerQ",
+          "intro": "Aponte o SDK oficial da Anthropic em Python ou TypeScript para o PayPerQ com duas configurações e pague por requisição pelos modelos Claude, sem assinatura.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "fefebfa3e42a566c1fa728c91484e14f80ab5398bcc28dcfb1562d0eda8ac4b5"
+        },
+        "tr": {
+          "title": "Anthropic SDK'yı PayPerQ ile Kullanma",
+          "intro": "Anthropic'in resmi Python veya TypeScript SDK'sını iki ayarla PayPerQ'ya yönlendirin ve abonelik olmadan, istek başına ödeyerek Claude modellerini kullanın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "65be1c3f67a24dbb34dce1c2cd71494e2c228972262b8201e5155f37dc23af0a"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Anthropic SDK",
+          "intro": "只需两项设置，即可让 Anthropic 官方的 Python 或 TypeScript SDK 指向 PayPerQ，按请求付费使用 Claude 模型，无需订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "35648cb72d51a291173a7c7266ee02c7e701016c29979b9ab06d756eccd53a7a"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Anthropic SDK 사용하기",
+          "intro": "Anthropic의 공식 Python 또는 TypeScript SDK에 설정 두 가지만 지정하면 구독 없이 요청당 비용만 내고 PayPerQ에서 Claude 모델을 사용할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "7c69af929a7fcd8f4712fc06ebda8e514b7720cc4367bf6b19b37a0bf5745143"
+        },
+        "ru": {
+          "title": "Использование Anthropic SDK с PayPerQ",
+          "intro": "Направьте официальный Python- или TypeScript-SDK от Anthropic на PayPerQ, изменив две настройки, и платите за каждый запрос к моделям Claude без подписки.",
+          "tags": [
+            "Интеграции со сторонними сервисами"
+          ],
+          "bodyHash": "5c12a488b71056d2700b978cdb1a963880af06b674597ebfddd271183032e423"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Anthropic SDK का उपयोग करना",
+          "intro": "Anthropic के आधिकारिक Python या TypeScript SDK को सिर्फ़ दो सेटिंग्स के साथ PayPerQ की ओर पॉइंट करें और बिना किसी सब्सक्रिप्शन के Claude मॉडल्स के लिए प्रति अनुरोध भुगतान करें।",
+          "tags": [
+            "थर्ड पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "8407a4a044b9ab1cf106b48e8acdd5b20da24976adad01d1fdcd6417d2abfcdd"
+        },
+        "ja": {
+          "title": "PayPerQ で Anthropic SDK を使う",
+          "intro": "Anthropic 公式の Python または TypeScript SDK を、2 つの設定だけで PayPerQ に向ければ、サブスクリプション不要でリクエストごとの支払いで Claude モデルを利用できます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "40bf96148fe5bd89e7d2edda77b5a3842801a42e79020efc284877c5db6df652"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-anthropic-sdk-with-payperq",
+      "title": "Using the Anthropic SDK with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-anthropic-sdk-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-anthropic-sdk-with-payperq/cover.jpg",
+      "intro": "Point Anthropic's official Python or TypeScript SDK at PayPerQ with two settings and pay per request for Claude models, with no subscription.",
+      "description": "",
+      "path": "guides/using-anthropic-sdk-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Go mit PayPerQ verwenden",
+          "intro": "Rufen Sie PayPerQ aus einem Go-Programm auf, entweder mit der Standardbibliothek oder mit dem OpenAI-Go-SDK, und bezahlen Sie Claude, GPT und offene Modelle pro Anfrage – mit nur einem Schlüssel.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "1701811dc0633c8427d63e8d29b8087cae44d49bd749acca156ad27c21f7ed83"
+        },
+        "es": {
+          "title": "Usar Go con PayPerQ",
+          "intro": "Llama a PayPerQ desde un programa en Go con la biblioteca estándar o con el SDK de OpenAI para Go, y paga por cada solicitud a Claude, GPT y modelos abiertos con una sola clave.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "85443b7d97ed5187bf089f0f81c8770f6247d9fce4424f84ea2733d66f285443"
+        },
+        "fr": {
+          "title": "Utiliser Go avec PayPerQ",
+          "intro": "Appelez PayPerQ depuis un programme Go avec la bibliothèque standard ou le SDK Go d'OpenAI, et payez à la requête pour Claude, GPT et les modèles ouverts avec une seule clé.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dfaf0dd326cc193080a99a459217901e026bfcf180244bf0e0239a52a4e3b9e5"
+        },
+        "it": {
+          "title": "Usare Go con PayPerQ",
+          "intro": "Chiama PayPerQ da un programma Go con la libreria standard o con l'SDK Go di OpenAI e paga a richiesta per Claude, GPT e i modelli open con una sola chiave.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "11e1fd36b7b62b34fa4738fdf22cd6f5af6caca67da5f2744b9c3e6abc0f5768"
+        },
+        "pt": {
+          "title": "Usando Go com a PayPerQ",
+          "intro": "Chame a PayPerQ a partir de um programa em Go com a biblioteca padrão ou com o SDK Go da OpenAI e pague por requisição por Claude, GPT e modelos abertos com uma única chave.",
+          "tags": [
+            "Integrações de Terceiros"
+          ],
+          "bodyHash": "876e1aeab6e1d823990d01137eff2b4ebd93a1438ab8ff898c3085cee96c5c77"
+        },
+        "tr": {
+          "title": "PayPerQ ile Go Kullanımı",
+          "intro": "Standart kütüphane veya OpenAI Go SDK'sı ile bir Go programından PayPerQ'yu çağırın ve tek bir anahtarla Claude, GPT ve açık modeller için istek başına ödeme yapın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "693a0ca37e2807575ce254a2ad31bb899a66af42d89d6b3bc226dcbe64d027c8"
+        },
+        "zh": {
+          "title": "在 Go 中使用 PayPerQ",
+          "intro": "使用标准库或 OpenAI Go SDK,从 Go 程序调用 PayPerQ,只需一个密钥即可按请求付费使用 Claude、GPT 和开源模型。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "a35b8615f72bee7c87a7c3b6158135b0388447be0021c21548ad09764cef8e14"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Go 사용하기",
+          "intro": "표준 라이브러리 또는 OpenAI Go SDK로 Go 프로그램에서 PayPerQ를 호출하고, 키 하나로 Claude, GPT, 오픈 모델을 요청당 결제 방식으로 사용해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "662db22f2f41432b9cec8889c6cdb2c499a30a2593f2817364d111ba15b2c243"
+        },
+        "ru": {
+          "title": "Использование Go с PayPerQ",
+          "intro": "Вызывайте PayPerQ из программы на Go через стандартную библиотеку или OpenAI Go SDK и платите за каждый запрос к Claude, GPT и открытым моделям, используя один ключ.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "401c4682fd52849348bbedfde1ca0f24dadabbc94df5dbaf655acc1218b75d97"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Go का उपयोग करें",
+          "intro": "अपने Go प्रोग्राम से स्टैंडर्ड लाइब्रेरी या OpenAI Go SDK के ज़रिए PayPerQ को कॉल करें, और एक ही कुंजी से Claude, GPT और ओपन मॉडल के लिए हर अनुरोध के हिसाब से भुगतान करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "e86f11fdd2119358a83479516866f780616678f094a7eda5cde7839eb8973b22"
+        },
+        "ja": {
+          "title": "PayPerQ で Go を使う",
+          "intro": "標準ライブラリまたは OpenAI Go SDK を使って Go プログラムから PayPerQ を呼び出し、1 つのキーで Claude、GPT、オープンモデルをリクエストごとの従量課金で利用できます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "fb01f6a4592f3193f86985e7fb8b893f0ff8f615122f4047d6503683f0296ff7"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-go-with-payperq",
+      "title": "Using Go with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-go-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-go-with-payperq/cover.jpg",
+      "intro": "Call PayPerQ from a Go program with the standard library or the OpenAI Go SDK, and pay per request for Claude, GPT and open models with one key.",
+      "description": "",
+      "path": "guides/using-go-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "LangChain mit PayPerQ verwenden",
+          "intro": "Führe LangChain-Chains und -Agenten über PayPerQ aus, indem du das OpenAI-Chatmodell auf die PayPerQ-API verweist. Du zahlst pro Anfrage und nutzt einen einzigen Schlüssel für alle Modelle.",
+          "tags": [
+            "Drittanbieter-Integrationen"
+          ],
+          "bodyHash": "7e9879aa4c2ceb120c1b531e6618cf1f6ed4539cb28cca186e72eaa7639e05a1"
+        },
+        "es": {
+          "title": "Usar LangChain con PayPerQ",
+          "intro": "Ejecuta cadenas y agentes de LangChain en PayPerQ apuntando su modelo de chat de OpenAI a la API de PayPerQ: pagas por solicitud y usas una sola clave para todos los modelos.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "02a7b901e56f14caf5cea46c73b65deaee232398a61fdddd3e90c8e1c0fc437a"
+        },
+        "fr": {
+          "title": "Utiliser LangChain avec PayPerQ",
+          "intro": "Exécutez des chaînes et des agents LangChain sur PayPerQ en pointant son modèle de chat OpenAI vers l'API PayPerQ : vous payez à la requête, avec une seule clé pour tous les modèles.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "e4395714d66f030df5c9d01a5fb925de0b86f704d4d6e013ff4c5ab44231b0f3"
+        },
+        "it": {
+          "title": "Usare LangChain con PayPerQ",
+          "intro": "Esegui catene e agenti LangChain su PayPerQ puntando il suo modello di chat OpenAI all'API di PayPerQ, pagando a richiesta con un'unica chiave per tutti i modelli.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "62024960a525ea69a9dac0af00cb38ce4bcdf680ee75c7b703ec7ab922341970"
+        },
+        "pt": {
+          "title": "Usando o LangChain com o PayPerQ",
+          "intro": "Execute chains e agentes do LangChain no PayPerQ apontando o modelo de chat da OpenAI para a API do PayPerQ, pagando por requisição e usando uma única chave para todos os modelos.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "fecea85f01ee16520b33cedf6cf92c3041f6df25bfacf9bff8ee6a073b7099bd"
+        },
+        "tr": {
+          "title": "LangChain'i PayPerQ ile Kullanma",
+          "intro": "LangChain'in OpenAI sohbet modelini PayPerQ API'sine yönlendirerek LangChain zincirlerini ve ajanlarını PayPerQ üzerinde çalıştırın; istek başına ödeme yapın ve tüm modeller için tek bir anahtar kullanın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "0eb0cd1803cee7c9aca3c8f577a39fb8759e29ee31dfae5b95cfa9738ca13b30"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 LangChain",
+          "intro": "将 LangChain 的 OpenAI 聊天模型指向 PayPerQ API,即可在 PayPerQ 上运行 LangChain 的链(chain)和智能体(agent):按请求付费,一个密钥即可使用所有模型。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "42d609af9dc37a9cf676e17cf4de6eb5c8935d62eec55f473b58e80bd8fb39f0"
+        },
+        "ko": {
+          "title": "PayPerQ에서 LangChain 사용하기",
+          "intro": "LangChain의 OpenAI 채팅 모델이 PayPerQ API를 가리키도록 설정하면, 요청마다 비용을 지불하면서 하나의 키로 모든 모델을 쓰는 LangChain 체인과 에이전트를 실행할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "7dc8b6d94dcb873d5e9c259214ea64f9c9401f46074aced0d9bcefa7bfd60941"
+        },
+        "ru": {
+          "title": "Использование LangChain с PayPerQ",
+          "intro": "Запускайте цепочки и агентов LangChain на PayPerQ: направьте его чат-модель OpenAI на API PayPerQ и платите за каждый запрос, используя один ключ для всех моделей.",
+          "tags": [
+            "Интеграции со сторонними сервисами"
+          ],
+          "bodyHash": "b5ee1858ab38a9a3216b6ae7ee32303c07223af5ad979ae50e56024a2f76bcc8"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ LangChain का उपयोग",
+          "intro": "LangChain के OpenAI चैट मॉडल को PayPerQ API की ओर इंगित करके PayPerQ पर LangChain चेन और एजेंट चलाएँ। हर अनुरोध के हिसाब से भुगतान करें और सभी मॉडलों के लिए एक ही कुंजी का उपयोग करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "b09b480fcac30eb661ce24eca98d07937a1d788ac1e940dd37da714eedd7a672"
+        },
+        "ja": {
+          "title": "PayPerQでLangChainを使う",
+          "intro": "LangChainのOpenAIチャットモデルの接続先をPayPerQ APIに向けるだけで、LangChainのチェーンやエージェントをPayPerQ上で実行できます。1つのキーですべてのモデルを利用でき、料金はリクエストごとの従量課金です。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "2ae3b01337ca64f29fd9f2caf8d0c81acb14b5b52e0f90da4177fe8c1ffd158d"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-langchain-with-payperq",
+      "title": "Using LangChain with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-langchain-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-langchain-with-payperq/cover.jpg",
+      "intro": "Run LangChain chains and agents on PayPerQ by pointing its OpenAI chat model at the PayPerQ API, paying per request with one key for every model.",
+      "description": "",
+      "path": "guides/using-langchain-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Das Vercel AI SDK mit PayPerQ verwenden",
+          "intro": "Nutze das Vercel AI SDK mit PayPerQ als OpenAI-kompatiblen Anbieter und greife mit einem einzigen API-Schlüssel auf Claude, GPT und offene Modelle zu – bezahlt wird pro Anfrage.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "831172dcb6453b7e9320367a5b37d55c73563ecb03394785ce0215096024b3de"
+        },
+        "es": {
+          "title": "Usar el Vercel AI SDK con PayPerQ",
+          "intro": "Usa el Vercel AI SDK con PayPerQ como proveedor compatible con OpenAI y accede a Claude, GPT y modelos abiertos con una sola clave de API, pagando por solicitud.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "c7e743b054b8b0485146ec2774b8635edb43cb8e74c1cb574d06489df7d775dd"
+        },
+        "fr": {
+          "title": "Utiliser le Vercel AI SDK avec PayPerQ",
+          "intro": "Utilisez le Vercel AI SDK avec PayPerQ comme fournisseur compatible OpenAI et accédez à Claude, GPT et à des modèles ouverts avec une seule clé API, avec un paiement à la requête.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dfbd9c8e78cffd3ff27949ee0f35aa95f1f5965c7c00cb27c5090bfdcb84cf52"
+        },
+        "it": {
+          "title": "Usare il Vercel AI SDK con PayPerQ",
+          "intro": "Usa il Vercel AI SDK con PayPerQ come provider compatibile con OpenAI e raggiungi Claude, GPT e modelli open con un'unica chiave API, pagando per ogni richiesta.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "e7da1e938b231befc67b266ffce511f0fa6c0902c8c9130206f3176faca9f00b"
+        },
+        "pt": {
+          "title": "Usando o Vercel AI SDK com a PayPerQ",
+          "intro": "Use o Vercel AI SDK com a PayPerQ como um provedor compatível com a OpenAI e acesse Claude, GPT e modelos abertos com uma única chave de API, pagando por requisição.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "95aaa7efa97e105a0289cb8f1bdb0a2beb2ffee735c44d02525f974ea960876d"
+        },
+        "tr": {
+          "title": "Vercel AI SDK'yı PayPerQ ile Kullanma",
+          "intro": "Vercel AI SDK'yı PayPerQ ile OpenAI uyumlu bir sağlayıcı olarak kullanın; Claude, GPT ve açık modellere tek bir API anahtarıyla, istek başına ödeyerek erişin.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "cecdfc639d4fb33d74ce5ca647df6530180628635034de0c24e87d0edeaab146"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Vercel AI SDK",
+          "intro": "将 Vercel AI SDK 与 PayPerQ 搭配使用，把 PayPerQ 作为兼容 OpenAI 的提供方，只需一个 API 密钥就能调用 Claude、GPT 和开源模型，按请求付费。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "0deac5209788569b600730ba6c6685f6ded3c10623f6e4aaf667ae7088d69e30"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Vercel AI SDK 사용하기",
+          "intro": "Vercel AI SDK를 OpenAI 호환 공급자로 PayPerQ와 함께 사용하면, API 키 하나로 Claude, GPT, 오픈 모델을 요청 단위 결제로 이용할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "121954fbe1d84d51ac29ffb0851896de8d86a86fb439d43297f0802f5a84cc7a"
+        },
+        "ru": {
+          "title": "Использование Vercel AI SDK с PayPerQ",
+          "intro": "Используйте Vercel AI SDK с PayPerQ как OpenAI-совместимого провайдера и получите доступ к Claude, GPT и открытым моделям с одним API-ключом, оплачивая каждый запрос отдельно.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "d87ecd35bea9199f660539fe3ad9973e1070bff37ecdb6cd20c4db2d49ddcfea"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Vercel AI SDK का उपयोग करना",
+          "intro": "Vercel AI SDK को PayPerQ के साथ OpenAI-संगत प्रदाता (provider) के रूप में इस्तेमाल करें और एक ही API कुंजी से Claude, GPT और ओपन मॉडल तक पहुँचें, भुगतान प्रति अनुरोध के हिसाब से।",
+          "tags": [
+            "थर्ड पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "052cd673f3d2540a004ba38aae77f50350c96f321a3ed4a00fb0796f087d4444"
+        },
+        "ja": {
+          "title": "PayPerQ で Vercel AI SDK を使う",
+          "intro": "Vercel AI SDK を OpenAI 互換プロバイダーとして PayPerQ とともに使えば、1 つの API キーで Claude、GPT、オープンモデルにリクエスト単位の支払いでアクセスできます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "569577e718c33a93d21360ac9dbe203da1fea791376534eda5cb0e413a467783"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-vercel-ai-sdk-with-payperq",
+      "title": "Using the Vercel AI SDK with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-vercel-ai-sdk-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-vercel-ai-sdk-with-payperq/cover.jpg",
+      "intro": "Use the Vercel AI SDK with PayPerQ as an OpenAI-compatible provider and reach Claude, GPT and open models from one API key, paid per request.",
+      "description": "",
+      "path": "guides/using-vercel-ai-sdk-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
