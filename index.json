@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "CyberStrike mit PayPerQ verwenden",
+          "intro": "Betreibe den CyberStrike-Terminal-Pentesting-Agenten mit PayPerQ-Modellen, die du nur nach Nutzung bezahlst. PayPerQ wird dazu als benutzerdefinierter Provider in der eigenen Konfiguration von CyberStrike eingetragen.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "f7baf3d899844256879136c1afca9662d1a6a520df0ccb0bdbfa180c64e30e4d"
+        },
+        "es": {
+          "title": "Uso de CyberStrike con PayPerQ",
+          "intro": "Ejecuta el agente de pentesting para terminal CyberStrike con modelos de pago por uso de PayPerQ, añadiendo PayPerQ como proveedor personalizado en la propia configuración de CyberStrike.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "791ca7c42a479a555117489e45fa848c1cadae8c9cee8cb04f7a68d78bfacc67"
+        },
+        "fr": {
+          "title": "Utiliser CyberStrike avec PayPerQ",
+          "intro": "Exécutez l'agent de test d'intrusion en terminal CyberStrike sur des modèles PayPerQ payables à l'usage, en ajoutant PayPerQ comme fournisseur personnalisé dans la configuration propre de CyberStrike.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "faf7406f078ee049ee34d1e776eb3a5376aca0fbe20c5f4e89d5f09acf602d7a"
+        },
+        "it": {
+          "title": "Usare CyberStrike con PayPerQ",
+          "intro": "Esegui l'agente di pentesting da terminale CyberStrike sui modelli PayPerQ a pagamento a consumo, aggiungendo PayPerQ come provider personalizzato nella configurazione di CyberStrike.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "c4002af819c2e5efe7e26dfa7d60c693d41e8e5e0202a58735c4e982e090b137"
+        },
+        "pt": {
+          "title": "Usando o CyberStrike com a PayPerQ",
+          "intro": "Execute o agente de pentest de terminal CyberStrike em modelos da PayPerQ com pagamento por uso, adicionando a PayPerQ como provedor personalizado na própria configuração do CyberStrike.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "55f3c0ba9b2a83098076d875e546d743aa876be79ed5daaeab1b1d86e9e07743"
+        },
+        "tr": {
+          "title": "CyberStrike'ı PayPerQ ile Kullanma",
+          "intro": "CyberStrike terminal sızma testi ajanını, CyberStrike'ın kendi yapılandırmasına özel sağlayıcı olarak eklenen PayPerQ üzerinden, kullandıkça öde modelleriyle çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "0bdd0836b9aeb680f194b7808738c314e9ac159dd0236a380f2914ff14199556"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 CyberStrike",
+          "intro": "让 CyberStrike 终端渗透测试代理运行在按量付费的 PayPerQ 模型上：只需在 CyberStrike 自己的配置文件中，把 PayPerQ 添加为自定义提供商。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "08f6c986eaa6cf7d317cc66746df748bfc3e700e61134c23375be86a21d656e9"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 CyberStrike 사용하기",
+          "intro": "CyberStrike의 자체 설정 파일에 PayPerQ를 커스텀 공급자로 추가하여, 터미널 기반 침투 테스트 에이전트 CyberStrike를 사용한 만큼만 결제하는 PayPerQ 모델로 실행해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "f7e4e4a56f3da11dc3a49340e6f8df8c49e33d39679f5dffbe9a0baefb7596e0"
+        },
+        "ru": {
+          "title": "Использование CyberStrike с PayPerQ",
+          "intro": "Запускайте терминальный агент для пентеста CyberStrike на моделях PayPerQ с оплатой по факту использования: PayPerQ добавляется как пользовательский провайдер в собственном конфиге CyberStrike.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "4fc2bebbff7486700b1790294b9b8be14d529bfc1d1f8e478a5f01fb83382caa"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ CyberStrike का उपयोग",
+          "intro": "CyberStrike टर्मिनल पेनटेस्टिंग एजेंट को PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ। इसके लिए PayPerQ को CyberStrike के अपने कॉन्फ़िग में कस्टम प्रोवाइडर के रूप में जोड़ा जाता है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "06a3ab13a6466b9dae85e36a4d2eed70530a766b6fdb5ed4d1d8a429ff89d2cc"
+        },
+        "ja": {
+          "title": "PayPerQ で CyberStrike を使う",
+          "intro": "CyberStrike のターミナル型ペネトレーションテスト用エージェントを、従量課金の PayPerQ モデルで動かします。PayPerQ は CyberStrike 自身の設定ファイルにカスタムプロバイダーとして追加します。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "30fc58886cabbc5389a9112616a8fb26cc0f7b6c401e966c4c6e7b145ea0eef1"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-cyberstrike-with-payperq",
+      "title": "Using CyberStrike with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-cyberstrike-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-cyberstrike-with-payperq/cover.jpg",
+      "intro": "Run the CyberStrike terminal pentesting agent on pay-per-use PayPerQ models, with PayPerQ added as a custom provider in CyberStrike's own config.",
+      "description": "",
+      "path": "guides/using-cyberstrike-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
