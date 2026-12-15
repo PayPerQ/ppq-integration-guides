@@ -1,0 +1,82 @@
+{
+  "sourceHash": "4084aa1cb201183f0c9e697c447072f5d25daeb6b6f40e9687b4dd9c102fdb87",
+  "editions": {
+    "de": {
+      "title": "Das Anthropic SDK mit PayPerQ verwenden",
+      "intro": "Richten Sie das offizielle Python- oder TypeScript-SDK von Anthropic mit zwei Einstellungen auf PayPerQ aus und bezahlen Sie Claude-Modelle pro Anfrage, ganz ohne Abonnement.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar el SDK de Anthropic con PayPerQ",
+      "intro": "Apunta el SDK oficial de Anthropic para Python o TypeScript a PayPerQ con dos ajustes y paga por solicitud por los modelos Claude, sin suscripción.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser le SDK Anthropic avec PayPerQ",
+      "intro": "Pointez le SDK officiel Anthropic (Python ou TypeScript) vers PayPerQ avec deux paramètres et payez à la requête les modèles Claude, sans abonnement.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare l'SDK di Anthropic con PayPerQ",
+      "intro": "Punta l'SDK ufficiale di Anthropic per Python o TypeScript su PayPerQ con due sole impostazioni e paga a richiesta per i modelli Claude, senza abbonamento.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando o SDK da Anthropic com o PayPerQ",
+      "intro": "Aponte o SDK oficial da Anthropic em Python ou TypeScript para o PayPerQ com duas configurações e pague por requisição pelos modelos Claude, sem assinatura.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "Anthropic SDK'yı PayPerQ ile Kullanma",
+      "intro": "Anthropic'in resmi Python veya TypeScript SDK'sını iki ayarla PayPerQ'ya yönlendirin ve abonelik olmadan, istek başına ödeyerek Claude modellerini kullanın.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 PayPerQ 中使用 Anthropic SDK",
+      "intro": "只需两项设置，即可让 Anthropic 官方的 Python 或 TypeScript SDK 指向 PayPerQ，按请求付费使用 Claude 模型，无需订阅。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ에서 Anthropic SDK 사용하기",
+      "intro": "Anthropic의 공식 Python 또는 TypeScript SDK에 설정 두 가지만 지정하면 구독 없이 요청당 비용만 내고 PayPerQ에서 Claude 모델을 사용할 수 있습니다.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование Anthropic SDK с PayPerQ",
+      "intro": "Направьте официальный Python- или TypeScript-SDK от Anthropic на PayPerQ, изменив две настройки, и платите за каждый запрос к моделям Claude без подписки.",
+      "tags": [
+        "Интеграции со сторонними сервисами"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Anthropic SDK का उपयोग करना",
+      "intro": "Anthropic के आधिकारिक Python या TypeScript SDK को सिर्फ़ दो सेटिंग्स के साथ PayPerQ की ओर पॉइंट करें और बिना किसी सब्सक्रिप्शन के Claude मॉडल्स के लिए प्रति अनुरोध भुगतान करें।",
+      "tags": [
+        "थर्ड पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "PayPerQ で Anthropic SDK を使う",
+      "intro": "Anthropic 公式の Python または TypeScript SDK を、2 つの設定だけで PayPerQ に向ければ、サブスクリプション不要でリクエストごとの支払いで Claude モデルを利用できます。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}
