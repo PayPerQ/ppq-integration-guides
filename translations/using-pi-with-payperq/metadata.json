@@ -1,0 +1,82 @@
+{
+  "sourceHash": "7f8ebf76a0679db20a58ee0bf6661f977be6fabd657324aa5fe7ecd4515a0ab6",
+  "editions": {
+    "de": {
+      "title": "Pi mit PayPerQ verwenden",
+      "intro": "Nutzen Sie den Pi-Terminal-Coding-Agenten mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement – der Schlüssel wird in Pis eigener Credential-Datei gespeichert.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar Pi con PayPerQ",
+      "intro": "Ejecuta el agente de programación de terminal Pi con modelos de pago por uso de PayPerQ en lugar de una suscripción, con la clave guardada en el archivo de credenciales propio de Pi.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser Pi avec PayPerQ",
+      "intro": "Exécutez l'agent de codage en terminal Pi avec les modèles PayPerQ payés à l'usage plutôt qu'avec un abonnement, la clé étant stockée dans le fichier d'identifiants propre à Pi.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare Pi con PayPerQ",
+      "intro": "Esegui l'agente di programmazione da terminale Pi con i modelli PayPerQ a consumo invece che con un abbonamento, con la chiave conservata nel file di credenziali di Pi.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando o Pi com o PayPerQ",
+      "intro": "Execute o agente de programação de terminal Pi em modelos PayPerQ de pagamento por uso, em vez de uma assinatura, com a chave armazenada no próprio arquivo de credenciais do Pi.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "Pi'yi PayPerQ ile Kullanma",
+      "intro": "Pi terminal kodlama ajanını abonelik yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın; anahtar Pi'nin kendi kimlik bilgisi dosyasında saklanır.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 PayPerQ 上使用 Pi",
+      "intro": "让 Pi 终端编码代理运行在按用量付费的 PayPerQ 模型上,无需订阅,API 密钥保存在 Pi 自己的凭据文件中。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ와 함께 Pi 사용하기",
+      "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Pi 터미널 코딩 에이전트를 실행하세요. API 키는 Pi 자체의 인증 정보 파일에 저장됩니다.",
+      "tags": [
+        "서드파티 통합"
+      ]
+    },
+    "ru": {
+      "title": "Использование Pi с PayPerQ",
+      "intro": "Запускайте терминальный кодинг-агент Pi на моделях PayPerQ с оплатой по факту использования вместо подписки, храня ключ в собственном файле учётных данных Pi.",
+      "tags": [
+        "Сторонние интеграции"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Pi का उपयोग करना",
+      "intro": "सब्सक्रिप्शन की जगह पे-पर-यूज़ PayPerQ मॉडलों पर Pi टर्मिनल कोडिंग एजेंट चलाएँ। API कुंजी Pi की अपनी क्रेडेंशियल फ़ाइल में सहेजी जाती है।",
+      "tags": [
+        "थर्ड-पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "PayPerQ で Pi を使う",
+      "intro": "サブスクリプションではなく従量課金の PayPerQ モデルで、ターミナル型コーディングエージェント Pi を動かします。API キーは Pi 自身の認証情報ファイルに保存します。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}
