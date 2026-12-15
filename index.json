@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "T3 Code mit PayPerQ verwenden",
+          "intro": "Betreiben Sie den Claude-Code-Agenten von T3 Code mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Claude-Abonnement, über eine Provider-Instanz in den eigenen Einstellungen von T3 Code.",
+          "tags": [
+            "Drittanbieter-Integrationen"
+          ],
+          "bodyHash": "78f2ae29b407f3aff37f3e59744247b902471a8828293f8c7eac54a98d7842ca"
+        },
+        "es": {
+          "title": "Usar T3 Code con PayPerQ",
+          "intro": "Ejecuta el agente Claude Code de T3 Code con modelos de PayPerQ de pago por uso en lugar de una suscripción a Claude, mediante una instancia de proveedor en los ajustes de T3 Code.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "45e505bdb878e5f4166756775a7a22ee6ea86a1504c3254180bc774455e44ce2"
+        },
+        "fr": {
+          "title": "Utiliser T3 Code avec PayPerQ",
+          "intro": "Faites tourner l'agent Claude Code de T3 Code sur des modèles PayPerQ facturés à l'usage plutôt que sur un abonnement Claude, grâce à une instance de fournisseur configurée dans les paramètres de T3 Code.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "acdb3d77fefe218a8240c20327d1caf9665eeb763272e29aee8206fb232936c1"
+        },
+        "it": {
+          "title": "Usare T3 Code con PayPerQ",
+          "intro": "Esegui l'agente Claude Code di T3 Code su modelli PayPerQ a consumo invece che con un abbonamento Claude, usando un'istanza del provider nelle impostazioni di T3 Code.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "81c3a3753c0fd67b7489e66eb5cdd098d9c391591b118d13e8331fdb0a02ec64"
+        },
+        "pt": {
+          "title": "Usando o T3 Code com o PayPerQ",
+          "intro": "Execute o agente Claude Code do T3 Code em modelos do PayPerQ com pagamento por uso, em vez de uma assinatura do Claude, usando uma instância de provedor nas configurações do próprio T3 Code.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "d77c520f807e481ca866d63575bc4337e36134a23c6c1440f98d4bdddd127128"
+        },
+        "tr": {
+          "title": "T3 Code'u PayPerQ ile Kullanma",
+          "intro": "T3 Code'un Claude Code ajanını, Claude aboneliği yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle, T3 Code'un kendi ayarlarındaki bir sağlayıcı örneği üzerinden çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "edc999525252c19fc653a2369dc1ec01f7b8e2859d2484f09927fa6dde3eb2ee"
+        },
+        "zh": {
+          "title": "在 T3 Code 中使用 PayPerQ",
+          "intro": "在 T3 Code 自带的设置中添加一个提供方实例，让 T3 Code 的 Claude Code 智能体使用按量付费的 PayPerQ 模型，而不是 Claude 订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "97402cca26ef92f3a226a2bd92eb5b7eb0a603e57ca2231d68317630a7aa69ac"
+        },
+        "ko": {
+          "title": "PayPerQ로 T3 Code 사용하기",
+          "intro": "Claude 구독 대신 사용한 만큼만 결제하는 PayPerQ 모델로 T3 Code의 Claude Code 에이전트를 실행해 보세요. T3 Code 자체 설정의 프로바이더 인스턴스를 사용합니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "233e8fef668f4f2f04048e496cad54ab85c99cd29a3454cd89eff9d4f3bb0605"
+        },
+        "ru": {
+          "title": "Использование T3 Code с PayPerQ",
+          "intro": "Запускайте агента Claude Code из T3 Code на моделях PayPerQ с оплатой по факту использования вместо подписки на Claude, используя экземпляр провайдера в собственных настройках T3 Code.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "0f3acef5e457fa3370952551e4231036de3dfb47d2b1edb4d030f791f1500c8d"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ T3 Code का उपयोग",
+          "intro": "T3 Code की अपनी सेटिंग्स में एक provider instance बनाकर, T3 Code के Claude Code एजेंट को Claude सब्सक्रिप्शन की जगह उपयोग के अनुसार भुगतान वाले PayPerQ मॉडल पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "eb39071b3b6faee62b70c5a4ecd019e007e72d907b52241b4e5a283e5a0b7637"
+        },
+        "ja": {
+          "title": "T3 CodeをPayPerQで使う",
+          "intro": "T3 CodeのClaude Codeエージェントを、Claudeのサブスクリプションではなく従量課金のPayPerQモデルで動かします。設定にはT3 Code自身の設定画面にあるプロバイダーインスタンスを使います。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "aa21eb1155515c7627444b2ccd2b6c90bb3946828b47b5c7f14c60bd5f0bff95"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-t3-code-with-payperq",
+      "title": "Using T3 Code with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-t3-code-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-t3-code-with-payperq/cover.jpg",
+      "intro": "Run T3 Code's Claude Code agent on pay-per-use PayPerQ models instead of a Claude subscription, using a provider instance in T3 Code's own settings.",
+      "description": "",
+      "path": "guides/using-t3-code-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
