@@ -1,0 +1,82 @@
+{
+  "sourceHash": "fd4870215bac8cb31b44a7917e32dfaca932e93d314da1fd2406b705d3b94a32",
+  "editions": {
+    "de": {
+      "title": "OpenHands mit PayPerQ verwenden",
+      "intro": "Führe den Coding-Agenten OpenHands in Agent Canvas mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement aus.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Cómo usar OpenHands con PayPerQ",
+      "intro": "Ejecuta el agente de programación OpenHands en Agent Canvas con modelos de PayPerQ de pago por uso, en lugar de una suscripción.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser OpenHands avec PayPerQ",
+      "intro": "Exécutez l'agent de codage OpenHands dans Agent Canvas avec les modèles PayPerQ payés à l'usage, plutôt qu'avec un abonnement.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare OpenHands con PayPerQ",
+      "intro": "Esegui l'agente di programmazione OpenHands in Agent Canvas con i modelli PayPerQ a consumo, invece di un abbonamento.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando o OpenHands com o PayPerQ",
+      "intro": "Execute o agente de programação OpenHands no Agent Canvas com modelos do PayPerQ de pagamento por uso, em vez de uma assinatura.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "OpenHands'i PayPerQ ile Kullanma",
+      "intro": "OpenHands kodlama ajanını Agent Canvas içinde, abonelik yerine kullandıkça öde modeliyle çalışan PayPerQ modelleri üzerinde çalıştırın.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 PayPerQ 中使用 OpenHands",
+      "intro": "在 Agent Canvas 中运行 OpenHands 编程智能体,使用按次付费的 PayPerQ 模型,而无需订阅。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ와 함께 OpenHands 사용하기",
+      "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Agent Canvas에서 OpenHands 코딩 에이전트를 실행해 보세요.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование OpenHands с PayPerQ",
+      "intro": "Запускайте программирующего агента OpenHands в Agent Canvas на моделях PayPerQ с оплатой по факту использования, без подписки.",
+      "tags": [
+        "Интеграции сторонних сервисов"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ OpenHands का उपयोग करना",
+      "intro": "सब्सक्रिप्शन की जगह पे-पर-यूज़ PayPerQ मॉडलों पर Agent Canvas में OpenHands कोडिंग एजेंट चलाएँ।",
+      "tags": [
+        "थर्ड-पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "OpenHandsをPayPerQで使う",
+      "intro": "サブスクリプションではなく従量課金のPayPerQモデルで、Agent Canvas上のOpenHandsコーディングエージェントを動かします。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}
