@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "Open Interpreter mit PayPerQ verwenden",
+          "intro": "Betreiben Sie den Terminal-Coding-Agenten Open Interpreter mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement – mit nur einem Provider-Block in der Konfigurationsdatei.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "8f53470caec2fb27eceb6898e0705c03e735eb98c39f35062875ee7863bf6557"
+        },
+        "es": {
+          "title": "Cómo usar Open Interpreter con PayPerQ",
+          "intro": "Ejecuta el agente de programación de terminal Open Interpreter con modelos de PayPerQ de pago por uso en lugar de una suscripción, con un solo bloque de proveedor en su archivo de configuración.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "7c210e46b5f747c0a2e36ca8bbe2be15c8a465cba9aeafb0cf1548dc8fb69720"
+        },
+        "fr": {
+          "title": "Utiliser Open Interpreter avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en terminal Open Interpreter avec les modèles PayPerQ facturés à l'usage plutôt qu'avec un abonnement, grâce à un simple bloc de fournisseur dans son fichier de configuration.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dbbaba145da639dd76bf4c23f46f5a243325872669e4382a140a3f279f79a072"
+        },
+        "it": {
+          "title": "Usare Open Interpreter con PayPerQ",
+          "intro": "Esegui l'agente di programmazione da terminale Open Interpreter con i modelli PayPerQ a consumo, invece di un abbonamento, con un solo blocco provider nel file di configurazione.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "06d320bcfe44a7ca9f4732031c16a0e6fb14716be52b5954328d0920b72429a7"
+        },
+        "pt": {
+          "title": "Usando o Open Interpreter com o PayPerQ",
+          "intro": "Execute o agente de programação de terminal Open Interpreter em modelos do PayPerQ com pagamento por uso, em vez de uma assinatura, com um único bloco de provedor no arquivo de configuração.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "3868d0c60d0ad1537acad3cffe0ed17ed569ba70fe795351dfd8e7f0e9d40191"
+        },
+        "tr": {
+          "title": "Open Interpreter'ı PayPerQ ile Kullanma",
+          "intro": "Open Interpreter terminal kodlama ajanını abonelik yerine kullandıkça öde modelleriyle çalıştırın; tek yapmanız gereken yapılandırma dosyasına bir sağlayıcı bloğu eklemek.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "610883bc08e50f7258a01a438d1b117486d61f72f6808986b712efddb8b42038"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Open Interpreter",
+          "intro": "只需在配置文件中添加一个提供商配置块，即可让 Open Interpreter 终端编码智能体使用按量付费的 PayPerQ 模型，而无需订阅套餐。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "12640c1afbc8649fbfba1f8aa82b86d47cd20c314ae435e8bfd247cbb697c0ca"
+        },
+        "ko": {
+          "title": "PayPerQ와 Open Interpreter 함께 사용하기",
+          "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Open Interpreter 터미널 코딩 에이전트를 실행해 보세요. 설정 파일에 provider 블록 하나만 추가하면 됩니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "de2072970a14f9e30678aa6c386f2dcd79095376ad16d35f476d8f5a08f2c906"
+        },
+        "ru": {
+          "title": "Использование Open Interpreter с PayPerQ",
+          "intro": "Запускайте терминального кодингового агента Open Interpreter на моделях PayPerQ с оплатой по факту использования вместо подписки — достаточно одного блока провайдера в конфигурационном файле.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "d25cd50265b0e3b178f34bcd6f9655ac7bdf1b33bd1a119dd56a06908834f7a7"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Open Interpreter का उपयोग",
+          "intro": "सब्सक्रिप्शन के बजाय pay-per-use PayPerQ मॉडलों पर Open Interpreter टर्मिनल कोडिंग एजेंट चलाएँ, इसकी कॉन्फ़िग फ़ाइल में केवल एक provider ब्लॉक जोड़कर।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "8d5dc8b5fa2f1859df703ebc9497eb0c516e86b935b8d3bb9c4fe774ed1d82c5"
+        },
+        "ja": {
+          "title": "Open Interpreter を PayPerQ で使う",
+          "intro": "サブスクリプションの代わりに従量課金の PayPerQ モデルで、ターミナル型コーディングエージェント Open Interpreter を実行します。設定ファイルにプロバイダーブロックを 1 つ追加するだけです。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "65940432ce58030f2df3d7f7bc56e61e923f1dffbcb33461a3f1e3dad16d6c89"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-open-interpreter-with-payperq",
+      "title": "Using Open Interpreter with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-open-interpreter-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-open-interpreter-with-payperq/cover.jpg",
+      "intro": "Run the Open Interpreter terminal coding agent on pay-per-use PayPerQ models instead of a subscription, with one provider block in its config file.",
+      "description": "",
+      "path": "guides/using-open-interpreter-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
