@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "Continue mit PayPerQ verwenden",
+          "intro": "Nutzen Sie den Continue-CLI-Coding-Agenten mit nutzungsbasierten PayPerQ-Modellen statt mit einem Abonnement – der Schlüssel liegt dabei in den eigenen Konfigurationsdateien von Continue.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "68eaa20944f6aa4aadd709afa0fae3bc8c344f9afe20a3960a68d020f557bb9a"
+        },
+        "es": {
+          "title": "Usar Continue con PayPerQ",
+          "intro": "Ejecuta el agente de programación Continue CLI con modelos de pago por uso de PayPerQ en lugar de una suscripción, con la clave almacenada en los propios archivos de configuración de Continue.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "0e0773644ffa6c47ddd611d522ca2d8794673d721cd7d3c5c59732fa9d030fb1"
+        },
+        "fr": {
+          "title": "Utiliser Continue avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en ligne de commande Continue avec les modèles PayPerQ facturés à l'usage plutôt qu'avec un abonnement, la clé étant stockée dans les propres fichiers de configuration de Continue.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "5306ba35f43bcad49ca5f48cfcf81203a0dcaefce1d366c79cb5e372ec525ceb"
+        },
+        "it": {
+          "title": "Usare Continue con PayPerQ",
+          "intro": "Esegui l'agente di coding Continue CLI sui modelli PayPerQ a consumo invece che con un abbonamento, con la chiave salvata nei file di configurazione di Continue.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "42210fbeac2a1ef2fb02536fc50ec669f6519b0b42ac976e9835d0802cae7157"
+        },
+        "pt": {
+          "title": "Usando o Continue com o PayPerQ",
+          "intro": "Execute o agente de programação Continue CLI em modelos pagos por uso do PayPerQ, em vez de uma assinatura, com a chave armazenada nos próprios arquivos de configuração do Continue.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "861661ee9fb27b9358a84ba1a3de8282fb621982e5eaefa54c6918736ad85c53"
+        },
+        "tr": {
+          "title": "Continue'yu PayPerQ ile Kullanma",
+          "intro": "Continue CLI kodlama ajanını abonelik yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın; API anahtarınız Continue'nun kendi yapılandırma dosyalarında saklanır.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "f672ec937dcd9916ed69a579a3e61da539aec59aceed924e6ec756b2fa8bb918"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Continue",
+          "intro": "让 Continue CLI 编程智能体运行在按使用量付费的 PayPerQ 模型上，无需订阅，API 密钥保存在 Continue 自己的配置文件中。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "b955c2c04964c5e5acaef9fa44afc7173fc801b7c4b1c3689c9a44c222d74c91"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Continue 사용하기",
+          "intro": "구독 대신 사용한 만큼만 지불하는 PayPerQ 모델로 Continue CLI 코딩 에이전트를 실행해 보세요. API 키는 Continue 자체 설정 파일에 저장됩니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "d53761c943f90d81ed3c14df48edcc74ca92bb8a8350ceada334835a032d1a18"
+        },
+        "ru": {
+          "title": "Использование Continue с PayPerQ",
+          "intro": "Запускайте CLI-агента для программирования Continue на моделях PayPerQ с оплатой по факту использования вместо подписки. Ключ хранится в собственных конфигурационных файлах Continue.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "97656cd51e3ff6e7b59b0556cde5d1fdbc879444e0a9759900b6e888e2bfef11"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Continue का उपयोग करना",
+          "intro": "Continue CLI कोडिंग एजेंट को सब्सक्रिप्शन के बजाय पे-पर-यूज़ PayPerQ मॉडल पर चलाएँ। API कुंजी Continue की अपनी कॉन्फ़िग फ़ाइलों में सहेजी जाती है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "5ee9bd59b4e42f9c6c50be550449474003b71c874e776e210f7c9bf207935b61"
+        },
+        "ja": {
+          "title": "PayPerQ で Continue を使う",
+          "intro": "サブスクリプションの代わりに、従量課金の PayPerQ モデルで Continue CLI コーディングエージェントを実行します。APIキーは Continue 自身の設定ファイルに保存されます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "4a21ced4966a9242c6a676777132c49d640dcf7a136e6509a84e26eeb3ebf5d0"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-continue-with-payperq",
+      "title": "Using Continue with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-continue-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-continue-with-payperq/cover.jpg",
+      "intro": "Run the Continue CLI coding agent on pay-per-use PayPerQ models instead of a subscription, with the key stored in Continue's own config files.",
+      "description": "",
+      "path": "guides/using-continue-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
