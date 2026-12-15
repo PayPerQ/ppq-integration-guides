@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "DeepSeek Harness mit PayPerQ verwenden",
+          "intro": "Betreiben Sie die Agent-Web-UI von DeepSeek Harness mit nutzungsbasiert abgerechneten PayPerQ-Modellen, indem Sie PayPerQ unter Settings → Models als benutzerdefinierten Modellanbieter hinzufügen.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "7f78904076315e2b61c4cd4f7c2806be85e3b42f5e9e0c8611e97e55e64212e6"
+        },
+        "es": {
+          "title": "Uso de DeepSeek Harness con PayPerQ",
+          "intro": "Ejecuta la interfaz web del agente de DeepSeek Harness con modelos de PayPerQ de pago por uso, añadiendo PayPerQ como proveedor de modelos personalizado en Settings → Models.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "835214ddcd8a3870284b5a0203c3150c829ed37e53bd3763e8404ddce03ef0b8"
+        },
+        "fr": {
+          "title": "Utiliser DeepSeek Harness avec PayPerQ",
+          "intro": "Exécutez l'interface Web d'agent de DeepSeek Harness sur les modèles PayPerQ à l'usage en ajoutant PayPerQ comme fournisseur de modèles personnalisé dans Settings → Models.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "c6c0645e12d55b095302dacb8c2470bcc6f7234c21a68f2a76a5fa593721b143"
+        },
+        "it": {
+          "title": "Usare DeepSeek Harness con PayPerQ",
+          "intro": "Esegui la Web UI dell'agente di DeepSeek Harness sui modelli PayPerQ a consumo, aggiungendo PayPerQ come provider di modelli personalizzato in Settings → Models.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "daedbd579e79da2bb465cde1712dd942ac973a1f63216b74c394469d932b546c"
+        },
+        "pt": {
+          "title": "Usando o DeepSeek Harness com o PayPerQ",
+          "intro": "Execute a interface Web de agente do DeepSeek Harness com modelos do PayPerQ de pagamento por uso, adicionando o PayPerQ como provedor de modelos personalizado em Settings → Models.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "af37d6bd6c650d54c0cd7b6c1891d200449db86734a82d9025bbad8184ba250a"
+        },
+        "tr": {
+          "title": "DeepSeek Harness'i PayPerQ ile Kullanma",
+          "intro": "Settings → Models bölümünden PayPerQ'yu özel model sağlayıcısı olarak ekleyerek DeepSeek Harness'in ajan Web UI'sini kullandıkça öde esasıyla çalışan PayPerQ modelleri üzerinde çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "d6ac60befecdeb725846306b72b345835d5a567a8a20eab3fb5f521e1cf231ab"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 DeepSeek Harness",
+          "intro": "在 Settings → Models 中将 PayPerQ 添加为自定义模型提供商，即可让 DeepSeek Harness 的智能体 Web UI 使用按次付费的 PayPerQ 模型运行。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "fec3cbc86f5e83637ffc4edade9dc1918b2ef85ef9ee140e6d8301c19ecff16d"
+        },
+        "ko": {
+          "title": "PayPerQ에서 DeepSeek Harness 사용하기",
+          "intro": "Settings → Models에서 PayPerQ를 사용자 지정 모델 제공자로 추가하면, DeepSeek Harness의 에이전트 웹 UI를 사용한 만큼만 결제하는 PayPerQ 모델로 실행할 수 있습니다.",
+          "tags": [
+            "서드파티 통합"
+          ],
+          "bodyHash": "490c3f29dc46defd5a8bb606fc3849bae21ed44c8602ac58bafdf0c34e37b3c5"
+        },
+        "ru": {
+          "title": "Использование DeepSeek Harness с PayPerQ",
+          "intro": "Запустите веб-интерфейс агента DeepSeek Harness на моделях PayPerQ с оплатой по факту использования: добавьте PayPerQ как пользовательского провайдера моделей в разделе Settings → Models.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "30665f3ebb6bd47acbff9ab0920a80cfb42a915d62b2d6ffbd607b8b4378fa54"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ DeepSeek Harness का उपयोग",
+          "intro": "Settings → Models में PayPerQ को कस्टम मॉडल प्रोवाइडर के रूप में जोड़कर DeepSeek Harness के एजेंट Web UI को पे-पर-यूज़ PayPerQ मॉडलों पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "876c82b27670844c5197f908e1cb4e79e7a0cf7c3d5c030160fe56a201dbd918"
+        },
+        "ja": {
+          "title": "PayPerQ で DeepSeek Harness を使う",
+          "intro": "Settings → Models で PayPerQ をカスタムモデルプロバイダーとして追加すると、DeepSeek Harness のエージェント Web UI を従量課金の PayPerQ モデルで動かせます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "4aaeb701fb6a1e28b7aa032262449d25e57f130948fb51973e3e09bc993499f0"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-deepseek-harness-with-payperq",
+      "title": "Using DeepSeek Harness with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-deepseek-harness-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-deepseek-harness-with-payperq/cover.jpg",
+      "intro": "Run DeepSeek Harness's agent Web UI on pay-per-use PayPerQ models by adding PayPerQ as a custom model provider in Settings → Models.",
+      "description": "",
+      "path": "guides/using-deepseek-harness-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
