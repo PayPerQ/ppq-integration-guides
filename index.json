@@ -2,6 +2,111 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "VS Code mit GitHub Copilot und PayPerQ verwenden",
+          "intro": "Chatten Sie in der Copilot-Chat-Ansicht von Visual Studio Code mit nutzungsbasiert abgerechneten PayPerQ-Modellen – über einen benutzerdefinierten Endpunkt statt über ein GitHub-Copilot-Abonnement.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "edbeca96e79a50edc968cc80b7fc764ec619a0b2199a30430621583c23e9a8f8"
+        },
+        "es": {
+          "title": "Usar VS Code con GitHub Copilot y PayPerQ",
+          "intro": "Chatea con los modelos de pago por uso de PayPerQ en la vista Copilot Chat de Visual Studio Code, usando un endpoint personalizado en lugar de una suscripción a GitHub Copilot.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "f37bfcb9f842636e40d473c38060c81abfd36fbb1991f03d4e9df7f20a6386d7"
+        },
+        "fr": {
+          "title": "Utiliser VS Code avec GitHub Copilot et PayPerQ",
+          "intro": "Discutez avec les modèles PayPerQ à l'usage dans la vue Copilot Chat de Visual Studio Code, grâce à un point de terminaison personnalisé plutôt qu'à un abonnement GitHub Copilot.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "a8bfeb607f3ddbbe205147f01910d2d285a8638d530568d907c2899b25e7f92e"
+        },
+        "it": {
+          "title": "Usare VS Code con GitHub Copilot e PayPerQ",
+          "intro": "Chatta con i modelli PayPerQ a consumo nella vista Copilot Chat di Visual Studio Code, usando un endpoint personalizzato al posto di un abbonamento a GitHub Copilot.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "d60b47aa4b9ad96a1faa1d13bc91f926d0a880173d7878520c6828a77ee7f555"
+        },
+        "pt": {
+          "title": "Usando o VS Code com o GitHub Copilot e o PayPerQ",
+          "intro": "Converse com os modelos do PayPerQ, com pagamento por uso, na visualização Copilot Chat do Visual Studio Code, usando um endpoint personalizado em vez de uma assinatura do GitHub Copilot.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "4f24cd98511bd874fab07c2f013e4e1abbd2c3ec191dc43b1e839fe9624df702"
+        },
+        "tr": {
+          "title": "VS Code ve GitHub Copilot'u PayPerQ ile Kullanma",
+          "intro": "GitHub Copilot aboneliği yerine özel bir uç nokta (custom endpoint) kullanarak, Visual Studio Code'un Copilot Chat görünümünde kullandıkça öde esasıyla çalışan PayPerQ modelleriyle sohbet edin.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "199f1cf243459e100dc82194cbef38b46a21aeb1cad700d9a5bf5a9c00be3089"
+        },
+        "zh": {
+          "title": "在 VS Code 的 GitHub Copilot 中使用 PayPerQ",
+          "intro": "通过自定义端点，在 Visual Studio Code 的 Copilot Chat 视图中与按使用量付费的 PayPerQ 模型对话，无需 GitHub Copilot 订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "a659b4a54dd312a6adcf743ffa27668a6fb141035b659a1ea1e0b97c235a5068"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 VS Code의 GitHub Copilot 사용하기",
+          "intro": "GitHub Copilot 구독 대신 사용자 지정 엔드포인트를 사용하여 Visual Studio Code의 Copilot Chat 보기에서 사용량 기반 요금제의 PayPerQ 모델과 대화해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "a4db9eafc064aca846bcb3d9dde76b4a3bfafcb83280808bea1a8978bdea4106"
+        },
+        "ru": {
+          "title": "Использование VS Code с GitHub Copilot и PayPerQ",
+          "intro": "Общайтесь с моделями PayPerQ с оплатой по факту использования в представлении Copilot Chat в Visual Studio Code, подключив собственную конечную точку вместо подписки GitHub Copilot.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "6ed65fc1c1afc5e3df5cc61a52a6784057580462ac47fec938e69153db87ad5c"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ GitHub Copilot वाले VS Code का उपयोग",
+          "intro": "GitHub Copilot सब्सक्रिप्शन की जगह कस्टम एंडपॉइंट का उपयोग करके, Visual Studio Code के Copilot Chat व्यू में पे-पर-यूज़ PayPerQ मॉडलों से चैट करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "6cbe3f06481897590d6bfb634e140bafa1e3097b6a9191a60ef3647c2af6ec2a"
+        },
+        "ja": {
+          "title": "VS Code と GitHub Copilot を PayPerQ で使う",
+          "intro": "GitHub Copilot のサブスクリプションの代わりにカスタムエンドポイントを使い、Visual Studio Code の Copilot Chat ビューで従量課金の PayPerQ モデルとチャットできます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "492d66a4be2dbae3fd8fbe0e1aefe7a42f60907e4efcf704dae4acf4434eaa95"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-vscode-copilot-with-payperq",
+      "title": "Using VS Code with GitHub Copilot with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "",
+      "ogImage": "",
+      "intro": "Chat with pay-per-use PayPerQ models in the Copilot Chat view of Visual Studio Code, using a custom endpoint instead of a GitHub Copilot subscription.",
+      "description": "",
+      "path": "guides/using-vscode-copilot-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
