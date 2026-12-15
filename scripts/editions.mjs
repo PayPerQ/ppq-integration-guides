@@ -4,7 +4,8 @@ import path from 'node:path';
 
 const originalLocales = ['de', 'es', 'fr', 'it', 'pt', 'tr'];
 const expandedLocales = [...originalLocales, 'zh', 'ko', 'ru'];
-const currentLocales = [...expandedLocales, 'hi'];
+const hindiLocales = [...expandedLocales, 'hi'];
+const currentLocales = [...hindiLocales, 'ja'];
 
 const hash = (text) => createHash('sha256').update(text).digest('hex');
 const hasText = (text) => typeof text === 'string' && text.trim().length > 0;
@@ -20,7 +21,7 @@ export function readEditions(root, slug, source, sourceBody, checkProse) {
   if (manifest.sourceHash !== hash(source)) throw new Error('translations do not match the current English source');
   const editions = {};
   const declared = Object.keys(manifest.editions ?? {}).filter((locale) => currentLocales.includes(locale));
-  const locales = [originalLocales, expandedLocales, currentLocales].find((group) =>
+  const locales = [originalLocales, expandedLocales, hindiLocales, currentLocales].find((group) =>
     declared.every((locale) => group.includes(locale)));
   for (const locale of locales) {
     const meta = manifest.editions?.[locale];

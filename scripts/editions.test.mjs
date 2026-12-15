@@ -19,9 +19,9 @@ test('only indexes editions matching the current source, structure and links', (
   assert.equal(read(), undefined);
   fs.mkdirSync(dir, { recursive: true });
   const editions = {};
-  for (const locale of ['de', 'es', 'fr', 'it', 'pt', 'tr', 'zh', 'ko', 'ru', 'hi']) {
+  for (const locale of ['de', 'es', 'fr', 'it', 'pt', 'tr', 'zh', 'ko', 'ru', 'hi', 'ja']) {
     editions[locale] = { title: 'Titre', intro: 'Résumé', tags: ['Guide'] };
-    const heading = { zh: '开始使用', ko: '시작하기', ru: 'Начало', hi: 'शुरुआत' }[locale] ?? 'Titre';
+    const heading = { zh: '开始使用', ko: '시작하기', ru: 'Начало', hi: 'शुरुआत', ja: 'はじめに' }[locale] ?? 'Titre';
     fs.writeFileSync(path.join(dir, locale + '.md'), translated.replace('Titre', heading).replace('#titre', '#' + heading.toLowerCase()));
   }
   const metadata = JSON.stringify({ sourceHash: hash(source), editions });
@@ -29,14 +29,20 @@ test('only indexes editions matching the current source, structure and links', (
   const indexed = read();
   assert.equal(indexed.fr.bodyHash, hash(translated));
   assert.deepEqual(Object.keys(indexed), Object.keys(editions));
-  const legacy = Object.fromEntries(Object.entries(editions).filter(([locale]) => !['zh', 'ko', 'ru', 'hi'].includes(locale)));
+  const legacy = Object.fromEntries(Object.entries(editions).filter(([locale]) => !['zh', 'ko', 'ru', 'hi', 'ja'].includes(locale)));
   const write = (value) => fs.writeFileSync(path.join(dir, 'metadata.json'), JSON.stringify({ sourceHash: hash(source), editions: value }));
-  const nineEditions = { ...editions };
+  const tenEditions = { ...editions };
+  delete tenEditions.ja;
+  write(tenEditions);
+  assert.deepEqual(Object.keys(read()), Object.keys(tenEditions));
+  const nineEditions = { ...tenEditions };
   delete nineEditions.hi;
   write(nineEditions);
   assert.deepEqual(Object.keys(read()), Object.keys(nineEditions));
   write({ ...legacy, hi: editions.hi });
   assert.throws(read, /missing translated title, intro or tags for zh/);
+  write({ ...nineEditions, ja: editions.ja });
+  assert.throws(read, /missing translated title, intro or tags for hi/);
   write(legacy);
   assert.deepEqual(Object.keys(read()), Object.keys(legacy));
   write({ ...legacy, zh: editions.zh });
