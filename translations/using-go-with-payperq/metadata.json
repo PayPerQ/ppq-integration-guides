@@ -1,0 +1,82 @@
+{
+  "sourceHash": "9ad94be9f6c82e0016cc08b70786bb208c46f7140c190133d458a6a99a7d4f10",
+  "editions": {
+    "de": {
+      "title": "Go mit PayPerQ verwenden",
+      "intro": "Rufen Sie PayPerQ aus einem Go-Programm auf, entweder mit der Standardbibliothek oder mit dem OpenAI-Go-SDK, und bezahlen Sie Claude, GPT und offene Modelle pro Anfrage – mit nur einem Schlüssel.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar Go con PayPerQ",
+      "intro": "Llama a PayPerQ desde un programa en Go con la biblioteca estándar o con el SDK de OpenAI para Go, y paga por cada solicitud a Claude, GPT y modelos abiertos con una sola clave.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser Go avec PayPerQ",
+      "intro": "Appelez PayPerQ depuis un programme Go avec la bibliothèque standard ou le SDK Go d'OpenAI, et payez à la requête pour Claude, GPT et les modèles ouverts avec une seule clé.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare Go con PayPerQ",
+      "intro": "Chiama PayPerQ da un programma Go con la libreria standard o con l'SDK Go di OpenAI e paga a richiesta per Claude, GPT e i modelli open con una sola chiave.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando Go com a PayPerQ",
+      "intro": "Chame a PayPerQ a partir de um programa em Go com a biblioteca padrão ou com o SDK Go da OpenAI e pague por requisição por Claude, GPT e modelos abertos com uma única chave.",
+      "tags": [
+        "Integrações de Terceiros"
+      ]
+    },
+    "tr": {
+      "title": "PayPerQ ile Go Kullanımı",
+      "intro": "Standart kütüphane veya OpenAI Go SDK'sı ile bir Go programından PayPerQ'yu çağırın ve tek bir anahtarla Claude, GPT ve açık modeller için istek başına ödeme yapın.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 Go 中使用 PayPerQ",
+      "intro": "使用标准库或 OpenAI Go SDK,从 Go 程序调用 PayPerQ,只需一个密钥即可按请求付费使用 Claude、GPT 和开源模型。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ에서 Go 사용하기",
+      "intro": "표준 라이브러리 또는 OpenAI Go SDK로 Go 프로그램에서 PayPerQ를 호출하고, 키 하나로 Claude, GPT, 오픈 모델을 요청당 결제 방식으로 사용해 보세요.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование Go с PayPerQ",
+      "intro": "Вызывайте PayPerQ из программы на Go через стандартную библиотеку или OpenAI Go SDK и платите за каждый запрос к Claude, GPT и открытым моделям, используя один ключ.",
+      "tags": [
+        "Сторонние интеграции"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Go का उपयोग करें",
+      "intro": "अपने Go प्रोग्राम से स्टैंडर्ड लाइब्रेरी या OpenAI Go SDK के ज़रिए PayPerQ को कॉल करें, और एक ही कुंजी से Claude, GPT और ओपन मॉडल के लिए हर अनुरोध के हिसाब से भुगतान करें।",
+      "tags": [
+        "थर्ड-पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "PayPerQ で Go を使う",
+      "intro": "標準ライブラリまたは OpenAI Go SDK を使って Go プログラムから PayPerQ を呼び出し、1 つのキーで Claude、GPT、オープンモデルをリクエストごとの従量課金で利用できます。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}

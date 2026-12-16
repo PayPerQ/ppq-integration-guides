@@ -1,0 +1,82 @@
+{
+  "sourceHash": "01ae8b5e1a775b927f023814a63eb2c6dca4eca8c77558bb1426b942ae8990e4",
+  "editions": {
+    "de": {
+      "title": "Warp mit PayPerQ verwenden",
+      "intro": "Installiere Warp, das Terminal mit integrierten KI-Agenten, und melde dich an, damit du es auf einen PayPerQ-Endpunkt ausrichten kannst.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar Warp con PayPerQ",
+      "intro": "Instala Warp, el terminal con agentes de IA integrados, e inicia sesión para poder conectarlo a un endpoint de PayPerQ.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser Warp avec PayPerQ",
+      "intro": "Installez Warp, le terminal doté d'agents IA intégrés, et connectez-vous afin de pouvoir le diriger vers un endpoint PayPerQ.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare Warp con PayPerQ",
+      "intro": "Installa Warp, il terminale con agenti AI integrati, e accedi per poterlo collegare a un endpoint PayPerQ.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Como usar o Warp com a PayPerQ",
+      "intro": "Instale o Warp, o terminal com agentes de IA integrados, e faça login para poder apontá-lo para um endpoint da PayPerQ.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "Warp'ı PayPerQ ile Kullanma",
+      "intro": "Yerleşik yapay zekâ ajanlarına sahip terminal Warp'ı kurun ve oturum açın; böylece onu bir PayPerQ uç noktasına yönlendirebilirsiniz.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 Warp 中使用 PayPerQ",
+      "intro": "安装内置 AI 智能体的终端 Warp 并登录，以便将其指向 PayPerQ 端点。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ와 함께 Warp 사용하기",
+      "intro": "내장 AI 에이전트를 갖춘 터미널 Warp를 설치하고 로그인하여 PayPerQ 엔드포인트에 연결할 준비를 하세요.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование Warp с PayPerQ",
+      "intro": "Установите Warp — терминал со встроенными ИИ-агентами — и войдите в аккаунт, чтобы подключить его к конечной точке PayPerQ.",
+      "tags": [
+        "Интеграции сторонних сервисов"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Warp का उपयोग करना",
+      "intro": "Warp इंस्टॉल करें, जो बिल्ट-इन AI एजेंट वाला टर्मिनल है, और साइन इन करें ताकि आप उसे PayPerQ एंडपॉइंट से जोड़ सकें।",
+      "tags": [
+        "थर्ड पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "WarpをPayPerQで使う",
+      "intro": "AIエージェントを内蔵したターミナル「Warp」をインストールしてサインインし、PayPerQのエンドポイントに接続する準備をします。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}

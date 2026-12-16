@@ -2,6 +2,1686 @@
   "version": 1,
   "guides": [
     {
+      "editions": {
+        "de": {
+          "title": "Das Anthropic SDK mit PayPerQ verwenden",
+          "intro": "Richten Sie das offizielle Python- oder TypeScript-SDK von Anthropic mit zwei Einstellungen auf PayPerQ aus und bezahlen Sie Claude-Modelle pro Anfrage, ganz ohne Abonnement.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "71b5377d8d2955d95b172db4fbff955fa3a3ab92c4d111c3a0699b717f849218"
+        },
+        "es": {
+          "title": "Usar el SDK de Anthropic con PayPerQ",
+          "intro": "Apunta el SDK oficial de Anthropic para Python o TypeScript a PayPerQ con dos ajustes y paga por solicitud por los modelos Claude, sin suscripción.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "b028fb19d80567c097315a4dc86830a68ef6bbb48fe01f973c626762720f50ce"
+        },
+        "fr": {
+          "title": "Utiliser le SDK Anthropic avec PayPerQ",
+          "intro": "Pointez le SDK officiel Anthropic (Python ou TypeScript) vers PayPerQ avec deux paramètres et payez à la requête les modèles Claude, sans abonnement.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "f02bc1ba3bc866f436ece31feeb9b8ff3d1d07f15ec2840ec3f10d585867cb49"
+        },
+        "it": {
+          "title": "Usare l'SDK di Anthropic con PayPerQ",
+          "intro": "Punta l'SDK ufficiale di Anthropic per Python o TypeScript su PayPerQ con due sole impostazioni e paga a richiesta per i modelli Claude, senza abbonamento.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "9da3843291397fac24aca22af3db524f2fc70c1ff38b8fa43ea6c078d2934eb5"
+        },
+        "pt": {
+          "title": "Usando o SDK da Anthropic com o PayPerQ",
+          "intro": "Aponte o SDK oficial da Anthropic em Python ou TypeScript para o PayPerQ com duas configurações e pague por requisição pelos modelos Claude, sem assinatura.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "fefebfa3e42a566c1fa728c91484e14f80ab5398bcc28dcfb1562d0eda8ac4b5"
+        },
+        "tr": {
+          "title": "Anthropic SDK'yı PayPerQ ile Kullanma",
+          "intro": "Anthropic'in resmi Python veya TypeScript SDK'sını iki ayarla PayPerQ'ya yönlendirin ve abonelik olmadan, istek başına ödeyerek Claude modellerini kullanın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "65be1c3f67a24dbb34dce1c2cd71494e2c228972262b8201e5155f37dc23af0a"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Anthropic SDK",
+          "intro": "只需两项设置，即可让 Anthropic 官方的 Python 或 TypeScript SDK 指向 PayPerQ，按请求付费使用 Claude 模型，无需订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "35648cb72d51a291173a7c7266ee02c7e701016c29979b9ab06d756eccd53a7a"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Anthropic SDK 사용하기",
+          "intro": "Anthropic의 공식 Python 또는 TypeScript SDK에 설정 두 가지만 지정하면 구독 없이 요청당 비용만 내고 PayPerQ에서 Claude 모델을 사용할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "7c69af929a7fcd8f4712fc06ebda8e514b7720cc4367bf6b19b37a0bf5745143"
+        },
+        "ru": {
+          "title": "Использование Anthropic SDK с PayPerQ",
+          "intro": "Направьте официальный Python- или TypeScript-SDK от Anthropic на PayPerQ, изменив две настройки, и платите за каждый запрос к моделям Claude без подписки.",
+          "tags": [
+            "Интеграции со сторонними сервисами"
+          ],
+          "bodyHash": "5c12a488b71056d2700b978cdb1a963880af06b674597ebfddd271183032e423"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Anthropic SDK का उपयोग करना",
+          "intro": "Anthropic के आधिकारिक Python या TypeScript SDK को सिर्फ़ दो सेटिंग्स के साथ PayPerQ की ओर पॉइंट करें और बिना किसी सब्सक्रिप्शन के Claude मॉडल्स के लिए प्रति अनुरोध भुगतान करें।",
+          "tags": [
+            "थर्ड पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "8407a4a044b9ab1cf106b48e8acdd5b20da24976adad01d1fdcd6417d2abfcdd"
+        },
+        "ja": {
+          "title": "PayPerQ で Anthropic SDK を使う",
+          "intro": "Anthropic 公式の Python または TypeScript SDK を、2 つの設定だけで PayPerQ に向ければ、サブスクリプション不要でリクエストごとの支払いで Claude モデルを利用できます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "40bf96148fe5bd89e7d2edda77b5a3842801a42e79020efc284877c5db6df652"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-anthropic-sdk-with-payperq",
+      "title": "Using the Anthropic SDK with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-anthropic-sdk-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-anthropic-sdk-with-payperq/cover.jpg",
+      "intro": "Point Anthropic's official Python or TypeScript SDK at PayPerQ with two settings and pay per request for Claude models, with no subscription.",
+      "description": "",
+      "path": "guides/using-anthropic-sdk-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Codewhale mit PayPerQ verwenden",
+          "intro": "Nutzen Sie den Coding-Agenten Codewhale mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit dem Abonnement eines einzelnen Anbieters.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "509e0becba5ae45ff43f17f8b49c5256ba627594baf55e218768cd7e03337c3c"
+        },
+        "es": {
+          "title": "Cómo usar Codewhale con PayPerQ",
+          "intro": "Ejecuta el agente de programación Codewhale con los modelos de pago por uso de PayPerQ, en lugar de una suscripción a un único proveedor.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "62fa7c7f41dab55e8daebfb9ffb220359bddb4ce5e943a64617b0976d81be284"
+        },
+        "fr": {
+          "title": "Utiliser Codewhale avec PayPerQ",
+          "intro": "Exécutez l'agent de code Codewhale sur des modèles PayPerQ à l'usage, plutôt qu'avec l'abonnement d'un seul fournisseur.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "4283bbc50aa0b8666d143f91b5e9de561059bdd70f45e553bb7a577dd86d12ac"
+        },
+        "it": {
+          "title": "Usare Codewhale con PayPerQ",
+          "intro": "Esegui l'agente di programmazione Codewhale con i modelli PayPerQ a consumo, invece di un abbonamento a un singolo provider.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "4324009d15d230eb0e49d8ca7f2e7bd4c2332d1f35edab3afdf6c1f737e5e4e1"
+        },
+        "pt": {
+          "title": "Usando o Codewhale com o PayPerQ",
+          "intro": "Execute o agente de programação Codewhale em modelos PayPerQ com pagamento por uso, em vez de uma assinatura de um único provedor.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "2a9eb3dbb557ddcdcb22dede129ef078401a5a6efd6ff8d941cfdc70740d2885"
+        },
+        "tr": {
+          "title": "Codewhale'i PayPerQ ile Kullanma",
+          "intro": "Codewhale kodlama ajanını, tek bir sağlayıcı aboneliği yerine kullandıkça öde PayPerQ modelleriyle çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "1b5fea11cfdf2836dba6c3cd2c934f5303e78934bf2aa01f3f52add2bd62360c"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Codewhale",
+          "intro": "让 Codewhale 编程智能体运行在按使用量付费的 PayPerQ 模型上，而不必绑定单一服务商的订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "300e1136e68937a578c3b79144e27f1edb0cff0a146d079c2fe52796670226c2"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Codewhale 사용하기",
+          "intro": "단일 제공업체 구독 대신 사용한 만큼만 지불하는 PayPerQ 모델로 Codewhale 코딩 에이전트를 실행해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "c26a9b203fa117a0b436b46fa75d53e11e81ca5483b5aa2c8cbc053cbc1f3321"
+        },
+        "ru": {
+          "title": "Использование Codewhale с PayPerQ",
+          "intro": "Запускайте кодового агента Codewhale на моделях PayPerQ с оплатой по факту использования вместо подписки у одного провайдера.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "00b15ed39944a71eb9e7b19f01e5926a3cf05ae326fd4bd1e68a3662fc73b2e2"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Codewhale का उपयोग",
+          "intro": "Codewhale कोडिंग एजेंट को किसी एक प्रदाता की सब्सक्रिप्शन के बजाय PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "e4992dcdd6c60764a099ed1172b3a2150c03034da5c381b9a98f6935375d46e3"
+        },
+        "ja": {
+          "title": "PayPerQ で Codewhale を使う",
+          "intro": "単一プロバイダーのサブスクリプションの代わりに、従量課金の PayPerQ モデルで Codewhale コーディングエージェントを実行しましょう。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "82d726534a09b4f3968562c2d3cd8e13fd4667a782ef7ff9bce42c2f1fdb4893"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-codewhale-with-payperq",
+      "title": "Using Codewhale with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-codewhale-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-codewhale-with-payperq/cover.jpg",
+      "intro": "Run the Codewhale coding agent on pay-per-use PayPerQ models instead of a single provider subscription.",
+      "description": "",
+      "path": "guides/using-codewhale-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Continue mit PayPerQ verwenden",
+          "intro": "Nutzen Sie den Continue-CLI-Coding-Agenten mit nutzungsbasierten PayPerQ-Modellen statt mit einem Abonnement – der Schlüssel liegt dabei in den eigenen Konfigurationsdateien von Continue.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "68eaa20944f6aa4aadd709afa0fae3bc8c344f9afe20a3960a68d020f557bb9a"
+        },
+        "es": {
+          "title": "Usar Continue con PayPerQ",
+          "intro": "Ejecuta el agente de programación Continue CLI con modelos de pago por uso de PayPerQ en lugar de una suscripción, con la clave almacenada en los propios archivos de configuración de Continue.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "0e0773644ffa6c47ddd611d522ca2d8794673d721cd7d3c5c59732fa9d030fb1"
+        },
+        "fr": {
+          "title": "Utiliser Continue avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en ligne de commande Continue avec les modèles PayPerQ facturés à l'usage plutôt qu'avec un abonnement, la clé étant stockée dans les propres fichiers de configuration de Continue.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "5306ba35f43bcad49ca5f48cfcf81203a0dcaefce1d366c79cb5e372ec525ceb"
+        },
+        "it": {
+          "title": "Usare Continue con PayPerQ",
+          "intro": "Esegui l'agente di coding Continue CLI sui modelli PayPerQ a consumo invece che con un abbonamento, con la chiave salvata nei file di configurazione di Continue.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "42210fbeac2a1ef2fb02536fc50ec669f6519b0b42ac976e9835d0802cae7157"
+        },
+        "pt": {
+          "title": "Usando o Continue com o PayPerQ",
+          "intro": "Execute o agente de programação Continue CLI em modelos pagos por uso do PayPerQ, em vez de uma assinatura, com a chave armazenada nos próprios arquivos de configuração do Continue.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "861661ee9fb27b9358a84ba1a3de8282fb621982e5eaefa54c6918736ad85c53"
+        },
+        "tr": {
+          "title": "Continue'yu PayPerQ ile Kullanma",
+          "intro": "Continue CLI kodlama ajanını abonelik yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın; API anahtarınız Continue'nun kendi yapılandırma dosyalarında saklanır.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "f672ec937dcd9916ed69a579a3e61da539aec59aceed924e6ec756b2fa8bb918"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Continue",
+          "intro": "让 Continue CLI 编程智能体运行在按使用量付费的 PayPerQ 模型上，无需订阅，API 密钥保存在 Continue 自己的配置文件中。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "b955c2c04964c5e5acaef9fa44afc7173fc801b7c4b1c3689c9a44c222d74c91"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Continue 사용하기",
+          "intro": "구독 대신 사용한 만큼만 지불하는 PayPerQ 모델로 Continue CLI 코딩 에이전트를 실행해 보세요. API 키는 Continue 자체 설정 파일에 저장됩니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "d53761c943f90d81ed3c14df48edcc74ca92bb8a8350ceada334835a032d1a18"
+        },
+        "ru": {
+          "title": "Использование Continue с PayPerQ",
+          "intro": "Запускайте CLI-агента для программирования Continue на моделях PayPerQ с оплатой по факту использования вместо подписки. Ключ хранится в собственных конфигурационных файлах Continue.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "97656cd51e3ff6e7b59b0556cde5d1fdbc879444e0a9759900b6e888e2bfef11"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Continue का उपयोग करना",
+          "intro": "Continue CLI कोडिंग एजेंट को सब्सक्रिप्शन के बजाय पे-पर-यूज़ PayPerQ मॉडल पर चलाएँ। API कुंजी Continue की अपनी कॉन्फ़िग फ़ाइलों में सहेजी जाती है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "5ee9bd59b4e42f9c6c50be550449474003b71c874e776e210f7c9bf207935b61"
+        },
+        "ja": {
+          "title": "PayPerQ で Continue を使う",
+          "intro": "サブスクリプションの代わりに、従量課金の PayPerQ モデルで Continue CLI コーディングエージェントを実行します。APIキーは Continue 自身の設定ファイルに保存されます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "4a21ced4966a9242c6a676777132c49d640dcf7a136e6509a84e26eeb3ebf5d0"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-continue-with-payperq",
+      "title": "Using Continue with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-continue-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-continue-with-payperq/cover.jpg",
+      "intro": "Run the Continue CLI coding agent on pay-per-use PayPerQ models instead of a subscription, with the key stored in Continue's own config files.",
+      "description": "",
+      "path": "guides/using-continue-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "CyberStrike mit PayPerQ verwenden",
+          "intro": "Betreibe den CyberStrike-Terminal-Pentesting-Agenten mit PayPerQ-Modellen, die du nur nach Nutzung bezahlst. PayPerQ wird dazu als benutzerdefinierter Provider in der eigenen Konfiguration von CyberStrike eingetragen.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "f7baf3d899844256879136c1afca9662d1a6a520df0ccb0bdbfa180c64e30e4d"
+        },
+        "es": {
+          "title": "Uso de CyberStrike con PayPerQ",
+          "intro": "Ejecuta el agente de pentesting para terminal CyberStrike con modelos de pago por uso de PayPerQ, añadiendo PayPerQ como proveedor personalizado en la propia configuración de CyberStrike.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "791ca7c42a479a555117489e45fa848c1cadae8c9cee8cb04f7a68d78bfacc67"
+        },
+        "fr": {
+          "title": "Utiliser CyberStrike avec PayPerQ",
+          "intro": "Exécutez l'agent de test d'intrusion en terminal CyberStrike sur des modèles PayPerQ payables à l'usage, en ajoutant PayPerQ comme fournisseur personnalisé dans la configuration propre de CyberStrike.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "faf7406f078ee049ee34d1e776eb3a5376aca0fbe20c5f4e89d5f09acf602d7a"
+        },
+        "it": {
+          "title": "Usare CyberStrike con PayPerQ",
+          "intro": "Esegui l'agente di pentesting da terminale CyberStrike sui modelli PayPerQ a pagamento a consumo, aggiungendo PayPerQ come provider personalizzato nella configurazione di CyberStrike.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "c4002af819c2e5efe7e26dfa7d60c693d41e8e5e0202a58735c4e982e090b137"
+        },
+        "pt": {
+          "title": "Usando o CyberStrike com a PayPerQ",
+          "intro": "Execute o agente de pentest de terminal CyberStrike em modelos da PayPerQ com pagamento por uso, adicionando a PayPerQ como provedor personalizado na própria configuração do CyberStrike.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "55f3c0ba9b2a83098076d875e546d743aa876be79ed5daaeab1b1d86e9e07743"
+        },
+        "tr": {
+          "title": "CyberStrike'ı PayPerQ ile Kullanma",
+          "intro": "CyberStrike terminal sızma testi ajanını, CyberStrike'ın kendi yapılandırmasına özel sağlayıcı olarak eklenen PayPerQ üzerinden, kullandıkça öde modelleriyle çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "0bdd0836b9aeb680f194b7808738c314e9ac159dd0236a380f2914ff14199556"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 CyberStrike",
+          "intro": "让 CyberStrike 终端渗透测试代理运行在按量付费的 PayPerQ 模型上：只需在 CyberStrike 自己的配置文件中，把 PayPerQ 添加为自定义提供商。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "08f6c986eaa6cf7d317cc66746df748bfc3e700e61134c23375be86a21d656e9"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 CyberStrike 사용하기",
+          "intro": "CyberStrike의 자체 설정 파일에 PayPerQ를 커스텀 공급자로 추가하여, 터미널 기반 침투 테스트 에이전트 CyberStrike를 사용한 만큼만 결제하는 PayPerQ 모델로 실행해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "f7e4e4a56f3da11dc3a49340e6f8df8c49e33d39679f5dffbe9a0baefb7596e0"
+        },
+        "ru": {
+          "title": "Использование CyberStrike с PayPerQ",
+          "intro": "Запускайте терминальный агент для пентеста CyberStrike на моделях PayPerQ с оплатой по факту использования: PayPerQ добавляется как пользовательский провайдер в собственном конфиге CyberStrike.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "4fc2bebbff7486700b1790294b9b8be14d529bfc1d1f8e478a5f01fb83382caa"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ CyberStrike का उपयोग",
+          "intro": "CyberStrike टर्मिनल पेनटेस्टिंग एजेंट को PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ। इसके लिए PayPerQ को CyberStrike के अपने कॉन्फ़िग में कस्टम प्रोवाइडर के रूप में जोड़ा जाता है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "06a3ab13a6466b9dae85e36a4d2eed70530a766b6fdb5ed4d1d8a429ff89d2cc"
+        },
+        "ja": {
+          "title": "PayPerQ で CyberStrike を使う",
+          "intro": "CyberStrike のターミナル型ペネトレーションテスト用エージェントを、従量課金の PayPerQ モデルで動かします。PayPerQ は CyberStrike 自身の設定ファイルにカスタムプロバイダーとして追加します。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "30fc58886cabbc5389a9112616a8fb26cc0f7b6c401e966c4c6e7b145ea0eef1"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-cyberstrike-with-payperq",
+      "title": "Using CyberStrike with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-cyberstrike-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-cyberstrike-with-payperq/cover.jpg",
+      "intro": "Run the CyberStrike terminal pentesting agent on pay-per-use PayPerQ models, with PayPerQ added as a custom provider in CyberStrike's own config.",
+      "description": "",
+      "path": "guides/using-cyberstrike-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "DeepSeek Harness mit PayPerQ verwenden",
+          "intro": "Betreiben Sie die Agent-Web-UI von DeepSeek Harness mit nutzungsbasiert abgerechneten PayPerQ-Modellen, indem Sie PayPerQ unter Settings → Models als benutzerdefinierten Modellanbieter hinzufügen.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "7f78904076315e2b61c4cd4f7c2806be85e3b42f5e9e0c8611e97e55e64212e6"
+        },
+        "es": {
+          "title": "Uso de DeepSeek Harness con PayPerQ",
+          "intro": "Ejecuta la interfaz web del agente de DeepSeek Harness con modelos de PayPerQ de pago por uso, añadiendo PayPerQ como proveedor de modelos personalizado en Settings → Models.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "835214ddcd8a3870284b5a0203c3150c829ed37e53bd3763e8404ddce03ef0b8"
+        },
+        "fr": {
+          "title": "Utiliser DeepSeek Harness avec PayPerQ",
+          "intro": "Exécutez l'interface Web d'agent de DeepSeek Harness sur les modèles PayPerQ à l'usage en ajoutant PayPerQ comme fournisseur de modèles personnalisé dans Settings → Models.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "c6c0645e12d55b095302dacb8c2470bcc6f7234c21a68f2a76a5fa593721b143"
+        },
+        "it": {
+          "title": "Usare DeepSeek Harness con PayPerQ",
+          "intro": "Esegui la Web UI dell'agente di DeepSeek Harness sui modelli PayPerQ a consumo, aggiungendo PayPerQ come provider di modelli personalizzato in Settings → Models.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "daedbd579e79da2bb465cde1712dd942ac973a1f63216b74c394469d932b546c"
+        },
+        "pt": {
+          "title": "Usando o DeepSeek Harness com o PayPerQ",
+          "intro": "Execute a interface Web de agente do DeepSeek Harness com modelos do PayPerQ de pagamento por uso, adicionando o PayPerQ como provedor de modelos personalizado em Settings → Models.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "af37d6bd6c650d54c0cd7b6c1891d200449db86734a82d9025bbad8184ba250a"
+        },
+        "tr": {
+          "title": "DeepSeek Harness'i PayPerQ ile Kullanma",
+          "intro": "Settings → Models bölümünden PayPerQ'yu özel model sağlayıcısı olarak ekleyerek DeepSeek Harness'in ajan Web UI'sini kullandıkça öde esasıyla çalışan PayPerQ modelleri üzerinde çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "d6ac60befecdeb725846306b72b345835d5a567a8a20eab3fb5f521e1cf231ab"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 DeepSeek Harness",
+          "intro": "在 Settings → Models 中将 PayPerQ 添加为自定义模型提供商，即可让 DeepSeek Harness 的智能体 Web UI 使用按次付费的 PayPerQ 模型运行。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "fec3cbc86f5e83637ffc4edade9dc1918b2ef85ef9ee140e6d8301c19ecff16d"
+        },
+        "ko": {
+          "title": "PayPerQ에서 DeepSeek Harness 사용하기",
+          "intro": "Settings → Models에서 PayPerQ를 사용자 지정 모델 제공자로 추가하면, DeepSeek Harness의 에이전트 웹 UI를 사용한 만큼만 결제하는 PayPerQ 모델로 실행할 수 있습니다.",
+          "tags": [
+            "서드파티 통합"
+          ],
+          "bodyHash": "490c3f29dc46defd5a8bb606fc3849bae21ed44c8602ac58bafdf0c34e37b3c5"
+        },
+        "ru": {
+          "title": "Использование DeepSeek Harness с PayPerQ",
+          "intro": "Запустите веб-интерфейс агента DeepSeek Harness на моделях PayPerQ с оплатой по факту использования: добавьте PayPerQ как пользовательского провайдера моделей в разделе Settings → Models.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "30665f3ebb6bd47acbff9ab0920a80cfb42a915d62b2d6ffbd607b8b4378fa54"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ DeepSeek Harness का उपयोग",
+          "intro": "Settings → Models में PayPerQ को कस्टम मॉडल प्रोवाइडर के रूप में जोड़कर DeepSeek Harness के एजेंट Web UI को पे-पर-यूज़ PayPerQ मॉडलों पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "876c82b27670844c5197f908e1cb4e79e7a0cf7c3d5c030160fe56a201dbd918"
+        },
+        "ja": {
+          "title": "PayPerQ で DeepSeek Harness を使う",
+          "intro": "Settings → Models で PayPerQ をカスタムモデルプロバイダーとして追加すると、DeepSeek Harness のエージェント Web UI を従量課金の PayPerQ モデルで動かせます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "4aaeb701fb6a1e28b7aa032262449d25e57f130948fb51973e3e09bc993499f0"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-deepseek-harness-with-payperq",
+      "title": "Using DeepSeek Harness with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-deepseek-harness-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-deepseek-harness-with-payperq/cover.jpg",
+      "intro": "Run DeepSeek Harness's agent Web UI on pay-per-use PayPerQ models by adding PayPerQ as a custom model provider in Settings → Models.",
+      "description": "",
+      "path": "guides/using-deepseek-harness-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Go mit PayPerQ verwenden",
+          "intro": "Rufen Sie PayPerQ aus einem Go-Programm auf, entweder mit der Standardbibliothek oder mit dem OpenAI-Go-SDK, und bezahlen Sie Claude, GPT und offene Modelle pro Anfrage – mit nur einem Schlüssel.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "1701811dc0633c8427d63e8d29b8087cae44d49bd749acca156ad27c21f7ed83"
+        },
+        "es": {
+          "title": "Usar Go con PayPerQ",
+          "intro": "Llama a PayPerQ desde un programa en Go con la biblioteca estándar o con el SDK de OpenAI para Go, y paga por cada solicitud a Claude, GPT y modelos abiertos con una sola clave.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "85443b7d97ed5187bf089f0f81c8770f6247d9fce4424f84ea2733d66f285443"
+        },
+        "fr": {
+          "title": "Utiliser Go avec PayPerQ",
+          "intro": "Appelez PayPerQ depuis un programme Go avec la bibliothèque standard ou le SDK Go d'OpenAI, et payez à la requête pour Claude, GPT et les modèles ouverts avec une seule clé.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dfaf0dd326cc193080a99a459217901e026bfcf180244bf0e0239a52a4e3b9e5"
+        },
+        "it": {
+          "title": "Usare Go con PayPerQ",
+          "intro": "Chiama PayPerQ da un programma Go con la libreria standard o con l'SDK Go di OpenAI e paga a richiesta per Claude, GPT e i modelli open con una sola chiave.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "11e1fd36b7b62b34fa4738fdf22cd6f5af6caca67da5f2744b9c3e6abc0f5768"
+        },
+        "pt": {
+          "title": "Usando Go com a PayPerQ",
+          "intro": "Chame a PayPerQ a partir de um programa em Go com a biblioteca padrão ou com o SDK Go da OpenAI e pague por requisição por Claude, GPT e modelos abertos com uma única chave.",
+          "tags": [
+            "Integrações de Terceiros"
+          ],
+          "bodyHash": "876e1aeab6e1d823990d01137eff2b4ebd93a1438ab8ff898c3085cee96c5c77"
+        },
+        "tr": {
+          "title": "PayPerQ ile Go Kullanımı",
+          "intro": "Standart kütüphane veya OpenAI Go SDK'sı ile bir Go programından PayPerQ'yu çağırın ve tek bir anahtarla Claude, GPT ve açık modeller için istek başına ödeme yapın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "693a0ca37e2807575ce254a2ad31bb899a66af42d89d6b3bc226dcbe64d027c8"
+        },
+        "zh": {
+          "title": "在 Go 中使用 PayPerQ",
+          "intro": "使用标准库或 OpenAI Go SDK,从 Go 程序调用 PayPerQ,只需一个密钥即可按请求付费使用 Claude、GPT 和开源模型。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "a35b8615f72bee7c87a7c3b6158135b0388447be0021c21548ad09764cef8e14"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Go 사용하기",
+          "intro": "표준 라이브러리 또는 OpenAI Go SDK로 Go 프로그램에서 PayPerQ를 호출하고, 키 하나로 Claude, GPT, 오픈 모델을 요청당 결제 방식으로 사용해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "662db22f2f41432b9cec8889c6cdb2c499a30a2593f2817364d111ba15b2c243"
+        },
+        "ru": {
+          "title": "Использование Go с PayPerQ",
+          "intro": "Вызывайте PayPerQ из программы на Go через стандартную библиотеку или OpenAI Go SDK и платите за каждый запрос к Claude, GPT и открытым моделям, используя один ключ.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "401c4682fd52849348bbedfde1ca0f24dadabbc94df5dbaf655acc1218b75d97"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Go का उपयोग करें",
+          "intro": "अपने Go प्रोग्राम से स्टैंडर्ड लाइब्रेरी या OpenAI Go SDK के ज़रिए PayPerQ को कॉल करें, और एक ही कुंजी से Claude, GPT और ओपन मॉडल के लिए हर अनुरोध के हिसाब से भुगतान करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "e86f11fdd2119358a83479516866f780616678f094a7eda5cde7839eb8973b22"
+        },
+        "ja": {
+          "title": "PayPerQ で Go を使う",
+          "intro": "標準ライブラリまたは OpenAI Go SDK を使って Go プログラムから PayPerQ を呼び出し、1 つのキーで Claude、GPT、オープンモデルをリクエストごとの従量課金で利用できます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "fb01f6a4592f3193f86985e7fb8b893f0ff8f615122f4047d6503683f0296ff7"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-go-with-payperq",
+      "title": "Using Go with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-go-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-go-with-payperq/cover.jpg",
+      "intro": "Call PayPerQ from a Go program with the standard library or the OpenAI Go SDK, and pay per request for Claude, GPT and open models with one key.",
+      "description": "",
+      "path": "guides/using-go-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "LangChain mit PayPerQ verwenden",
+          "intro": "Führe LangChain-Chains und -Agenten über PayPerQ aus, indem du das OpenAI-Chatmodell auf die PayPerQ-API verweist. Du zahlst pro Anfrage und nutzt einen einzigen Schlüssel für alle Modelle.",
+          "tags": [
+            "Drittanbieter-Integrationen"
+          ],
+          "bodyHash": "7e9879aa4c2ceb120c1b531e6618cf1f6ed4539cb28cca186e72eaa7639e05a1"
+        },
+        "es": {
+          "title": "Usar LangChain con PayPerQ",
+          "intro": "Ejecuta cadenas y agentes de LangChain en PayPerQ apuntando su modelo de chat de OpenAI a la API de PayPerQ: pagas por solicitud y usas una sola clave para todos los modelos.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "02a7b901e56f14caf5cea46c73b65deaee232398a61fdddd3e90c8e1c0fc437a"
+        },
+        "fr": {
+          "title": "Utiliser LangChain avec PayPerQ",
+          "intro": "Exécutez des chaînes et des agents LangChain sur PayPerQ en pointant son modèle de chat OpenAI vers l'API PayPerQ : vous payez à la requête, avec une seule clé pour tous les modèles.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "e4395714d66f030df5c9d01a5fb925de0b86f704d4d6e013ff4c5ab44231b0f3"
+        },
+        "it": {
+          "title": "Usare LangChain con PayPerQ",
+          "intro": "Esegui catene e agenti LangChain su PayPerQ puntando il suo modello di chat OpenAI all'API di PayPerQ, pagando a richiesta con un'unica chiave per tutti i modelli.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "62024960a525ea69a9dac0af00cb38ce4bcdf680ee75c7b703ec7ab922341970"
+        },
+        "pt": {
+          "title": "Usando o LangChain com o PayPerQ",
+          "intro": "Execute chains e agentes do LangChain no PayPerQ apontando o modelo de chat da OpenAI para a API do PayPerQ, pagando por requisição e usando uma única chave para todos os modelos.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "fecea85f01ee16520b33cedf6cf92c3041f6df25bfacf9bff8ee6a073b7099bd"
+        },
+        "tr": {
+          "title": "LangChain'i PayPerQ ile Kullanma",
+          "intro": "LangChain'in OpenAI sohbet modelini PayPerQ API'sine yönlendirerek LangChain zincirlerini ve ajanlarını PayPerQ üzerinde çalıştırın; istek başına ödeme yapın ve tüm modeller için tek bir anahtar kullanın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "0eb0cd1803cee7c9aca3c8f577a39fb8759e29ee31dfae5b95cfa9738ca13b30"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 LangChain",
+          "intro": "将 LangChain 的 OpenAI 聊天模型指向 PayPerQ API,即可在 PayPerQ 上运行 LangChain 的链(chain)和智能体(agent):按请求付费,一个密钥即可使用所有模型。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "42d609af9dc37a9cf676e17cf4de6eb5c8935d62eec55f473b58e80bd8fb39f0"
+        },
+        "ko": {
+          "title": "PayPerQ에서 LangChain 사용하기",
+          "intro": "LangChain의 OpenAI 채팅 모델이 PayPerQ API를 가리키도록 설정하면, 요청마다 비용을 지불하면서 하나의 키로 모든 모델을 쓰는 LangChain 체인과 에이전트를 실행할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "7dc8b6d94dcb873d5e9c259214ea64f9c9401f46074aced0d9bcefa7bfd60941"
+        },
+        "ru": {
+          "title": "Использование LangChain с PayPerQ",
+          "intro": "Запускайте цепочки и агентов LangChain на PayPerQ: направьте его чат-модель OpenAI на API PayPerQ и платите за каждый запрос, используя один ключ для всех моделей.",
+          "tags": [
+            "Интеграции со сторонними сервисами"
+          ],
+          "bodyHash": "b5ee1858ab38a9a3216b6ae7ee32303c07223af5ad979ae50e56024a2f76bcc8"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ LangChain का उपयोग",
+          "intro": "LangChain के OpenAI चैट मॉडल को PayPerQ API की ओर इंगित करके PayPerQ पर LangChain चेन और एजेंट चलाएँ। हर अनुरोध के हिसाब से भुगतान करें और सभी मॉडलों के लिए एक ही कुंजी का उपयोग करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "b09b480fcac30eb661ce24eca98d07937a1d788ac1e940dd37da714eedd7a672"
+        },
+        "ja": {
+          "title": "PayPerQでLangChainを使う",
+          "intro": "LangChainのOpenAIチャットモデルの接続先をPayPerQ APIに向けるだけで、LangChainのチェーンやエージェントをPayPerQ上で実行できます。1つのキーですべてのモデルを利用でき、料金はリクエストごとの従量課金です。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "2ae3b01337ca64f29fd9f2caf8d0c81acb14b5b52e0f90da4177fe8c1ffd158d"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-langchain-with-payperq",
+      "title": "Using LangChain with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-langchain-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-langchain-with-payperq/cover.jpg",
+      "intro": "Run LangChain chains and agents on PayPerQ by pointing its OpenAI chat model at the PayPerQ API, paying per request with one key for every model.",
+      "description": "",
+      "path": "guides/using-langchain-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Maki mit PayPerQ verwenden",
+          "intro": "Betreibe den Terminal-Coding-Agenten Maki mit nutzungsbasiert abgerechneten PayPerQ-Modellen, die über Makis eigenen Login-Befehl als benutzerdefinierter Anbieter hinzugefügt werden.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "212a1b87b8d5d4cad8d50eb56ee7c10ad6cd8996bfcd292d41bd67764c61483c"
+        },
+        "es": {
+          "title": "Usar Maki con PayPerQ",
+          "intro": "Ejecuta el agente de programación de terminal Maki con los modelos de pago por uso de PayPerQ, añadidos como proveedor personalizado desde el propio comando de inicio de sesión de Maki.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "5f8e8793223596f79ee501b7cca24bff74008a24b1a7131d65cb3118b8ab5735"
+        },
+        "fr": {
+          "title": "Utiliser Maki avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en terminal Maki sur les modèles PayPerQ à l'usage, ajoutés comme fournisseur personnalisé depuis la commande de connexion de Maki.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "97958b93f2542b8c193f141089d6bf8f4ad5d69bd6f9dc75185649235865e1d8"
+        },
+        "it": {
+          "title": "Usare Maki con PayPerQ",
+          "intro": "Esegui l'agente di programmazione da terminale Maki con i modelli PayPerQ a pagamento a consumo, aggiunti come provider personalizzato dal comando di login di Maki.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "366aa58f95a2fccde430462978b368d3423da48cdded57bf28d05259f802b1cb"
+        },
+        "pt": {
+          "title": "Usando o Maki com a PayPerQ",
+          "intro": "Execute o agente de programação de terminal Maki em modelos de pagamento por uso da PayPerQ, adicionados como provedor personalizado a partir do próprio comando de login do Maki.",
+          "tags": [
+            "Integrações de Terceiros"
+          ],
+          "bodyHash": "e8558d5ce93647af7a8bc00c6166231298ddaeb13b88a5c1c5c4dcf4ea093eb9"
+        },
+        "tr": {
+          "title": "Maki'yi PayPerQ ile Kullanma",
+          "intro": "Maki terminal kodlama ajanını, Maki'nin kendi login komutuyla özel sağlayıcı olarak eklenen, kullandıkça öde esasıyla çalışan PayPerQ modelleri üzerinde çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "05367666ef9a11c2d2f183ad1767f03b021272254672d759b45db3bbbde2685e"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Maki",
+          "intro": "通过 Maki 自带的登录命令，将 PayPerQ 添加为自定义提供商，让 Maki 终端编码智能体运行在按用量付费的 PayPerQ 模型上。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "152286522da05fbe003190fb5b8f0a325a0845b96cc0a808121c11fa1be431d8"
+        },
+        "ko": {
+          "title": "PayPerQ와 Maki 함께 사용하기",
+          "intro": "Maki 터미널 코딩 에이전트를 사용한 만큼만 결제하는 PayPerQ 모델로 실행해 보세요. Maki의 로그인 명령에서 커스텀 프로바이더로 추가하면 됩니다.",
+          "tags": [
+            "타사 통합"
+          ],
+          "bodyHash": "c9cbf19717f228998aed3e759597f700ea1af407ae21d3c57fd4f51af1ec003e"
+        },
+        "ru": {
+          "title": "Использование Maki с PayPerQ",
+          "intro": "Запускайте терминального агента для программирования Maki на моделях PayPerQ с оплатой по факту использования: PayPerQ добавляется как пользовательский провайдер с помощью собственной команды входа Maki.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "1f8450d0e39744c82c038373a560bb88ab91591c9d015fc3289906d140c0bd7a"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Maki का उपयोग",
+          "intro": "Maki टर्मिनल कोडिंग एजेंट को PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ। PayPerQ को Maki के अपने login कमांड से कस्टम प्रोवाइडर के रूप में जोड़ा जाता है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "ed5455230d7a3fd57fefb6ad62e39f920aa6fb0171183c2dd11b68c6a949cb38"
+        },
+        "ja": {
+          "title": "MakiでPayPerQを使う",
+          "intro": "Makiのターミナル型コーディングエージェントを、従量課金のPayPerQモデルで動かします。Maki自身のログインコマンドからカスタムプロバイダーとして追加します。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "b3f382caf9022cf34a5a21cda11e0cef825315f89100cdffee23db13ae260aac"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-maki-with-payperq",
+      "title": "Using Maki with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-maki-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-maki-with-payperq/cover.jpg",
+      "intro": "Run the Maki terminal coding agent on pay-per-use PayPerQ models, added as a custom provider from Maki's own login command.",
+      "description": "",
+      "path": "guides/using-maki-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Open Interpreter mit PayPerQ verwenden",
+          "intro": "Betreiben Sie den Terminal-Coding-Agenten Open Interpreter mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement – mit nur einem Provider-Block in der Konfigurationsdatei.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "8f53470caec2fb27eceb6898e0705c03e735eb98c39f35062875ee7863bf6557"
+        },
+        "es": {
+          "title": "Cómo usar Open Interpreter con PayPerQ",
+          "intro": "Ejecuta el agente de programación de terminal Open Interpreter con modelos de PayPerQ de pago por uso en lugar de una suscripción, con un solo bloque de proveedor en su archivo de configuración.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "7c210e46b5f747c0a2e36ca8bbe2be15c8a465cba9aeafb0cf1548dc8fb69720"
+        },
+        "fr": {
+          "title": "Utiliser Open Interpreter avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en terminal Open Interpreter avec les modèles PayPerQ facturés à l'usage plutôt qu'avec un abonnement, grâce à un simple bloc de fournisseur dans son fichier de configuration.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dbbaba145da639dd76bf4c23f46f5a243325872669e4382a140a3f279f79a072"
+        },
+        "it": {
+          "title": "Usare Open Interpreter con PayPerQ",
+          "intro": "Esegui l'agente di programmazione da terminale Open Interpreter con i modelli PayPerQ a consumo, invece di un abbonamento, con un solo blocco provider nel file di configurazione.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "06d320bcfe44a7ca9f4732031c16a0e6fb14716be52b5954328d0920b72429a7"
+        },
+        "pt": {
+          "title": "Usando o Open Interpreter com o PayPerQ",
+          "intro": "Execute o agente de programação de terminal Open Interpreter em modelos do PayPerQ com pagamento por uso, em vez de uma assinatura, com um único bloco de provedor no arquivo de configuração.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "3868d0c60d0ad1537acad3cffe0ed17ed569ba70fe795351dfd8e7f0e9d40191"
+        },
+        "tr": {
+          "title": "Open Interpreter'ı PayPerQ ile Kullanma",
+          "intro": "Open Interpreter terminal kodlama ajanını abonelik yerine kullandıkça öde modelleriyle çalıştırın; tek yapmanız gereken yapılandırma dosyasına bir sağlayıcı bloğu eklemek.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "610883bc08e50f7258a01a438d1b117486d61f72f6808986b712efddb8b42038"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Open Interpreter",
+          "intro": "只需在配置文件中添加一个提供商配置块，即可让 Open Interpreter 终端编码智能体使用按量付费的 PayPerQ 模型，而无需订阅套餐。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "12640c1afbc8649fbfba1f8aa82b86d47cd20c314ae435e8bfd247cbb697c0ca"
+        },
+        "ko": {
+          "title": "PayPerQ와 Open Interpreter 함께 사용하기",
+          "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Open Interpreter 터미널 코딩 에이전트를 실행해 보세요. 설정 파일에 provider 블록 하나만 추가하면 됩니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "de2072970a14f9e30678aa6c386f2dcd79095376ad16d35f476d8f5a08f2c906"
+        },
+        "ru": {
+          "title": "Использование Open Interpreter с PayPerQ",
+          "intro": "Запускайте терминального кодингового агента Open Interpreter на моделях PayPerQ с оплатой по факту использования вместо подписки — достаточно одного блока провайдера в конфигурационном файле.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "d25cd50265b0e3b178f34bcd6f9655ac7bdf1b33bd1a119dd56a06908834f7a7"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Open Interpreter का उपयोग",
+          "intro": "सब्सक्रिप्शन के बजाय pay-per-use PayPerQ मॉडलों पर Open Interpreter टर्मिनल कोडिंग एजेंट चलाएँ, इसकी कॉन्फ़िग फ़ाइल में केवल एक provider ब्लॉक जोड़कर।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "8d5dc8b5fa2f1859df703ebc9497eb0c516e86b935b8d3bb9c4fe774ed1d82c5"
+        },
+        "ja": {
+          "title": "Open Interpreter を PayPerQ で使う",
+          "intro": "サブスクリプションの代わりに従量課金の PayPerQ モデルで、ターミナル型コーディングエージェント Open Interpreter を実行します。設定ファイルにプロバイダーブロックを 1 つ追加するだけです。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "65940432ce58030f2df3d7f7bc56e61e923f1dffbcb33461a3f1e3dad16d6c89"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-open-interpreter-with-payperq",
+      "title": "Using Open Interpreter with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-open-interpreter-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-open-interpreter-with-payperq/cover.jpg",
+      "intro": "Run the Open Interpreter terminal coding agent on pay-per-use PayPerQ models instead of a subscription, with one provider block in its config file.",
+      "description": "",
+      "path": "guides/using-open-interpreter-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "OpenHands mit PayPerQ verwenden",
+          "intro": "Führe den Coding-Agenten OpenHands in Agent Canvas mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement aus.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "a438ef23c85d6b9269fa9a0a2f56a446df942042f0e21f6db6c3309134eeda43"
+        },
+        "es": {
+          "title": "Cómo usar OpenHands con PayPerQ",
+          "intro": "Ejecuta el agente de programación OpenHands en Agent Canvas con modelos de PayPerQ de pago por uso, en lugar de una suscripción.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "a080260d4621dec8437bf6478075581ab06146f895bd4c4f3d92232c24945438"
+        },
+        "fr": {
+          "title": "Utiliser OpenHands avec PayPerQ",
+          "intro": "Exécutez l'agent de codage OpenHands dans Agent Canvas avec les modèles PayPerQ payés à l'usage, plutôt qu'avec un abonnement.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "d07ac1e037ea2bad67719084a271e51fb20db4abb8d9c749e7529e293393bfff"
+        },
+        "it": {
+          "title": "Usare OpenHands con PayPerQ",
+          "intro": "Esegui l'agente di programmazione OpenHands in Agent Canvas con i modelli PayPerQ a consumo, invece di un abbonamento.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "47243ebb4b01d321ca37e0b18fe34b6b18a4340960a437b00dba372adfaf80ec"
+        },
+        "pt": {
+          "title": "Usando o OpenHands com o PayPerQ",
+          "intro": "Execute o agente de programação OpenHands no Agent Canvas com modelos do PayPerQ de pagamento por uso, em vez de uma assinatura.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "26d61941a9c554294e68e3a831ba8335c9060aa7db9bbdea0cef41333f815ae0"
+        },
+        "tr": {
+          "title": "OpenHands'i PayPerQ ile Kullanma",
+          "intro": "OpenHands kodlama ajanını Agent Canvas içinde, abonelik yerine kullandıkça öde modeliyle çalışan PayPerQ modelleri üzerinde çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "b164fcc99097da4063cd3ea5b4ac22b2aa31a76dbee1459c129c66e082542562"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 OpenHands",
+          "intro": "在 Agent Canvas 中运行 OpenHands 编程智能体,使用按次付费的 PayPerQ 模型,而无需订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "4a52bbadb949dd53e9cf7817322e4ed32e787030e1328e58d02ec327e8e2ae94"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 OpenHands 사용하기",
+          "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Agent Canvas에서 OpenHands 코딩 에이전트를 실행해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "a07cf4b9b02536daeabacdc36b4ced01f15740f5c5cc94f43e03062a87b1d084"
+        },
+        "ru": {
+          "title": "Использование OpenHands с PayPerQ",
+          "intro": "Запускайте программирующего агента OpenHands в Agent Canvas на моделях PayPerQ с оплатой по факту использования, без подписки.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "b82b14d06f4032eafc95fad9bf9a7c2578cd39073c828c12f75fb6b9ac85756b"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ OpenHands का उपयोग करना",
+          "intro": "सब्सक्रिप्शन की जगह पे-पर-यूज़ PayPerQ मॉडलों पर Agent Canvas में OpenHands कोडिंग एजेंट चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "ca549c3a8cf97a716b3b5ebe20680b6d903e8148a8f21445a83db9bddeb90ea8"
+        },
+        "ja": {
+          "title": "OpenHandsをPayPerQで使う",
+          "intro": "サブスクリプションではなく従量課金のPayPerQモデルで、Agent Canvas上のOpenHandsコーディングエージェントを動かします。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "1f61e5aaef658189a30221f9ba8a3bccdd19a97d62bd2f63113e4e45e8a4ea8b"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-openhands-with-payperq",
+      "title": "Using OpenHands with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-openhands-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-openhands-with-payperq/cover.jpg",
+      "intro": "Run the OpenHands coding agent in Agent Canvas on pay-per-use PayPerQ models instead of a subscription.",
+      "description": "",
+      "path": "guides/using-openhands-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Pi mit PayPerQ verwenden",
+          "intro": "Nutzen Sie den Pi-Terminal-Coding-Agenten mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement – der Schlüssel wird in Pis eigener Credential-Datei gespeichert.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "5ab8838712131166a1023b8704f42789f4554811b190a824eb1fbd17c0468fd8"
+        },
+        "es": {
+          "title": "Usar Pi con PayPerQ",
+          "intro": "Ejecuta el agente de programación de terminal Pi con modelos de pago por uso de PayPerQ en lugar de una suscripción, con la clave guardada en el archivo de credenciales propio de Pi.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "856e7de9ac2bbfaded7e9241837e2241f5e391858239f9c5a59793144ba8a64d"
+        },
+        "fr": {
+          "title": "Utiliser Pi avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en terminal Pi avec les modèles PayPerQ payés à l'usage plutôt qu'avec un abonnement, la clé étant stockée dans le fichier d'identifiants propre à Pi.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "d84d3fef5d7093f91aee846f5dc554c8c73f1d4a07872ea621cf907d072db0e7"
+        },
+        "it": {
+          "title": "Usare Pi con PayPerQ",
+          "intro": "Esegui l'agente di programmazione da terminale Pi con i modelli PayPerQ a consumo invece che con un abbonamento, con la chiave conservata nel file di credenziali di Pi.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "cb572d6678822a84c4a06c2de3ff35be3e706625cd5947263a41d5e507c60452"
+        },
+        "pt": {
+          "title": "Usando o Pi com o PayPerQ",
+          "intro": "Execute o agente de programação de terminal Pi em modelos PayPerQ de pagamento por uso, em vez de uma assinatura, com a chave armazenada no próprio arquivo de credenciais do Pi.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "cf49c0c654307a55a9f9b74391dab87f0c5d42f471d71b33519b5f7aaadad54d"
+        },
+        "tr": {
+          "title": "Pi'yi PayPerQ ile Kullanma",
+          "intro": "Pi terminal kodlama ajanını abonelik yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın; anahtar Pi'nin kendi kimlik bilgisi dosyasında saklanır.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "b0ecca3d6a39967fc8fe2c57d02f6b96a7154c2d8175de444bcd4c628e63f169"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Pi",
+          "intro": "让 Pi 终端编码代理运行在按用量付费的 PayPerQ 模型上,无需订阅,API 密钥保存在 Pi 自己的凭据文件中。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "c4c2b613b0f57c668718f70a99d1a031611a692f14154f3991a0391070ec1256"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Pi 사용하기",
+          "intro": "구독 대신 사용한 만큼만 내는 PayPerQ 모델로 Pi 터미널 코딩 에이전트를 실행하세요. API 키는 Pi 자체의 인증 정보 파일에 저장됩니다.",
+          "tags": [
+            "서드파티 통합"
+          ],
+          "bodyHash": "a22c7d179af4683664dd8024168aff3328196b1e5a2e3022df0ae9385d7d733a"
+        },
+        "ru": {
+          "title": "Использование Pi с PayPerQ",
+          "intro": "Запускайте терминальный кодинг-агент Pi на моделях PayPerQ с оплатой по факту использования вместо подписки, храня ключ в собственном файле учётных данных Pi.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "e3d33becb7e52ee5dde3d1dfe0b6f4c873216e50d1a098e91f7e988858209d75"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Pi का उपयोग करना",
+          "intro": "सब्सक्रिप्शन की जगह पे-पर-यूज़ PayPerQ मॉडलों पर Pi टर्मिनल कोडिंग एजेंट चलाएँ। API कुंजी Pi की अपनी क्रेडेंशियल फ़ाइल में सहेजी जाती है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "e9d568074e55cfa6b7a3991964c12f9ea6dbfb13bf99802570182ed3e3519579"
+        },
+        "ja": {
+          "title": "PayPerQ で Pi を使う",
+          "intro": "サブスクリプションではなく従量課金の PayPerQ モデルで、ターミナル型コーディングエージェント Pi を動かします。API キーは Pi 自身の認証情報ファイルに保存します。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "7bdc7b30232c6dfa9d7cece0628eaf95def0dd690a47d44ca4b7fab06a512cea"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-pi-with-payperq",
+      "title": "Using Pi with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-pi-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-pi-with-payperq/cover.jpg",
+      "intro": "Run the Pi terminal coding agent on pay-per-use PayPerQ models instead of a subscription, with the key stored in Pi's own credential file.",
+      "description": "",
+      "path": "guides/using-pi-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "T3 Code mit PayPerQ verwenden",
+          "intro": "Betreiben Sie den Claude-Code-Agenten von T3 Code mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Claude-Abonnement, über eine Provider-Instanz in den eigenen Einstellungen von T3 Code.",
+          "tags": [
+            "Drittanbieter-Integrationen"
+          ],
+          "bodyHash": "78f2ae29b407f3aff37f3e59744247b902471a8828293f8c7eac54a98d7842ca"
+        },
+        "es": {
+          "title": "Usar T3 Code con PayPerQ",
+          "intro": "Ejecuta el agente Claude Code de T3 Code con modelos de PayPerQ de pago por uso en lugar de una suscripción a Claude, mediante una instancia de proveedor en los ajustes de T3 Code.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "45e505bdb878e5f4166756775a7a22ee6ea86a1504c3254180bc774455e44ce2"
+        },
+        "fr": {
+          "title": "Utiliser T3 Code avec PayPerQ",
+          "intro": "Faites tourner l'agent Claude Code de T3 Code sur des modèles PayPerQ facturés à l'usage plutôt que sur un abonnement Claude, grâce à une instance de fournisseur configurée dans les paramètres de T3 Code.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "acdb3d77fefe218a8240c20327d1caf9665eeb763272e29aee8206fb232936c1"
+        },
+        "it": {
+          "title": "Usare T3 Code con PayPerQ",
+          "intro": "Esegui l'agente Claude Code di T3 Code su modelli PayPerQ a consumo invece che con un abbonamento Claude, usando un'istanza del provider nelle impostazioni di T3 Code.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "81c3a3753c0fd67b7489e66eb5cdd098d9c391591b118d13e8331fdb0a02ec64"
+        },
+        "pt": {
+          "title": "Usando o T3 Code com o PayPerQ",
+          "intro": "Execute o agente Claude Code do T3 Code em modelos do PayPerQ com pagamento por uso, em vez de uma assinatura do Claude, usando uma instância de provedor nas configurações do próprio T3 Code.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "d77c520f807e481ca866d63575bc4337e36134a23c6c1440f98d4bdddd127128"
+        },
+        "tr": {
+          "title": "T3 Code'u PayPerQ ile Kullanma",
+          "intro": "T3 Code'un Claude Code ajanını, Claude aboneliği yerine kullandıkça öde esasıyla çalışan PayPerQ modelleriyle, T3 Code'un kendi ayarlarındaki bir sağlayıcı örneği üzerinden çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "edc999525252c19fc653a2369dc1ec01f7b8e2859d2484f09927fa6dde3eb2ee"
+        },
+        "zh": {
+          "title": "在 T3 Code 中使用 PayPerQ",
+          "intro": "在 T3 Code 自带的设置中添加一个提供方实例，让 T3 Code 的 Claude Code 智能体使用按量付费的 PayPerQ 模型，而不是 Claude 订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "97402cca26ef92f3a226a2bd92eb5b7eb0a603e57ca2231d68317630a7aa69ac"
+        },
+        "ko": {
+          "title": "PayPerQ로 T3 Code 사용하기",
+          "intro": "Claude 구독 대신 사용한 만큼만 결제하는 PayPerQ 모델로 T3 Code의 Claude Code 에이전트를 실행해 보세요. T3 Code 자체 설정의 프로바이더 인스턴스를 사용합니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "233e8fef668f4f2f04048e496cad54ab85c99cd29a3454cd89eff9d4f3bb0605"
+        },
+        "ru": {
+          "title": "Использование T3 Code с PayPerQ",
+          "intro": "Запускайте агента Claude Code из T3 Code на моделях PayPerQ с оплатой по факту использования вместо подписки на Claude, используя экземпляр провайдера в собственных настройках T3 Code.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "0f3acef5e457fa3370952551e4231036de3dfb47d2b1edb4d030f791f1500c8d"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ T3 Code का उपयोग",
+          "intro": "T3 Code की अपनी सेटिंग्स में एक provider instance बनाकर, T3 Code के Claude Code एजेंट को Claude सब्सक्रिप्शन की जगह उपयोग के अनुसार भुगतान वाले PayPerQ मॉडल पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "eb39071b3b6faee62b70c5a4ecd019e007e72d907b52241b4e5a283e5a0b7637"
+        },
+        "ja": {
+          "title": "T3 CodeをPayPerQで使う",
+          "intro": "T3 CodeのClaude Codeエージェントを、Claudeのサブスクリプションではなく従量課金のPayPerQモデルで動かします。設定にはT3 Code自身の設定画面にあるプロバイダーインスタンスを使います。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "aa21eb1155515c7627444b2ccd2b6c90bb3946828b47b5c7f14c60bd5f0bff95"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-t3-code-with-payperq",
+      "title": "Using T3 Code with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-t3-code-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-t3-code-with-payperq/cover.jpg",
+      "intro": "Run T3 Code's Claude Code agent on pay-per-use PayPerQ models instead of a Claude subscription, using a provider instance in T3 Code's own settings.",
+      "description": "",
+      "path": "guides/using-t3-code-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Das Vercel AI SDK mit PayPerQ verwenden",
+          "intro": "Nutze das Vercel AI SDK mit PayPerQ als OpenAI-kompatiblen Anbieter und greife mit einem einzigen API-Schlüssel auf Claude, GPT und offene Modelle zu – bezahlt wird pro Anfrage.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "831172dcb6453b7e9320367a5b37d55c73563ecb03394785ce0215096024b3de"
+        },
+        "es": {
+          "title": "Usar el Vercel AI SDK con PayPerQ",
+          "intro": "Usa el Vercel AI SDK con PayPerQ como proveedor compatible con OpenAI y accede a Claude, GPT y modelos abiertos con una sola clave de API, pagando por solicitud.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "c7e743b054b8b0485146ec2774b8635edb43cb8e74c1cb574d06489df7d775dd"
+        },
+        "fr": {
+          "title": "Utiliser le Vercel AI SDK avec PayPerQ",
+          "intro": "Utilisez le Vercel AI SDK avec PayPerQ comme fournisseur compatible OpenAI et accédez à Claude, GPT et à des modèles ouverts avec une seule clé API, avec un paiement à la requête.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "dfbd9c8e78cffd3ff27949ee0f35aa95f1f5965c7c00cb27c5090bfdcb84cf52"
+        },
+        "it": {
+          "title": "Usare il Vercel AI SDK con PayPerQ",
+          "intro": "Usa il Vercel AI SDK con PayPerQ come provider compatibile con OpenAI e raggiungi Claude, GPT e modelli open con un'unica chiave API, pagando per ogni richiesta.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "e7da1e938b231befc67b266ffce511f0fa6c0902c8c9130206f3176faca9f00b"
+        },
+        "pt": {
+          "title": "Usando o Vercel AI SDK com a PayPerQ",
+          "intro": "Use o Vercel AI SDK com a PayPerQ como um provedor compatível com a OpenAI e acesse Claude, GPT e modelos abertos com uma única chave de API, pagando por requisição.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "95aaa7efa97e105a0289cb8f1bdb0a2beb2ffee735c44d02525f974ea960876d"
+        },
+        "tr": {
+          "title": "Vercel AI SDK'yı PayPerQ ile Kullanma",
+          "intro": "Vercel AI SDK'yı PayPerQ ile OpenAI uyumlu bir sağlayıcı olarak kullanın; Claude, GPT ve açık modellere tek bir API anahtarıyla, istek başına ödeyerek erişin.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "cecdfc639d4fb33d74ce5ca647df6530180628635034de0c24e87d0edeaab146"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Vercel AI SDK",
+          "intro": "将 Vercel AI SDK 与 PayPerQ 搭配使用，把 PayPerQ 作为兼容 OpenAI 的提供方，只需一个 API 密钥就能调用 Claude、GPT 和开源模型，按请求付费。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "0deac5209788569b600730ba6c6685f6ded3c10623f6e4aaf667ae7088d69e30"
+        },
+        "ko": {
+          "title": "PayPerQ에서 Vercel AI SDK 사용하기",
+          "intro": "Vercel AI SDK를 OpenAI 호환 공급자로 PayPerQ와 함께 사용하면, API 키 하나로 Claude, GPT, 오픈 모델을 요청 단위 결제로 이용할 수 있습니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "121954fbe1d84d51ac29ffb0851896de8d86a86fb439d43297f0802f5a84cc7a"
+        },
+        "ru": {
+          "title": "Использование Vercel AI SDK с PayPerQ",
+          "intro": "Используйте Vercel AI SDK с PayPerQ как OpenAI-совместимого провайдера и получите доступ к Claude, GPT и открытым моделям с одним API-ключом, оплачивая каждый запрос отдельно.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "d87ecd35bea9199f660539fe3ad9973e1070bff37ecdb6cd20c4db2d49ddcfea"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Vercel AI SDK का उपयोग करना",
+          "intro": "Vercel AI SDK को PayPerQ के साथ OpenAI-संगत प्रदाता (provider) के रूप में इस्तेमाल करें और एक ही API कुंजी से Claude, GPT और ओपन मॉडल तक पहुँचें, भुगतान प्रति अनुरोध के हिसाब से।",
+          "tags": [
+            "थर्ड पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "052cd673f3d2540a004ba38aae77f50350c96f321a3ed4a00fb0796f087d4444"
+        },
+        "ja": {
+          "title": "PayPerQ で Vercel AI SDK を使う",
+          "intro": "Vercel AI SDK を OpenAI 互換プロバイダーとして PayPerQ とともに使えば、1 つの API キーで Claude、GPT、オープンモデルにリクエスト単位の支払いでアクセスできます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "569577e718c33a93d21360ac9dbe203da1fea791376534eda5cb0e413a467783"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-vercel-ai-sdk-with-payperq",
+      "title": "Using the Vercel AI SDK with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-vercel-ai-sdk-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-vercel-ai-sdk-with-payperq/cover.jpg",
+      "intro": "Use the Vercel AI SDK with PayPerQ as an OpenAI-compatible provider and reach Claude, GPT and open models from one API key, paid per request.",
+      "description": "",
+      "path": "guides/using-vercel-ai-sdk-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "VS Code mit GitHub Copilot und PayPerQ verwenden",
+          "intro": "Chatten Sie in der Copilot-Chat-Ansicht von Visual Studio Code mit nutzungsbasiert abgerechneten PayPerQ-Modellen – über einen benutzerdefinierten Endpunkt statt über ein GitHub-Copilot-Abonnement.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "edbeca96e79a50edc968cc80b7fc764ec619a0b2199a30430621583c23e9a8f8"
+        },
+        "es": {
+          "title": "Usar VS Code con GitHub Copilot y PayPerQ",
+          "intro": "Chatea con los modelos de pago por uso de PayPerQ en la vista Copilot Chat de Visual Studio Code, usando un endpoint personalizado en lugar de una suscripción a GitHub Copilot.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "f37bfcb9f842636e40d473c38060c81abfd36fbb1991f03d4e9df7f20a6386d7"
+        },
+        "fr": {
+          "title": "Utiliser VS Code avec GitHub Copilot et PayPerQ",
+          "intro": "Discutez avec les modèles PayPerQ à l'usage dans la vue Copilot Chat de Visual Studio Code, grâce à un point de terminaison personnalisé plutôt qu'à un abonnement GitHub Copilot.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "a8bfeb607f3ddbbe205147f01910d2d285a8638d530568d907c2899b25e7f92e"
+        },
+        "it": {
+          "title": "Usare VS Code con GitHub Copilot e PayPerQ",
+          "intro": "Chatta con i modelli PayPerQ a consumo nella vista Copilot Chat di Visual Studio Code, usando un endpoint personalizzato al posto di un abbonamento a GitHub Copilot.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "d60b47aa4b9ad96a1faa1d13bc91f926d0a880173d7878520c6828a77ee7f555"
+        },
+        "pt": {
+          "title": "Usando o VS Code com o GitHub Copilot e o PayPerQ",
+          "intro": "Converse com os modelos do PayPerQ, com pagamento por uso, na visualização Copilot Chat do Visual Studio Code, usando um endpoint personalizado em vez de uma assinatura do GitHub Copilot.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "4f24cd98511bd874fab07c2f013e4e1abbd2c3ec191dc43b1e839fe9624df702"
+        },
+        "tr": {
+          "title": "VS Code ve GitHub Copilot'u PayPerQ ile Kullanma",
+          "intro": "GitHub Copilot aboneliği yerine özel bir uç nokta (custom endpoint) kullanarak, Visual Studio Code'un Copilot Chat görünümünde kullandıkça öde esasıyla çalışan PayPerQ modelleriyle sohbet edin.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "199f1cf243459e100dc82194cbef38b46a21aeb1cad700d9a5bf5a9c00be3089"
+        },
+        "zh": {
+          "title": "在 VS Code 的 GitHub Copilot 中使用 PayPerQ",
+          "intro": "通过自定义端点，在 Visual Studio Code 的 Copilot Chat 视图中与按使用量付费的 PayPerQ 模型对话，无需 GitHub Copilot 订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "a659b4a54dd312a6adcf743ffa27668a6fb141035b659a1ea1e0b97c235a5068"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 VS Code의 GitHub Copilot 사용하기",
+          "intro": "GitHub Copilot 구독 대신 사용자 지정 엔드포인트를 사용하여 Visual Studio Code의 Copilot Chat 보기에서 사용량 기반 요금제의 PayPerQ 모델과 대화해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "a4db9eafc064aca846bcb3d9dde76b4a3bfafcb83280808bea1a8978bdea4106"
+        },
+        "ru": {
+          "title": "Использование VS Code с GitHub Copilot и PayPerQ",
+          "intro": "Общайтесь с моделями PayPerQ с оплатой по факту использования в представлении Copilot Chat в Visual Studio Code, подключив собственную конечную точку вместо подписки GitHub Copilot.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "6ed65fc1c1afc5e3df5cc61a52a6784057580462ac47fec938e69153db87ad5c"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ GitHub Copilot वाले VS Code का उपयोग",
+          "intro": "GitHub Copilot सब्सक्रिप्शन की जगह कस्टम एंडपॉइंट का उपयोग करके, Visual Studio Code के Copilot Chat व्यू में पे-पर-यूज़ PayPerQ मॉडलों से चैट करें।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "6cbe3f06481897590d6bfb634e140bafa1e3097b6a9191a60ef3647c2af6ec2a"
+        },
+        "ja": {
+          "title": "VS Code と GitHub Copilot を PayPerQ で使う",
+          "intro": "GitHub Copilot のサブスクリプションの代わりにカスタムエンドポイントを使い、Visual Studio Code の Copilot Chat ビューで従量課金の PayPerQ モデルとチャットできます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "492d66a4be2dbae3fd8fbe0e1aefe7a42f60907e4efcf704dae4acf4434eaa95"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-vscode-copilot-with-payperq",
+      "title": "Using VS Code with GitHub Copilot with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "",
+      "ogImage": "",
+      "intro": "Chat with pay-per-use PayPerQ models in the Copilot Chat view of Visual Studio Code, using a custom endpoint instead of a GitHub Copilot subscription.",
+      "description": "",
+      "path": "guides/using-vscode-copilot-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Warp mit PayPerQ verwenden",
+          "intro": "Installiere Warp, das Terminal mit integrierten KI-Agenten, und melde dich an, damit du es auf einen PayPerQ-Endpunkt ausrichten kannst.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "1062c4a9bf49045dcff37f6605b2e23e8e1f5163f93b0759168e0a87d285bcba"
+        },
+        "es": {
+          "title": "Usar Warp con PayPerQ",
+          "intro": "Instala Warp, el terminal con agentes de IA integrados, e inicia sesión para poder conectarlo a un endpoint de PayPerQ.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "079c72ed766ef4aff07136a97686f84a84ad351b645211cc1e19984914e46b38"
+        },
+        "fr": {
+          "title": "Utiliser Warp avec PayPerQ",
+          "intro": "Installez Warp, le terminal doté d'agents IA intégrés, et connectez-vous afin de pouvoir le diriger vers un endpoint PayPerQ.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "37b73055f1bb241eee03abb16d5c44d40c8bb2ad78f5ff1906287d14177ce5bb"
+        },
+        "it": {
+          "title": "Usare Warp con PayPerQ",
+          "intro": "Installa Warp, il terminale con agenti AI integrati, e accedi per poterlo collegare a un endpoint PayPerQ.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "bf95dc42a6c0bd2874fda71c1296f8f3a105b0bf778f4d107a13e5076d5e8d6b"
+        },
+        "pt": {
+          "title": "Como usar o Warp com a PayPerQ",
+          "intro": "Instale o Warp, o terminal com agentes de IA integrados, e faça login para poder apontá-lo para um endpoint da PayPerQ.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "277b8c886af827345b6a785f873b0dcf078c42c2a0adb57b6083733c1b6be566"
+        },
+        "tr": {
+          "title": "Warp'ı PayPerQ ile Kullanma",
+          "intro": "Yerleşik yapay zekâ ajanlarına sahip terminal Warp'ı kurun ve oturum açın; böylece onu bir PayPerQ uç noktasına yönlendirebilirsiniz.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "70167eba28e91ae6384ffe5bd59d2a798723f52b5d93ad1daef06aad5d8c4dce"
+        },
+        "zh": {
+          "title": "在 Warp 中使用 PayPerQ",
+          "intro": "安装内置 AI 智能体的终端 Warp 并登录，以便将其指向 PayPerQ 端点。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "7fa6a156a508ffa461b8dc17764ab61d387468fea0d3215ed551f276b9b8132c"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Warp 사용하기",
+          "intro": "내장 AI 에이전트를 갖춘 터미널 Warp를 설치하고 로그인하여 PayPerQ 엔드포인트에 연결할 준비를 하세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "ebc4c75de86be06ae0ef94dc262bb92e773cd6856c878cd5d6398c7fdda3d9f0"
+        },
+        "ru": {
+          "title": "Использование Warp с PayPerQ",
+          "intro": "Установите Warp — терминал со встроенными ИИ-агентами — и войдите в аккаунт, чтобы подключить его к конечной точке PayPerQ.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "ed8c55c753707f928c1d0dd20b35e4c25c800a0515688de806cad2d66efdfd41"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Warp का उपयोग करना",
+          "intro": "Warp इंस्टॉल करें, जो बिल्ट-इन AI एजेंट वाला टर्मिनल है, और साइन इन करें ताकि आप उसे PayPerQ एंडपॉइंट से जोड़ सकें।",
+          "tags": [
+            "थर्ड पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "b46f79d8556615a8537f0d908609319b1b335dcc6c5913b157bbf2dfd92f6a10"
+        },
+        "ja": {
+          "title": "WarpをPayPerQで使う",
+          "intro": "AIエージェントを内蔵したターミナル「Warp」をインストールしてサインインし、PayPerQのエンドポイントに接続する準備をします。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "55bdb0e3ec0b9fd871ee9a01ee559f72ca970fc00e3776a1954e2488ce259c2e"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-warp-with-payperq",
+      "title": "Using Warp with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-warp-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-warp-with-payperq/cover.jpg",
+      "intro": "Install Warp, the terminal with built-in AI agents, and sign in so you can point it at a PayPerQ endpoint.",
+      "description": "",
+      "path": "guides/using-warp-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
+          "title": "Zed mit PayPerQ verwenden",
+          "intro": "Nutze das Agent Panel von Zed mit nutzungsbasiert abgerechneten PayPerQ-Modellen: Füge PayPerQ in den Einstellungen von Zed als OpenAI-kompatiblen Anbieter hinzu und zahle nur für das, was du sendest.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "848137a9b84c9877fdb50fc88f478b2bc91adfc56131720d18a6c54b7bfae5bc"
+        },
+        "es": {
+          "title": "Usar Zed con PayPerQ",
+          "intro": "Usa el Agent Panel de Zed con modelos de pago por uso de PayPerQ: añade PayPerQ como proveedor compatible con OpenAI desde los ajustes de Zed y paga solo por lo que envías.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "0f8357da0d60a00d4de11da61ebf52e73a9790e42781e37b145b485ff7b50832"
+        },
+        "fr": {
+          "title": "Utiliser Zed avec PayPerQ",
+          "intro": "Faites tourner le panneau Agent de Zed sur les modèles PayPerQ facturés à l'usage : ajoutez PayPerQ comme fournisseur compatible OpenAI depuis les paramètres de Zed et ne payez que ce que vous envoyez.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "7466ffb16d8c951612f351e4d6ea1ea0a80cea1c53d01c07dd90abc0e6a33d4d"
+        },
+        "it": {
+          "title": "Usare Zed con PayPerQ",
+          "intro": "Usa l'Agent Panel di Zed con i modelli PayPerQ a consumo: aggiungi PayPerQ come provider compatibile con OpenAI dalle impostazioni di Zed e paga solo ciò che invii.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "994d72232c1ed43a2002d7a09821ceae9eead70f9ed52ade515a4a945c897335"
+        },
+        "pt": {
+          "title": "Como usar o Zed com o PayPerQ",
+          "intro": "Rode o Agent Panel do Zed em modelos pay-per-use do PayPerQ: adicione o PayPerQ como provedor compatível com OpenAI nas configurações do Zed e pague apenas pelo que enviar.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "8d190c75626f97e42fb957d0235d35227f0b2fc62bf606551e44ecd2df8f8808"
+        },
+        "tr": {
+          "title": "Zed'i PayPerQ ile Kullanma",
+          "intro": "Zed'in Agent Panel'ini kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın: Zed ayarlarından PayPerQ'yu OpenAI uyumlu bir sağlayıcı olarak ekleyin ve yalnızca gönderdiğiniz kadar ödeyin.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "c840b384aa70d762b03d2cfb24446942fe9ca7182dc15f53c4a1e62b5faf1304"
+        },
+        "zh": {
+          "title": "在 Zed 中使用 PayPerQ",
+          "intro": "让 Zed 的 Agent Panel 运行在按用量付费的 PayPerQ 模型上：在 Zed 的设置中把 PayPerQ 添加为 OpenAI 兼容提供商，只为你实际发送的内容付费。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "9942897b6caaa38b9370591a37ea2d8cd52321de9d65560cabd9b31bff09178e"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Zed 사용하기",
+          "intro": "Zed의 Agent Panel을 사용한 만큼만 지불하는 PayPerQ 모델로 실행해 보세요. Zed 설정에서 PayPerQ를 OpenAI 호환 제공자로 추가하면, 보낸 만큼만 비용을 내면 됩니다.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "46857d255cd0b0e6361e8680e320719897b293839534bcd6babf81de45fa56f1"
+        },
+        "ru": {
+          "title": "Использование Zed с PayPerQ",
+          "intro": "Запустите Agent Panel в Zed на моделях PayPerQ с оплатой по факту использования: добавьте PayPerQ как OpenAI-совместимого провайдера в настройках Zed и платите только за то, что отправляете.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "6b50a34164a5d55d66ce35da76e8c7ba64d5ba3e6480f540d8b19ead9ae91b29"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Zed का उपयोग करना",
+          "intro": "Zed के Agent Panel को पे-पर-यूज़ PayPerQ मॉडल पर चलाएँ: Zed की सेटिंग्स से PayPerQ को OpenAI-संगत प्रोवाइडर के रूप में जोड़ें और केवल उतना ही भुगतान करें जितना आप भेजते हैं।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "6f188e0a7b684f6b91defa3b67075db8c52c85075816e819a6a90931e40efdd3"
+        },
+        "ja": {
+          "title": "ZedでPayPerQを使う",
+          "intro": "ZedのAgent Panelを従量課金のPayPerQモデルで動かしましょう。Zedの設定からPayPerQをOpenAI互換プロバイダーとして追加すれば、送信した分だけ支払えば済みます。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "b015971690ccc429212b96f453c18189a6a69b10b9d383952a865c360a1efc67"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-zed-with-payperq",
+      "title": "Using Zed with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-zed-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-zed-with-payperq/cover.jpg",
+      "intro": "Run Zed's Agent Panel on pay-per-use PayPerQ models: add PayPerQ as an OpenAI-compatible provider from Zed's settings and pay only for what you send.",
+      "description": "",
+      "path": "guides/using-zed-with-payperq.md"
+    },
+    {
       "slug": "using-n8n-with-payperq",
       "title": "Using n8n with PayPerQ",
       "date": "2026-12-03",
