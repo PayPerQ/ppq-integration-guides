@@ -634,6 +634,111 @@
     {
       "editions": {
         "de": {
+          "title": "Maki mit PayPerQ verwenden",
+          "intro": "Betreibe den Terminal-Coding-Agenten Maki mit nutzungsbasiert abgerechneten PayPerQ-Modellen, die über Makis eigenen Login-Befehl als benutzerdefinierter Anbieter hinzugefügt werden.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "212a1b87b8d5d4cad8d50eb56ee7c10ad6cd8996bfcd292d41bd67764c61483c"
+        },
+        "es": {
+          "title": "Usar Maki con PayPerQ",
+          "intro": "Ejecuta el agente de programación de terminal Maki con los modelos de pago por uso de PayPerQ, añadidos como proveedor personalizado desde el propio comando de inicio de sesión de Maki.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "5f8e8793223596f79ee501b7cca24bff74008a24b1a7131d65cb3118b8ab5735"
+        },
+        "fr": {
+          "title": "Utiliser Maki avec PayPerQ",
+          "intro": "Exécutez l'agent de codage en terminal Maki sur les modèles PayPerQ à l'usage, ajoutés comme fournisseur personnalisé depuis la commande de connexion de Maki.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "97958b93f2542b8c193f141089d6bf8f4ad5d69bd6f9dc75185649235865e1d8"
+        },
+        "it": {
+          "title": "Usare Maki con PayPerQ",
+          "intro": "Esegui l'agente di programmazione da terminale Maki con i modelli PayPerQ a pagamento a consumo, aggiunti come provider personalizzato dal comando di login di Maki.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "366aa58f95a2fccde430462978b368d3423da48cdded57bf28d05259f802b1cb"
+        },
+        "pt": {
+          "title": "Usando o Maki com a PayPerQ",
+          "intro": "Execute o agente de programação de terminal Maki em modelos de pagamento por uso da PayPerQ, adicionados como provedor personalizado a partir do próprio comando de login do Maki.",
+          "tags": [
+            "Integrações de Terceiros"
+          ],
+          "bodyHash": "e8558d5ce93647af7a8bc00c6166231298ddaeb13b88a5c1c5c4dcf4ea093eb9"
+        },
+        "tr": {
+          "title": "Maki'yi PayPerQ ile Kullanma",
+          "intro": "Maki terminal kodlama ajanını, Maki'nin kendi login komutuyla özel sağlayıcı olarak eklenen, kullandıkça öde esasıyla çalışan PayPerQ modelleri üzerinde çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonlar"
+          ],
+          "bodyHash": "05367666ef9a11c2d2f183ad1767f03b021272254672d759b45db3bbbde2685e"
+        },
+        "zh": {
+          "title": "在 PayPerQ 上使用 Maki",
+          "intro": "通过 Maki 自带的登录命令，将 PayPerQ 添加为自定义提供商，让 Maki 终端编码智能体运行在按用量付费的 PayPerQ 模型上。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "152286522da05fbe003190fb5b8f0a325a0845b96cc0a808121c11fa1be431d8"
+        },
+        "ko": {
+          "title": "PayPerQ와 Maki 함께 사용하기",
+          "intro": "Maki 터미널 코딩 에이전트를 사용한 만큼만 결제하는 PayPerQ 모델로 실행해 보세요. Maki의 로그인 명령에서 커스텀 프로바이더로 추가하면 됩니다.",
+          "tags": [
+            "타사 통합"
+          ],
+          "bodyHash": "c9cbf19717f228998aed3e759597f700ea1af407ae21d3c57fd4f51af1ec003e"
+        },
+        "ru": {
+          "title": "Использование Maki с PayPerQ",
+          "intro": "Запускайте терминального агента для программирования Maki на моделях PayPerQ с оплатой по факту использования: PayPerQ добавляется как пользовательский провайдер с помощью собственной команды входа Maki.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "1f8450d0e39744c82c038373a560bb88ab91591c9d015fc3289906d140c0bd7a"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Maki का उपयोग",
+          "intro": "Maki टर्मिनल कोडिंग एजेंट को PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ। PayPerQ को Maki के अपने login कमांड से कस्टम प्रोवाइडर के रूप में जोड़ा जाता है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "ed5455230d7a3fd57fefb6ad62e39f920aa6fb0171183c2dd11b68c6a949cb38"
+        },
+        "ja": {
+          "title": "MakiでPayPerQを使う",
+          "intro": "Makiのターミナル型コーディングエージェントを、従量課金のPayPerQモデルで動かします。Maki自身のログインコマンドからカスタムプロバイダーとして追加します。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "b3f382caf9022cf34a5a21cda11e0cef825315f89100cdffee23db13ae260aac"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-maki-with-payperq",
+      "title": "Using Maki with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-maki-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-maki-with-payperq/cover.jpg",
+      "intro": "Run the Maki terminal coding agent on pay-per-use PayPerQ models, added as a custom provider from Maki's own login command.",
+      "description": "",
+      "path": "guides/using-maki-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
           "title": "Open Interpreter mit PayPerQ verwenden",
           "intro": "Betreiben Sie den Terminal-Coding-Agenten Open Interpreter mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit einem Abonnement – mit nur einem Provider-Block in der Konfigurationsdatei.",
           "tags": [
