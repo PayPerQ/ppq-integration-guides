@@ -4,7 +4,7 @@ slug: using-zed-with-payperq
 date: 2026-12-15
 image: /blog-images/using-zed-with-payperq/cover.jpg
 ogImage: /blog-images/using-zed-with-payperq/cover.jpg
-intro: Run Zed's Agent Panel on pay-per-use PayPerQ models: add PayPerQ as an OpenAI-compatible provider from Zed's settings and pay only for what you send.
+intro: "Run Zed's Agent Panel on pay-per-use PayPerQ models: add PayPerQ as an OpenAI-compatible provider from Zed's settings and pay only for what you send."
 author: PayPerQ
 tags:
   - Third Party Integrations

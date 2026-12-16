@@ -30,6 +30,7 @@ function parseFrontmatter(text) {
   const m = text.match(/^---\n([\s\S]*?)\n---\n/);
   if (!m) return null;
   const data = {};
+  const yamlErrors = [];
   let listKey = null;
   for (const line of m[1].split('\n')) {
     const item = line.match(/^\s+-\s+(.*)$/);
@@ -44,6 +45,11 @@ function parseFrontmatter(text) {
       data[key] = [];
       listKey = key;
     } else {
+      // The website parses this block as YAML, where an unquoted value holding
+      // ": " or " #" is a syntax error or a silent truncation.
+      if (!/^(['"]).*\1$/.test(value.trim()) && /: | #/.test(value)) {
+        yamlErrors.push(key);
+      }
       data[key] = unquote(value);
       listKey = null;
     }
@@ -52,7 +58,7 @@ function parseFrontmatter(text) {
   for (const k of Object.keys(data)) {
     if (Array.isArray(data[k]) && data[k].length === 0 && k !== 'tags') data[k] = '';
   }
-  return { data, body: text.slice(m[0].length) };
+  return { data, yamlErrors, body: text.slice(m[0].length) };
 }
 
 function unquote(v) {
@@ -84,6 +90,7 @@ for (const file of files) {
     continue;
   }
   const { data, body } = parsed;
+  for (const k of parsed.yamlErrors) err(`"${k}" must be wrapped in double quotes because it contains ": " or " #"`);
 
   for (const k of REQUIRED) if (!data[k] || data[k].length === 0) err(`missing "${k}"`);
   for (const k of Object.keys(data)) {
