@@ -4,6 +4,111 @@
     {
       "editions": {
         "de": {
+          "title": "Codewhale mit PayPerQ verwenden",
+          "intro": "Nutzen Sie den Coding-Agenten Codewhale mit nutzungsbasiert abgerechneten PayPerQ-Modellen statt mit dem Abonnement eines einzelnen Anbieters.",
+          "tags": [
+            "Integrationen von Drittanbietern"
+          ],
+          "bodyHash": "509e0becba5ae45ff43f17f8b49c5256ba627594baf55e218768cd7e03337c3c"
+        },
+        "es": {
+          "title": "Cómo usar Codewhale con PayPerQ",
+          "intro": "Ejecuta el agente de programación Codewhale con los modelos de pago por uso de PayPerQ, en lugar de una suscripción a un único proveedor.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "62fa7c7f41dab55e8daebfb9ffb220359bddb4ce5e943a64617b0976d81be284"
+        },
+        "fr": {
+          "title": "Utiliser Codewhale avec PayPerQ",
+          "intro": "Exécutez l'agent de code Codewhale sur des modèles PayPerQ à l'usage, plutôt qu'avec l'abonnement d'un seul fournisseur.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "4283bbc50aa0b8666d143f91b5e9de561059bdd70f45e553bb7a577dd86d12ac"
+        },
+        "it": {
+          "title": "Usare Codewhale con PayPerQ",
+          "intro": "Esegui l'agente di programmazione Codewhale con i modelli PayPerQ a consumo, invece di un abbonamento a un singolo provider.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "4324009d15d230eb0e49d8ca7f2e7bd4c2332d1f35edab3afdf6c1f737e5e4e1"
+        },
+        "pt": {
+          "title": "Usando o Codewhale com o PayPerQ",
+          "intro": "Execute o agente de programação Codewhale em modelos PayPerQ com pagamento por uso, em vez de uma assinatura de um único provedor.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "2a9eb3dbb557ddcdcb22dede129ef078401a5a6efd6ff8d941cfdc70740d2885"
+        },
+        "tr": {
+          "title": "Codewhale'i PayPerQ ile Kullanma",
+          "intro": "Codewhale kodlama ajanını, tek bir sağlayıcı aboneliği yerine kullandıkça öde PayPerQ modelleriyle çalıştırın.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "1b5fea11cfdf2836dba6c3cd2c934f5303e78934bf2aa01f3f52add2bd62360c"
+        },
+        "zh": {
+          "title": "在 PayPerQ 中使用 Codewhale",
+          "intro": "让 Codewhale 编程智能体运行在按使用量付费的 PayPerQ 模型上，而不必绑定单一服务商的订阅。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "300e1136e68937a578c3b79144e27f1edb0cff0a146d079c2fe52796670226c2"
+        },
+        "ko": {
+          "title": "PayPerQ와 함께 Codewhale 사용하기",
+          "intro": "단일 제공업체 구독 대신 사용한 만큼만 지불하는 PayPerQ 모델로 Codewhale 코딩 에이전트를 실행해 보세요.",
+          "tags": [
+            "서드파티 연동"
+          ],
+          "bodyHash": "c26a9b203fa117a0b436b46fa75d53e11e81ca5483b5aa2c8cbc053cbc1f3321"
+        },
+        "ru": {
+          "title": "Использование Codewhale с PayPerQ",
+          "intro": "Запускайте кодового агента Codewhale на моделях PayPerQ с оплатой по факту использования вместо подписки у одного провайдера.",
+          "tags": [
+            "Интеграции сторонних сервисов"
+          ],
+          "bodyHash": "00b15ed39944a71eb9e7b19f01e5926a3cf05ae326fd4bd1e68a3662fc73b2e2"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Codewhale का उपयोग",
+          "intro": "Codewhale कोडिंग एजेंट को किसी एक प्रदाता की सब्सक्रिप्शन के बजाय PayPerQ के पे-पर-यूज़ मॉडलों पर चलाएँ।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "e4992dcdd6c60764a099ed1172b3a2150c03034da5c381b9a98f6935375d46e3"
+        },
+        "ja": {
+          "title": "PayPerQ で Codewhale を使う",
+          "intro": "単一プロバイダーのサブスクリプションの代わりに、従量課金の PayPerQ モデルで Codewhale コーディングエージェントを実行しましょう。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "82d726534a09b4f3968562c2d3cd8e13fd4667a782ef7ff9bce42c2f1fdb4893"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-codewhale-with-payperq",
+      "title": "Using Codewhale with PayPerQ",
+      "date": "2026-12-15",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-codewhale-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-codewhale-with-payperq/cover.jpg",
+      "intro": "Run the Codewhale coding agent on pay-per-use PayPerQ models instead of a single provider subscription.",
+      "description": "",
+      "path": "guides/using-codewhale-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
           "title": "Continue mit PayPerQ verwenden",
           "intro": "Nutzen Sie den Continue-CLI-Coding-Agenten mit nutzungsbasierten PayPerQ-Modellen statt mit einem Abonnement – der Schlüssel liegt dabei in den eigenen Konfigurationsdateien von Continue.",
           "tags": [
