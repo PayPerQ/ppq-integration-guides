@@ -1,0 +1,82 @@
+{
+  "sourceHash": "84578468089cb22f2162e809ea774986e0b002d3604e1e7bb989b1018a0d937e",
+  "editions": {
+    "de": {
+      "title": "Zed mit PayPerQ verwenden",
+      "intro": "Nutze das Agent Panel von Zed mit nutzungsbasiert abgerechneten PayPerQ-Modellen: Füge PayPerQ in den Einstellungen von Zed als OpenAI-kompatiblen Anbieter hinzu und zahle nur für das, was du sendest.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar Zed con PayPerQ",
+      "intro": "Usa el Agent Panel de Zed con modelos de pago por uso de PayPerQ: añade PayPerQ como proveedor compatible con OpenAI desde los ajustes de Zed y paga solo por lo que envías.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser Zed avec PayPerQ",
+      "intro": "Faites tourner le panneau Agent de Zed sur les modèles PayPerQ facturés à l'usage : ajoutez PayPerQ comme fournisseur compatible OpenAI depuis les paramètres de Zed et ne payez que ce que vous envoyez.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare Zed con PayPerQ",
+      "intro": "Usa l'Agent Panel di Zed con i modelli PayPerQ a consumo: aggiungi PayPerQ come provider compatibile con OpenAI dalle impostazioni di Zed e paga solo ciò che invii.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Como usar o Zed com o PayPerQ",
+      "intro": "Rode o Agent Panel do Zed em modelos pay-per-use do PayPerQ: adicione o PayPerQ como provedor compatível com OpenAI nas configurações do Zed e pague apenas pelo que enviar.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "Zed'i PayPerQ ile Kullanma",
+      "intro": "Zed'in Agent Panel'ini kullandıkça öde esasıyla çalışan PayPerQ modelleriyle çalıştırın: Zed ayarlarından PayPerQ'yu OpenAI uyumlu bir sağlayıcı olarak ekleyin ve yalnızca gönderdiğiniz kadar ödeyin.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 Zed 中使用 PayPerQ",
+      "intro": "让 Zed 的 Agent Panel 运行在按用量付费的 PayPerQ 模型上：在 Zed 的设置中把 PayPerQ 添加为 OpenAI 兼容提供商，只为你实际发送的内容付费。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ와 함께 Zed 사용하기",
+      "intro": "Zed의 Agent Panel을 사용한 만큼만 지불하는 PayPerQ 모델로 실행해 보세요. Zed 설정에서 PayPerQ를 OpenAI 호환 제공자로 추가하면, 보낸 만큼만 비용을 내면 됩니다.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование Zed с PayPerQ",
+      "intro": "Запустите Agent Panel в Zed на моделях PayPerQ с оплатой по факту использования: добавьте PayPerQ как OpenAI-совместимого провайдера в настройках Zed и платите только за то, что отправляете.",
+      "tags": [
+        "Интеграции сторонних сервисов"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Zed का उपयोग करना",
+      "intro": "Zed के Agent Panel को पे-पर-यूज़ PayPerQ मॉडल पर चलाएँ: Zed की सेटिंग्स से PayPerQ को OpenAI-संगत प्रोवाइडर के रूप में जोड़ें और केवल उतना ही भुगतान करें जितना आप भेजते हैं।",
+      "tags": [
+        "थर्ड-पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "ZedでPayPerQを使う",
+      "intro": "ZedのAgent Panelを従量課金のPayPerQモデルで動かしましょう。Zedの設定からPayPerQをOpenAI互換プロバイダーとして追加すれば、送信した分だけ支払えば済みます。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}
