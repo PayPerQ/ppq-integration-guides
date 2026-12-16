@@ -1,0 +1,82 @@
+{
+  "sourceHash": "20f271a18cf4003d2f04c0f1937899e35b13eed6b89a5e71b0603a1c44d69a87",
+  "editions": {
+    "de": {
+      "title": "Das Vercel AI SDK mit PayPerQ verwenden",
+      "intro": "Nutze das Vercel AI SDK mit PayPerQ als OpenAI-kompatiblen Anbieter und greife mit einem einzigen API-Schlüssel auf Claude, GPT und offene Modelle zu – bezahlt wird pro Anfrage.",
+      "tags": [
+        "Integrationen von Drittanbietern"
+      ]
+    },
+    "es": {
+      "title": "Usar el Vercel AI SDK con PayPerQ",
+      "intro": "Usa el Vercel AI SDK con PayPerQ como proveedor compatible con OpenAI y accede a Claude, GPT y modelos abiertos con una sola clave de API, pagando por solicitud.",
+      "tags": [
+        "Integraciones de terceros"
+      ]
+    },
+    "fr": {
+      "title": "Utiliser le Vercel AI SDK avec PayPerQ",
+      "intro": "Utilisez le Vercel AI SDK avec PayPerQ comme fournisseur compatible OpenAI et accédez à Claude, GPT et à des modèles ouverts avec une seule clé API, avec un paiement à la requête.",
+      "tags": [
+        "Intégrations tierces"
+      ]
+    },
+    "it": {
+      "title": "Usare il Vercel AI SDK con PayPerQ",
+      "intro": "Usa il Vercel AI SDK con PayPerQ come provider compatibile con OpenAI e raggiungi Claude, GPT e modelli open con un'unica chiave API, pagando per ogni richiesta.",
+      "tags": [
+        "Integrazioni di terze parti"
+      ]
+    },
+    "pt": {
+      "title": "Usando o Vercel AI SDK com a PayPerQ",
+      "intro": "Use o Vercel AI SDK com a PayPerQ como um provedor compatível com a OpenAI e acesse Claude, GPT e modelos abertos com uma única chave de API, pagando por requisição.",
+      "tags": [
+        "Integrações de terceiros"
+      ]
+    },
+    "tr": {
+      "title": "Vercel AI SDK'yı PayPerQ ile Kullanma",
+      "intro": "Vercel AI SDK'yı PayPerQ ile OpenAI uyumlu bir sağlayıcı olarak kullanın; Claude, GPT ve açık modellere tek bir API anahtarıyla, istek başına ödeyerek erişin.",
+      "tags": [
+        "Üçüncü Taraf Entegrasyonları"
+      ]
+    },
+    "zh": {
+      "title": "在 PayPerQ 中使用 Vercel AI SDK",
+      "intro": "将 Vercel AI SDK 与 PayPerQ 搭配使用，把 PayPerQ 作为兼容 OpenAI 的提供方，只需一个 API 密钥就能调用 Claude、GPT 和开源模型，按请求付费。",
+      "tags": [
+        "第三方集成"
+      ]
+    },
+    "ko": {
+      "title": "PayPerQ에서 Vercel AI SDK 사용하기",
+      "intro": "Vercel AI SDK를 OpenAI 호환 공급자로 PayPerQ와 함께 사용하면, API 키 하나로 Claude, GPT, 오픈 모델을 요청 단위 결제로 이용할 수 있습니다.",
+      "tags": [
+        "서드파티 연동"
+      ]
+    },
+    "ru": {
+      "title": "Использование Vercel AI SDK с PayPerQ",
+      "intro": "Используйте Vercel AI SDK с PayPerQ как OpenAI-совместимого провайдера и получите доступ к Claude, GPT и открытым моделям с одним API-ключом, оплачивая каждый запрос отдельно.",
+      "tags": [
+        "Сторонние интеграции"
+      ]
+    },
+    "hi": {
+      "title": "PayPerQ के साथ Vercel AI SDK का उपयोग करना",
+      "intro": "Vercel AI SDK को PayPerQ के साथ OpenAI-संगत प्रदाता (provider) के रूप में इस्तेमाल करें और एक ही API कुंजी से Claude, GPT और ओपन मॉडल तक पहुँचें, भुगतान प्रति अनुरोध के हिसाब से।",
+      "tags": [
+        "थर्ड पार्टी इंटीग्रेशन"
+      ]
+    },
+    "ja": {
+      "title": "PayPerQ で Vercel AI SDK を使う",
+      "intro": "Vercel AI SDK を OpenAI 互換プロバイダーとして PayPerQ とともに使えば、1 つの API キーで Claude、GPT、オープンモデルにリクエスト単位の支払いでアクセスできます。",
+      "tags": [
+        "サードパーティ連携"
+      ]
+    }
+  }
+}
