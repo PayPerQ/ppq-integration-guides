@@ -4,6 +4,111 @@
     {
       "editions": {
         "de": {
+          "title": "Buzz mit PayPerQ nutzen",
+          "intro": "Führe die KI-Agenten im Buzz-Team-Workspace mit Pay-per-Use-Modellen von PayPerQ aus – über den mitgelieferten Goose-Agenten von Buzz und dessen OpenAI-Anbietereinstellungen. Diese Anleitung richtet sich an Leserinnen und Leser, die bereits eine Einladung oder Adresse für eine Buzz-Community und einen Identitätsschlüssel besitzen.",
+          "tags": [
+            "Drittanbieter-Integrationen"
+          ],
+          "bodyHash": "7a264ef9d6b1d28694af218812a5e75c7a7ab66eaf47ff37f8357c5aa70daae1"
+        },
+        "es": {
+          "title": "Usar Buzz con PayPerQ",
+          "intro": "Ejecuta los agentes de IA del espacio de trabajo de Buzz con modelos PayPerQ de pago por uso, usando el agente Goose incluido en Buzz y sus ajustes de proveedor OpenAI. Esta guía está pensada para lectores que ya disponen de una invitación o una dirección de comunidad de Buzz y de una clave de identidad.",
+          "tags": [
+            "Integraciones de terceros"
+          ],
+          "bodyHash": "70751ad0866ce3c057a643021c019c141f65768dbf92c6fbc1c52b0dad1a4dd2"
+        },
+        "fr": {
+          "title": "Utiliser Buzz avec PayPerQ",
+          "intro": "Exécutez les agents d'IA de l'espace de travail d'équipe Buzz sur les modèles PayPerQ facturés à l'usage, grâce à l'agent Goose intégré à Buzz et à ses paramètres de fournisseur OpenAI. Ce guide s'adresse aux lecteurs qui disposent déjà d'une invitation ou de l'adresse d'une communauté Buzz, ainsi que d'une clé d'identité.",
+          "tags": [
+            "Intégrations tierces"
+          ],
+          "bodyHash": "453ca2a46fe4d9d325f4feef958e3affeebe1730775309895e50e273e38a36b4"
+        },
+        "it": {
+          "title": "Usare Buzz con PayPerQ",
+          "intro": "Esegui gli agenti AI del workspace di Buzz sui modelli PayPerQ a consumo, usando l'agente Goose integrato in Buzz e le sue impostazioni per il provider OpenAI. Questa guida è rivolta a chi ha già un invito o un indirizzo di una community Buzz e una chiave di identità.",
+          "tags": [
+            "Integrazioni di terze parti"
+          ],
+          "bodyHash": "32706a1b2dd8141a46ff2b90f63f3e60abfa47ad83ff5d1eb1c1eb3ce31560de"
+        },
+        "pt": {
+          "title": "Usando o Buzz com o PayPerQ",
+          "intro": "Rode os agentes de IA no espaço de trabalho de equipe do Buzz com modelos PayPerQ pagos por uso, usando o agente Goose incluído no Buzz e as configurações de provedor OpenAI dele. Este guia é para leitores que já têm um convite ou um endereço de comunidade do Buzz e uma chave de identidade.",
+          "tags": [
+            "Integrações de terceiros"
+          ],
+          "bodyHash": "14f03fc086e4d86ac8814ef8fe1ae4e212eaef85aaf0d4fa722469f8eabf4bf3"
+        },
+        "tr": {
+          "title": "Buzz'ı PayPerQ ile Kullanma",
+          "intro": "Buzz ekip çalışma alanındaki yapay zekâ ajanlarını, Buzz ile birlikte gelen Goose ajanını ve onun OpenAI sağlayıcı ayarlarını kullanarak kullandıkça öde PayPerQ modelleri üzerinde çalıştırın. Bu kılavuz, bir Buzz topluluk davetiyesine veya adresine ve bir kimlik anahtarına zaten sahip olan okuyucular içindir.",
+          "tags": [
+            "Üçüncü Taraf Entegrasyonları"
+          ],
+          "bodyHash": "2ff93a3589caa4e232ca9472b4eb0bcd9f15862f599f90a70bf73f03ce958f8e"
+        },
+        "zh": {
+          "title": "将 Buzz 与 PayPerQ 配合使用",
+          "intro": "借助 Buzz 内置的 Goose 代理及其 OpenAI 提供商设置，让 Buzz 团队工作区中的 AI 代理运行在按量计费的 PayPerQ 模型上。本指南面向已经拥有 Buzz 社区邀请链接或地址，以及身份密钥的读者。",
+          "tags": [
+            "第三方集成"
+          ],
+          "bodyHash": "6327ef1ee1c044f3b7624cf22ba4d0a353ee6298c98c673fb598c7af97d8cfc3"
+        },
+        "ko": {
+          "title": "PayPerQ로 Buzz 사용하기",
+          "intro": "Buzz에 포함된 Goose 에이전트와 그 OpenAI 프로바이더 설정을 이용해, Buzz 팀 워크스페이스의 AI 에이전트를 종량제 PayPerQ 모델에서 실행하는 방법입니다. 이미 Buzz 커뮤니티 초대 링크나 주소, 그리고 아이덴티티 키를 가지고 있는 독자를 대상으로 합니다.",
+          "tags": [
+            "서드파티 통합"
+          ],
+          "bodyHash": "02dccef787c442223058035fc9973a4fd379b69b293d412f67ee4d85c1bad60f"
+        },
+        "ru": {
+          "title": "Использование Buzz с PayPerQ",
+          "intro": "Запустите ИИ-агентов в командном рабочем пространстве Buzz на моделях PayPerQ с оплатой по мере использования — через встроенную в Buzz агентную обвязку Goose и её настройки провайдера OpenAI. Руководство предназначено для тех, у кого уже есть приглашение или адрес сообщества Buzz и ключ идентичности.",
+          "tags": [
+            "Сторонние интеграции"
+          ],
+          "bodyHash": "6df7fcd25e8ed4fc931bd21553ead96206b41f11681d7d6dc5a11f73abbf263a"
+        },
+        "hi": {
+          "title": "PayPerQ के साथ Buzz का उपयोग",
+          "intro": "Buzz टीम वर्कस्पेस में मौजूद AI एजेंट्स को पे-पर-यूज़ PayPerQ मॉडल्स पर चलाएँ, Buzz के साथ बंडल किए गए Goose एजेंट और उसकी OpenAI प्रोवाइडर सेटिंग्स का इस्तेमाल करते हुए। यह गाइड उन पाठकों के लिए है जिनके पास पहले से Buzz कम्युनिटी का इनवाइट या पता और एक आइडेंटिटी की है।",
+          "tags": [
+            "थर्ड-पार्टी इंटीग्रेशन"
+          ],
+          "bodyHash": "57c90b26aec596bb6b226d9841e7ad38c6deed4a78b2583307e02b0be0e168ef"
+        },
+        "ja": {
+          "title": "PayPerQ で Buzz を使う",
+          "intro": "Buzz のチームワークスペース内の AI エージェントを、従量課金制の PayPerQ モデルで実行します。Buzz に同梱されている Goose エージェントと、その OpenAI プロバイダー設定を使います。このガイドは、Buzz コミュニティの招待リンクまたはアドレスと、ID キーをすでにお持ちの読者を対象としています。",
+          "tags": [
+            "サードパーティ連携"
+          ],
+          "bodyHash": "6b1041a5f41dbd053b7f52f7500b6a9a412310cbefed624a68e685a125db2602"
+        }
+      },
+      "hasInlineOverview": false,
+      "slug": "using-buzz-with-payperq",
+      "title": "Using Buzz with PayPerQ",
+      "date": "2026-12-21",
+      "author": "PayPerQ",
+      "tags": [
+        "Third Party Integrations"
+      ],
+      "image": "/blog-images/using-buzz-with-payperq/cover.jpg",
+      "ogImage": "/blog-images/using-buzz-with-payperq/cover.jpg",
+      "intro": "Run the AI agents in the Buzz team workspace on pay-per-use PayPerQ models, using Buzz's bundled Goose agent and its OpenAI provider settings. This guide is for readers who already have a Buzz community invite or address and an identity key.",
+      "description": "",
+      "path": "guides/using-buzz-with-payperq.md"
+    },
+    {
+      "editions": {
+        "de": {
           "title": "Das Anthropic SDK mit PayPerQ verwenden",
           "intro": "Richten Sie das offizielle Python- oder TypeScript-SDK von Anthropic mit zwei Einstellungen auf PayPerQ aus und bezahlen Sie Claude-Modelle pro Anfrage, ganz ohne Abonnement.",
           "tags": [
