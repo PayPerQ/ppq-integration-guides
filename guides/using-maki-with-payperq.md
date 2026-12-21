@@ -2,6 +2,7 @@
 title: Using Maki with PayPerQ
 slug: using-maki-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-maki-with-payperq/cover.jpg
 ogImage: /blog-images/using-maki-with-payperq/cover.jpg
 intro: Run the Maki terminal coding agent on pay-per-use PayPerQ models, added as a custom provider from Maki's own login command.
@@ -78,14 +79,14 @@ Expected result: Maki prints `✓ Configured: payperq`, the endpoint `https://ap
 Run this command in the folder you want to work in. `-m` takes `provider/model-id`:
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-Expected result: the Maki terminal UI opens and the status bar at the bottom ends with `payperq/upstage/solar-mini-4-5`.
+Expected result: the Maki terminal UI opens and the status bar at the bottom ends with `payperq/moonshotai/kimi-k3.1-pro`.
 
-> **Note:** `upstage/solar-mini-4-5` is an example. It costs $0.01055 per 1M input tokens and $0.0422 per 1M output tokens at the time of writing; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model catalog.
+> **Note:** `moonshotai/kimi-k3.1-pro` is an example. It costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model catalog.
 
-> **Note:** Maki spells a model as the provider name you chose plus the catalog `id` from [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), so the catalog entry `upstage/solar-mini-4-5` becomes `payperq/upstage/solar-mini-4-5`. The login sets `discover_models = true`, so Maki lists the catalog's models in `/model` without a model list of your own.
+> **Note:** Maki spells a model as the provider name you chose plus the catalog `id` from [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), so the catalog entry `moonshotai/kimi-k3.1-pro` becomes `payperq/moonshotai/kimi-k3.1-pro`. The login sets `discover_models = true`, so Maki lists the catalog's models in `/model` without a model list of your own.
 
 ### 5. Check the provider and model
 
@@ -95,7 +96,7 @@ Type this in the Maki prompt and press Enter. It opens the model picker:
 /model
 ```
 
-Expected result: a list whose entries read `Custom (payperq)`, with a `●` next to `upstage/solar-mini-4-5`.
+Expected result: a list whose entries read `Custom (payperq)`, with a `●` next to `moonshotai/kimi-k3.1-pro`.
 
 ![Model picker with the active PayPerQ model marked](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

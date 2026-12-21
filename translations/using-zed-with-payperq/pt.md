@@ -67,13 +67,13 @@ Abra a paleta de comandos, execute **`agent: open settings`** e preencha as tela
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. O campo é mascarado, e o formulário informa que a chave é guardada no chaveiro do sistema, não em `settings.json`.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![Formulário de provedor preenchido, com a chave mascarada](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **Deixe os outros campos como estão.** Role a página: os padrões do formulário incluem **Supports tools** e **Supports /chat/completions** marcados.
 5. **Clique em Save Provider.** O PayPerQ agora aparece na lista de LLM Providers.
    ![Lista de LLM Providers mostrando o PayPerQ](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Observação:** `deepseek/deepseek-v4-flash` é um exemplo. O catálogo do PayPerQ em [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lista todos os modelos, em um formato diferente do usado pelo Zed: o `id` do catálogo é o **Model Name** do Zed. O preço é de $0.09495 por 1 milhão de tokens de entrada e $0.1899 por 1 milhão de tokens de saída no momento da redação; consulte o catálogo para ver os preços atuais.
+> **Observação:** `deepseek/deepseek-v4-flash` é um exemplo. O catálogo do PayPerQ em [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lista todos os modelos, em um formato diferente do usado pelo Zed: o `id` do catálogo é o **Model Name** do Zed. O preço é de $2.11 por 1 milhão de tokens de entrada e $10.55 por 1 milhão de tokens de saída no momento da redação; consulte o catálogo para ver os preços atuais.
 
 > **Observação:** a documentação do Zed diz que "Non-empty environment variables take precedence over keychain values" (variáveis de ambiente não vazias têm precedência sobre os valores do chaveiro) e que, para provedores compatíveis com OpenAI, a variável é o ID do provedor em maiúsculas mais `_API_KEY`. Se uma variável `PAYPERQ_API_KEY` estiver definida, o Zed a usa no lugar da chave que você digitou.
 

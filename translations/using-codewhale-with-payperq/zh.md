@@ -52,10 +52,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 运行以下命令，设置模型：
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **注意：** 撰写本文时，`qwen/qwen3.7-flash` 的价格为每 100 万输入 token $0.03165，每 100 万输出 token $0.13715。当前价格请查看 [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 撰写本文时，`moonshotai/kimi-k3.1-pro` 的价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55。当前价格请查看 [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意：** 这只是一个示例模型。[https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 上的目录在其 `id` 字段中列出了你可以使用的所有模型 ID；Codewhale 将该 ID 作为模型名称。请选择 `supported_parameters` 中包含 `tools` 的模型，因为 Codewhale 的智能体会调用工具。
 
@@ -77,7 +77,7 @@ codewhale config set providers.openai.api_key "<your PayPerQ API key>"
 codewhale auth status --provider openai
 ```
 
-你应当看到 `route: https://api.ppq.ai/v1`、`model: qwen/qwen3.7-flash` 和 `active source: config`，后面跟着你的密钥的最后四个字符。
+你应当看到 `route: https://api.ppq.ai/v1`、`model: moonshotai/kimi-k3.1-pro` 和 `active source: config`，后面跟着你的密钥的最后四个字符。
 
 ### 5. 启动 Codewhale 并发送测试提示
 
@@ -91,13 +91,13 @@ Codewhale 启动后，请按顺序执行以下步骤：
 
 1. **Trust this workspace?** 如果 Codewhale 询问是否应使用该文件夹中的指令和文件，请按 **1**（信任并继续）。
    ![Codewhale 询问是否信任工作区](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. 输入框打开，其下方的页脚显示 `OpenAI-compatible · qwen/qwen3.7-flash`。在输入框中输入以下命令并按 Enter：
+2. 输入框打开，其下方的页脚显示 `OpenAI-compatible · moonshotai/kimi-k3.1-pro`。在输入框中输入以下命令并按 Enter：
 
    ```text
    /status
    ```
 
-   `Route:` 这一行必须显示为 `openai · qwen/qwen3.7-flash`。
+   `Route:` 这一行必须显示为 `openai · moonshotai/kimi-k3.1-pro`。
 
    ![Codewhale /status 显示路由](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. 在输入框中输入以下提示并按 Enter，将 `calc.py` 替换为你文件夹中的一个小文件：

@@ -47,11 +47,11 @@ mkdir -p ~/.config/cyberstrike
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ mkdir -p ~/.config/cyberstrike
 
 `api` フィールドはベース URL で、CyberStrike に `payperq` をプロバイダーとして読み込ませます。`payperq` はプロバイダー ID で、手順 4 でもう一度入力します。`models` の下にあるキーはカタログのモデル ID で、`"model"` は `provider-id/model-id` の形式でそのモデルをデフォルトとして選択します。
 
-> **注意:** `openai/gpt-oss-20b` の料金は、執筆時点で入力 100 万トークンあたり $0.03165、出力 100 万トークンあたり $0.13715 です。料金は変動します。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) で確認してください。
+> **注意:** `moonshotai/kimi-k3.1-pro` の料金は、執筆時点で入力 100 万トークンあたり $2.11、出力 100 万トークンあたり $10.55 です。料金は変動します。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) で確認してください。
 
 > **注意:** モデルの一覧は例です。完全なカタログは [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) にあり、その形式は CyberStrike のものとは異なります。カタログの `id` が、`models` の下に記述するキー (および `provider-id/model-id` の値) になります。
 
@@ -96,9 +96,9 @@ CyberStrike からいくつか質問されます。
 cyberstrike
 ```
 
-入力ボックスが開き、その下の行に `Cyberstrike  GPT-OSS 20B PayPerQ` と表示されます。CyberStrike が設定ファイルからデフォルトモデルを読み込んだことを示しています。
+入力ボックスが開き、その下の行に `Cyberstrike  Kimi K3.1 Pro PayPerQ` と表示されます。CyberStrike が設定ファイルからデフォルトモデルを読み込んだことを示しています。
 
-`/models` と入力して Enter を押します。「Select model」ダイアログが開き、`PayPerQ` グループの下に `GPT-OSS 20B` が表示されます。Esc を押して閉じます。
+`/models` と入力して Enter を押します。「Select model」ダイアログが開き、`PayPerQ` グループの下に `Kimi K3.1 Pro` が表示されます。Esc を押して閉じます。
 
 ![PayPerQ グループが表示された Select model ダイアログ](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ cyberstrike
 Reply with the word OK
 ```
 
-モデルが `OK` と答え、回答の下の行に `Cyberstrike · openai/gpt-oss-20b` が表示されます。
+モデルが `OK` と答え、回答の下の行に `Cyberstrike · moonshotai/kimi-k3.1-pro` が表示されます。
 
 ![PayPerQ 経由で OK と答える CyberStrike](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

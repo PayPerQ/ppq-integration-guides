@@ -41,7 +41,7 @@ Open Interpreter는 `~/.openinterpreter/config.toml`에서 설정을 읽습니�
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~`는 사용자 폴더이므로 이 파일은 `%USERPROFILE%\.openinterpreter\config.toml`입니다.
 
-> **참고:** `openai/gpt-oss-20b`는 예시입니다. `model` 값은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 전체 카탈로그에 있는 항목의 `id` 필드입니다. 카탈로그의 형식은 Open Interpreter의 형식과 다르므로, `id`만 복사하여 `model`에 넣으면 됩니다. 이 글을 작성하는 시점에 이 모델의 가격은 입력 토큰 100만 개당 $0.03165, 출력 토큰 100만 개당 $0.13715입니다. 최신 가격은 카탈로그에서 확인하세요.
+> **참고:** `moonshotai/kimi-k3.1-pro`는 예시입니다. `model` 값은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 전체 카탈로그에 있는 항목의 `id` 필드입니다. 카탈로그의 형식은 Open Interpreter의 형식과 다르므로, `id`만 복사하여 `model`에 넣으면 됩니다. 이 글을 작성하는 시점에 이 모델의 가격은 입력 토큰 100만 개당 $0.03165, 출력 토큰 100만 개당 $0.13715입니다. 최신 가격은 카탈로그에서 확인하세요.
 
 `env_key`는 Open Interpreter가 키를 읽어 올 환경 변수의 이름이며, `wire_api = "chat"`는 공식 문서에서 OpenAI 호환 chat-completions provider용으로 안내하는 설정입니다.
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** **1. Trust and continue**를 선택하고 Enter를 누릅니다.
 
-헤더에 `model:     ppq openai/gpt-oss-20b`가 표시된 메인 화면이 나타나야 합니다.
+헤더에 `model:     ppq moonshotai/kimi-k3.1-pro`가 표시된 메인 화면이 나타나야 합니다.
 
 ![ppq provider와 모델이 표시된 Open Interpreter 메인 화면](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ interpreter
 /status
 ```
 
-상태 상자에 `Model: openai/gpt-oss-20b`와 `Model provider: ppq`가 표시되어야 합니다.
+상태 상자에 `Model: moonshotai/kimi-k3.1-pro`와 `Model provider: ppq`가 표시되어야 합니다.
 
 ![모델과 provider가 표시된 /status 출력](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

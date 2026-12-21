@@ -91,13 +91,13 @@ Artık her iki satırda da `Stored secret, enter a new value to replace` görün
 
 **Settings**'i kapatın. Ana sayfada yeni bir konuşma açmak için **Start without a project**'e tıklayın. Mesaj kutusundaki model düğmesine tıklayın (yeni bir konuşma `Opus 5.5` ile başlar).
 
-Seçici, PayPerQ örneğinin Claude modellerini, her biri `PayPerQ` etiketiyle listeler; örneğin `Claude Haiku 5.5`. **`Claude Haiku 5.5` modelini seçin**; model düğmesi artık `Haiku 5.5` olarak görünür.
+Seçici, PayPerQ örneğinin Claude modellerini, her biri `PayPerQ` etiketiyle listeler; örneğin `Claude Sonnet 5.5`. **`Claude Sonnet 5.5` modelini seçin**; model düğmesi artık `Sonnet 5.5` olarak görünür.
 
 ![PayPerQ örneğinin modellerini listeleyen model seçici](/blog-images/using-t3-code-with-payperq/24-model-picker.png)
 
-> **Not:** `Claude Haiku 5.5`, yazım sırasında 1M girdi tokeni başına $0.1055 ve 1M çıktı tokeni başına $0.5275 maliyetindedir. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `Claude Sonnet 5.5`, yazım sırasında 1M girdi tokeni başına $2.11 ve 1M çıktı tokeni başına $10.55 maliyetindedir. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
-> **Not:** Seçicideki model listesi, T3 Code'un kendi Claude model adları listesidir ve burada örnek olarak gösterilmiştir. [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğu farklı bir biçime sahiptir: her girdinin `id` değeri (örneğin `anthropic/claude-haiku-5.5`) model adıdır ve `pricing` fiyatları içerir. Seçicinin listelemediği bir katalog modelini kullanmak için **Settings** → **Providers** → **PayPerQ**'yu açın, **Models** altındaki **Add custom model**'e tıklayın, katalogdaki `id` değerini yazın ve **Add**'e tıklayın; model daha sonra seçicide `PayPerQ` etiketiyle görünür.
+> **Not:** Seçicideki model listesi, T3 Code'un kendi Claude model adları listesidir ve burada örnek olarak gösterilmiştir. [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğu farklı bir biçime sahiptir: her girdinin `id` değeri (örneğin `anthropic/claude-sonnet-5.5`) model adıdır ve `pricing` fiyatları içerir. Seçicinin listelemediği bir katalog modelini kullanmak için **Settings** → **Providers** → **PayPerQ**'yu açın, **Models** altındaki **Add custom model**'e tıklayın, katalogdaki `id` değerini yazın ve **Add**'e tıklayın; model daha sonra seçicide `PayPerQ` etiketiyle görünür.
 
 ### 8. Bir test istemi gönderin
 

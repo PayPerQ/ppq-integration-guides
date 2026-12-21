@@ -41,7 +41,7 @@ Open Interpreter अपनी सेटिंग्स `~/.openinterpreter/confi
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~` आपका यूज़र फ़ोल्डर है, इसलिए यह फ़ाइल `%USERPROFILE%\.openinterpreter\config.toml` है।
 
-> **नोट:** `openai/gpt-oss-20b` एक उदाहरण है। `model` का मान [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर पूरे कैटलॉग की किसी एंट्री का `id` फ़ील्ड है। कैटलॉग का फ़ॉर्मैट Open Interpreter के फ़ॉर्मैट से अलग है: आप केवल उसका `id` कॉपी करके `model` में रखते हैं। लिखते समय इस मॉडल की कीमत प्रति 1M इनपुट टोकन $0.03165 और प्रति 1M आउटपुट टोकन $0.13715 है; मौजूदा कीमतों के लिए कैटलॉग देखें।
+> **नोट:** `moonshotai/kimi-k3.1-pro` एक उदाहरण है। `model` का मान [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर पूरे कैटलॉग की किसी एंट्री का `id` फ़ील्ड है। कैटलॉग का फ़ॉर्मैट Open Interpreter के फ़ॉर्मैट से अलग है: आप केवल उसका `id` कॉपी करके `model` में रखते हैं। लिखते समय इस मॉडल की कीमत प्रति 1M इनपुट टोकन $0.03165 और प्रति 1M आउटपुट टोकन $0.13715 है; मौजूदा कीमतों के लिए कैटलॉग देखें।
 
 `env_key` उस एनवायरनमेंट वेरिएबल का नाम बताता है जिससे Open Interpreter key पढ़ता है, और `wire_api = "chat"` वह सेटिंग है जो डॉक्स OpenAI-compatible chat-completions providers के लिए बताते हैं।
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** **1. Trust and continue** चुनें और Enter दबाएँ।
 
-आप मुख्य स्क्रीन पर पहुँचेंगे, जिसका हेडर `model:     ppq openai/gpt-oss-20b` दिखाता है।
+आप मुख्य स्क्रीन पर पहुँचेंगे, जिसका हेडर `model:     ppq moonshotai/kimi-k3.1-pro` दिखाता है।
 
 ![ppq provider और मॉडल दिखाती Open Interpreter की मुख्य स्क्रीन](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ interpreter
 /status
 ```
 
-स्टेटस बॉक्स में `Model: openai/gpt-oss-20b` और `Model provider: ppq` दिखना चाहिए।
+स्टेटस बॉक्स में `Model: moonshotai/kimi-k3.1-pro` और `Model provider: ppq` दिखना चाहिए।
 
 ![मॉडल और provider के साथ /status आउटपुट](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

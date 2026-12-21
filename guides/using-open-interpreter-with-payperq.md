@@ -2,6 +2,7 @@
 title: Using Open Interpreter with PayPerQ
 slug: using-open-interpreter-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-open-interpreter-with-payperq/cover.jpg
 ogImage: /blog-images/using-open-interpreter-with-payperq/cover.jpg
 intro: Run the Open Interpreter terminal coding agent on pay-per-use PayPerQ models instead of a subscription, with one provider block in its config file.
@@ -53,7 +54,7 @@ Open Interpreter reads its settings from `~/.openinterpreter/config.toml`. Edit 
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -64,7 +65,7 @@ wire_api = "chat"
 
 > **Windows:** `~` is your user folder, so this file is `%USERPROFILE%\.openinterpreter\config.toml`.
 
-> **Note:** `openai/gpt-oss-20b` is an example. The `model` value is the `id` field of an entry in the full catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). The catalog's format is different from Open Interpreter's: you copy just its `id` into `model`. At the time of writing this model costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens; see the catalog for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` is an example. The `model` value is the `id` field of an entry in the full catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). The catalog's format is different from Open Interpreter's: you copy just its `id` into `model`. At the time of writing this model costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens; see the catalog for current prices.
 
 `env_key` names the environment variable Open Interpreter reads the key from, and `wire_api = "chat"` is the setting the docs give for OpenAI-compatible chat-completions providers.
 
@@ -96,7 +97,7 @@ Answer the prompts in order:
 
 1. **Trust this folder?** Choose **1. Trust and continue** and press Enter.
 
-You should reach the main screen, whose header reads `model:     ppq openai/gpt-oss-20b`.
+You should reach the main screen, whose header reads `model:     ppq moonshotai/kimi-k3.1-pro`.
 
 ![Open Interpreter main screen showing the ppq provider and model](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -110,7 +111,7 @@ Type this in the prompt and press Enter:
 /status
 ```
 
-The status box must show `Model: openai/gpt-oss-20b` and `Model provider: ppq`.
+The status box must show `Model: moonshotai/kimi-k3.1-pro` and `Model provider: ppq`.
 
 ![The /status output with model and provider](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

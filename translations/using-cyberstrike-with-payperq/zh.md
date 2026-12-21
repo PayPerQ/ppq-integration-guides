@@ -47,11 +47,11 @@ mkdir -p ~/.config/cyberstrike
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ mkdir -p ~/.config/cyberstrike
 
 `api` 字段是基础 URL，它会让 CyberStrike 把 `payperq` 作为提供商加载。`payperq` 是提供商 ID，你将在第 4 步中再次输入它。`models` 下的键是目录中的模型 ID，而 `"model"` 以 `provider-id/model-id` 的形式将其选为默认模型。
 
-> **注意：** 撰写本文时，`openai/gpt-oss-20b` 的价格为每 100 万输入 token $0.03165，每 100 万输出 token $0.13715。价格可能变动；当前价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 撰写本文时，`moonshotai/kimi-k3.1-pro` 的价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55。价格可能变动；当前价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意：** 模型列表只是示例。完整目录位于 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)，其格式与 CyberStrike 的不同：目录中的 `id` 就是你要放在 `models` 下的键（也是 `provider-id/model-id` 的值）。
 
@@ -96,9 +96,9 @@ CyberStrike 会依次提出一系列问题：
 cyberstrike
 ```
 
-输入框会打开，其下方的一行显示 `Cyberstrike  GPT-OSS 20B PayPerQ`。这表示 CyberStrike 已从你的配置中加载了默认模型。
+输入框会打开，其下方的一行显示 `Cyberstrike  Kimi K3.1 Pro PayPerQ`。这表示 CyberStrike 已从你的配置中加载了默认模型。
 
-输入 `/models` 并按 Enter。“Select model”对话框会打开，并在 `PayPerQ` 分组下列出 `GPT-OSS 20B`。按 Esc 关闭它。
+输入 `/models` 并按 Enter。“Select model”对话框会打开，并在 `PayPerQ` 分组下列出 `Kimi K3.1 Pro`。按 Esc 关闭它。
 
 ![带有 PayPerQ 分组的 Select model 对话框](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ cyberstrike
 Reply with the word OK
 ```
 
-模型回答 `OK`，回答下方的一行显示 `Cyberstrike · openai/gpt-oss-20b`。
+模型回答 `OK`，回答下方的一行显示 `Cyberstrike · moonshotai/kimi-k3.1-pro`。
 
 ![CyberStrike 通过 PayPerQ 回答 OK](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

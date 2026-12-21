@@ -2,7 +2,7 @@
 title: Using OpenWebUI with PayPerQ
 slug: using-openwebui-with-payperq
 date: 2025-04-02
-updated: 2026-10-28
+updated: 2026-12-21
 image: /blog-images/using-openwebui-with-payperq/cover.jpg
 ogImage: /blog-images/using-openwebui-with-payperq/cover.jpg
 intro: Connect a self-hosted Open WebUI to PayPerQ with one connection, then pick a model and, optionally, set up image generation and editing.
@@ -71,9 +71,9 @@ Click the refresh icon next to the URL ("Verify Connection"); a "Server connecti
 
 ### 5. Choose a model
 
-Open a new chat and click the model name above the send button. The list shows PayPerQ models by name, with a search box. Choose **GLM Flash Latest** (model ID `~z-ai/glm-flash-latest`), a low-cost model that accepts text and images and supports tool calling.
+Open a new chat and click the model name above the send button. The list shows PayPerQ models by name, with a search box. Choose **Kimi K3.1 Pro** (model ID `moonshotai/kimi-k3.1-pro`), a current open-weight model that accepts text and images and supports tool calling.
 
-> **Note:** `~z-ai/glm-flash-latest` costs $0.0273245 per 1M input tokens and $0.109931 per 1M output tokens at the time of writing. See [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 ![Searching the model list](/blog-images/using-openwebui-with-payperq/07-model-search.png)
 
@@ -81,7 +81,7 @@ The chat opens with the first model of the list already selected, which can be a
 
 ### 6. Send a test prompt
 
-With **GLM Flash Latest** shown in the selector, type `Reply with the word OK` and press Enter. The answer is `OK`.
+With **Kimi K3.1 Pro** shown in the selector, type `Reply with the word OK` and press Enter. The answer is `OK`.
 
 ![The model answers OK](/blog-images/using-openwebui-with-payperq/08-answer.png)
 

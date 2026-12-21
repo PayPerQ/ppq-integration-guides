@@ -75,7 +75,7 @@ The PayPerQ test file says: pineapple-42
 3. **Set up your LLM.** Форма открывается на вкладке **Basic**. Перейдите на вкладку **Advanced**.
    ![Экран Set up your LLM с выбранной вкладкой Advanced](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication.** Оставьте **API key**.
-5. **Custom Model.** Замените текст на `openai/upstage/solar-mini-4-5`.
+5. **Custom Model.** Замените текст на `openai/moonshotai/kimi-k3.1-pro`.
 6. **Base URL.** Введите `https://api.ppq.ai/v1`.
 7. **API Key.** Вставьте `<your PayPerQ API key>`. В поле отображаются точки, а не сам ключ.
    ![Заполненная вкладка Advanced с моделью PayPerQ, базовым URL и скрытым API-ключом](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ The PayPerQ test file says: pineapple-42
 
 ![Главный экран Agent Canvas](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **Примечание:** идентификатор модели состоит из двух частей. `openai/` сообщает Agent Canvas, что нужно обращаться к OpenAI-совместимому эндпоинту. `upstage/solar-mini-4-5` — это `id` модели в каталоге PayPerQ по адресу [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** идентификатор модели состоит из двух частей. `openai/` сообщает Agent Canvas, что нужно обращаться к OpenAI-совместимому эндпоинту. `moonshotai/kimi-k3.1-pro` — это `id` модели в каталоге PayPerQ по адресу [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
-> **Примечание:** в JSON каталога поле `id` — это часть после `openai/`; проверьте поля `pricing` и `supported_parameters`. `solar-mini-4-5` — лишь пример; таким же образом можно использовать любую модель каталога, у которой в `supported_parameters` указано `tools`.
+> **Примечание:** в JSON каталога поле `id` — это часть после `openai/`; проверьте поля `pricing` и `supported_parameters`. `kimi-k3.1-pro` — лишь пример; таким же образом можно использовать любую модель каталога, у которой в `supported_parameters` указано `tools`.
 
-> **Примечание:** на момент написания `upstage/solar-mini-4-5` стоит $0.01055 за 1 млн входных токенов и $0.0422 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** на момент написания `moonshotai/kimi-k3.1-pro` стоит $2.11 за 1 млн входных токенов и $10.55 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 ### 6. Выберите рабочую область
 
@@ -109,7 +109,7 @@ The PayPerQ test file says: pineapple-42
 
 ### 7. Проверьте активную модель
 
-Нажмите на название модели внутри поля сообщения (`solar-mini-4-5`). Откроется меню, справа в котором находится раздел **LLM PROFILE**. В нём должен быть указан `solar-mini-4-5`, под ним — `openai/upstage/solar-mini-4-5`, а рядом — галочка.
+Нажмите на название модели внутри поля сообщения (`kimi-k3.1-pro`). Откроется меню, справа в котором находится раздел **LLM PROFILE**. В нём должен быть указан `kimi-k3.1-pro`, под ним — `openai/moonshotai/kimi-k3.1-pro`, а рядом — галочка.
 
 ![Меню моделей с профилем solar-mini-4-5 и openai/upstage/solar-mini-4-5](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Read the file hello.txt and tell me exactly what it says.
 
 **При запуске сообщается, что порт 8000 уже занят.** Что произошло: этот порт использует другая программа. Решение: выполните `agent-canvas --port 3000` и откройте `http://localhost:3000`.
 
-**Диалог завершается ошибкой аутентификации или модели ещё до ответа агента.** Что произошло: профиль LLM отправил запрос, который отклонили PayPerQ или Agent Canvas. Вероятная причина: API-ключ отсутствует или введён с ошибкой, идентификатор модели не начинается с `openai/`, либо неверен Base URL. Решение: откройте **Agents**, нажмите **Edit** у профиля `default`, нажмите на карандаш рядом с профилем LLM и проверьте **Custom Model** (`openai/upstage/solar-mini-4-5`), **Base URL** (`https://api.ppq.ai/v1`) и ключ со страницы [ppq.ai/api-docs](https://ppq.ai/api-docs). После сохранения начните новый диалог.
+**Диалог завершается ошибкой аутентификации или модели ещё до ответа агента.** Что произошло: профиль LLM отправил запрос, который отклонили PayPerQ или Agent Canvas. Вероятная причина: API-ключ отсутствует или введён с ошибкой, идентификатор модели не начинается с `openai/`, либо неверен Base URL. Решение: откройте **Agents**, нажмите **Edit** у профиля `default`, нажмите на карандаш рядом с профилем LLM и проверьте **Custom Model** (`openai/moonshotai/kimi-k3.1-pro`), **Base URL** (`https://api.ppq.ai/v1`) и ключ со страницы [ppq.ai/api-docs](https://ppq.ai/api-docs). После сохранения начните новый диалог.
 
-**`LLM Provider NOT provided`.** Что произошло: в названии модели нет информации о провайдере. Вероятная причина: в **Custom Model** отсутствует префикс `openai/`. Решение: укажите `openai/`, а затем идентификатор модели PayPerQ, например `openai/upstage/solar-mini-4-5`.
+**`LLM Provider NOT provided`.** Что произошло: в названии модели нет информации о провайдере. Вероятная причина: в **Custom Model** отсутствует префикс `openai/`. Решение: укажите `openai/`, а затем идентификатор модели PayPerQ, например `openai/moonshotai/kimi-k3.1-pro`.
 
 ## Возникли проблемы?
 

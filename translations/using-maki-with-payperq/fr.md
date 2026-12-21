@@ -66,14 +66,14 @@ Résultat attendu : Maki affiche `✓ Configured: payperq`, le point d'accès `h
 Exécutez cette commande dans le dossier dans lequel vous voulez travailler. `-m` accepte `provider/model-id` :
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-Résultat attendu : l'interface de terminal de Maki s'ouvre et la barre d'état en bas se termine par `payperq/upstage/solar-mini-4-5`.
+Résultat attendu : l'interface de terminal de Maki s'ouvre et la barre d'état en bas se termine par `payperq/moonshotai/kimi-k3.1-pro`.
 
-> **Remarque :** `upstage/solar-mini-4-5` est un exemple. Au moment de la rédaction, il coûte $0.01055 par million de jetons d'entrée et $0.0422 par million de jetons de sortie ; consultez [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) pour les prix actuels et le catalogue complet des modèles.
+> **Remarque :** `moonshotai/kimi-k3.1-pro` est un exemple. Au moment de la rédaction, il coûte $2.11 par million de jetons d'entrée et $10.55 par million de jetons de sortie ; consultez [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) pour les prix actuels et le catalogue complet des modèles.
 
-> **Remarque :** Maki désigne un modèle par le nom de fournisseur que vous avez choisi suivi du `id` du catalogue de [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) ; ainsi, l'entrée de catalogue `upstage/solar-mini-4-5` devient `payperq/upstage/solar-mini-4-5`. La connexion définit `discover_models = true`, donc Maki liste les modèles du catalogue dans `/model` sans que vous ayez à fournir votre propre liste de modèles.
+> **Remarque :** Maki désigne un modèle par le nom de fournisseur que vous avez choisi suivi du `id` du catalogue de [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) ; ainsi, l'entrée de catalogue `moonshotai/kimi-k3.1-pro` devient `payperq/moonshotai/kimi-k3.1-pro`. La connexion définit `discover_models = true`, donc Maki liste les modèles du catalogue dans `/model` sans que vous ayez à fournir votre propre liste de modèles.
 
 ### 5. Vérifier le fournisseur et le modèle
 
@@ -83,7 +83,7 @@ Saisissez ceci dans l'invite de Maki et appuyez sur Entrée. Cela ouvre le séle
 /model
 ```
 
-Résultat attendu : une liste dont les entrées ressemblent à `Custom (payperq)`, avec un `●` à côté de `upstage/solar-mini-4-5`.
+Résultat attendu : une liste dont les entrées ressemblent à `Custom (payperq)`, avec un `●` à côté de `moonshotai/kimi-k3.1-pro`.
 
 ![Sélecteur de modèle avec le modèle PayPerQ actif marqué](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

@@ -54,8 +54,8 @@ pi --version
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ pi --version
 
 > **Windows:** `~` はユーザーフォルダのことなので、このファイルは `%USERPROFILE%\.pi\agent\models.json` になります。
 
-> **注:** 執筆時点で、`upstage/solar-mini-4-5` の料金は入力 100 万トークンあたり $0.01055、出力 100 万トークンあたり $0.0422 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
+> **注:** 執筆時点で、`moonshotai/kimi-k3.1-pro` の料金は入力 100 万トークンあたり $2.11、出力 100 万トークンあたり $10.55 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
 
 > **注:** 2 つのモデルは例です。Pi の `models.json` の形式は、[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) にある PayPerQ のカタログとは異なります。カタログからモデルの `id` を `id` にコピーし、`name` は任意に付けてください。Pi のエージェントはツール呼び出しを使うため、`supported_parameters` に `tools` が含まれるモデルを選んでください。
 
@@ -95,7 +95,7 @@ pi auth login ppq --api-key
 pi --list-models ppq
 ```
 
-表に両方のモデルが表示され、`provider` 列に `ppq` と出ます: `upstage/solar-mini-4-5` と `openai/gpt-oss-20b`。
+表に両方のモデルが表示され、`provider` 列に `ppq` と出ます: `moonshotai/kimi-k3.1-pro` と `z-ai/glm-5.4`。
 
 ![2 つの PayPerQ モデルを表示した pi --list-models](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi がターミナルインターフェースを開き、入力エディター�
 
 続いて `/model` と入力して Enter を押します。ピッカーには、両方の PayPerQ モデルが名前の後に `[ppq]` 付きで一覧表示されます。
 
-1. **Select a model:** `solar` と入力して一覧を絞り込み、`upstage/solar-mini-4-5 [ppq]` で Enter を押します。フッターの右側に `upstage/solar-mini-4-5` と表示されます。
+1. **Select a model:** `kimi` と入力して一覧を絞り込み、`moonshotai/kimi-k3.1-pro [ppq]` で Enter を押します。フッターの右側に `moonshotai/kimi-k3.1-pro` と表示されます。
    ![Solar Mini に絞り込んだモデルピッカー](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **ヒント:** ピッカーでモデルにカーソルを合わせて `Ctrl+S` を押すと、そのモデルが新しいセッションのデフォルトとして保存されます。

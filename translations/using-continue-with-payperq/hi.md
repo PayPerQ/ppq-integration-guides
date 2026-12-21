@@ -68,9 +68,9 @@ version: 0.0.1
 schema: v1
 
 models:
-  - name: Mistral Nemo
+  - name: Kimi K3.1 Pro
     provider: openai
-    model: mistralai/mistral-nemo
+    model: moonshotai/kimi-k3.1-pro
     apiBase: https://api.ppq.ai/v1
     apiKey: ${{ secrets.PPQ_API_KEY }}
 ```
@@ -79,7 +79,7 @@ models:
 
 `provider: openai` के साथ `apiBase`, OpenAI API-संगत प्रदाता का उपयोग करने का Continue के दस्तावेज़ों में बताया गया तरीका है। `model` PayPerQ कैटलॉग का मॉडल ID है और `name` वह लेबल है जो Continue दिखाता है।
 
-> **नोट:** लिखे जाने के समय `mistralai/mistral-nemo` की कीमत प्रति 1M इनपुट टोकन $0.030595 और प्रति 1M आउटपुट टोकन $0.03165 है। वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** लिखे जाने के समय `moonshotai/kimi-k3.1-pro` की कीमत प्रति 1M इनपुट टोकन $2.11 और प्रति 1M आउटपुट टोकन $10.55 है। वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
 ### 5. मॉडल चुनें
 
@@ -99,7 +99,7 @@ cd /path/to/your/project
 cn --config ~/.continue/config.yaml
 ```
 
-Continue बैनर खुलता है और `Config: PayPerQ` तथा `Model: Mistral Nemo` दिखाता है।
+Continue बैनर खुलता है और `Config: PayPerQ` तथा `Model: Kimi K3.1 Pro` दिखाता है।
 
 ![PayPerQ कॉन्फ़िग के साथ शुरू हुआ Continue CLI](/blog-images/using-continue-with-payperq/06-cn-mistral-nemo.png)
 
@@ -107,7 +107,7 @@ Continue बैनर खुलता है और `Config: PayPerQ` तथा 
 
 ### 7. सक्रिय मॉडल जाँचें
 
-Continue प्रॉम्प्ट में **/model** टाइप करें और Enter दबाएँ। सूची में `Mistral Nemo ✔` दिखता है। बंद करने के लिए Esc दबाएँ।
+Continue प्रॉम्प्ट में **/model** टाइप करें और Enter दबाएँ। सूची में `Kimi K3.1 Pro ✔` दिखता है। बंद करने के लिए Esc दबाएँ।
 
 ![/model सूची जिसमें Mistral Nemo दिख रहा है](/blog-images/using-continue-with-payperq/08-slash-model.png)
 
@@ -131,7 +131,7 @@ Reply with the word OK
 
 **`cn` शुरू करते समय `To get started, enter your Anthropic API key.`।** क्या हुआ: `cn` ने आपकी PayPerQ कॉन्फ़िग लोड करने के बजाय पहली बार चलाने पर आने वाला प्रॉम्प्ट शुरू कर दिया। संभावित कारण: आपने सादा `cn` चलाया। समाधान: Ctrl+C दबाएँ, फिर इसे `cn --config ~/.continue/config.yaml` के साथ शुरू करें।
 
-**बैनर के नीचे `Model Capability Warning` ("not recommended for use with cn")।** क्या हुआ: `cn` ने `config.yaml` में दिए मॉडल को सीमित रीज़निंग और टूल कॉलिंग के कारण अनुशंसित नहीं बताया। संभावित कारण: कोई छोटा मॉडल चुना गया था (यह `upstage/solar-mini-4-5` के लिए दिखा)। समाधान: `config.yaml` में कोई दूसरा मॉडल चुनें, जैसे `mistralai/mistral-nemo`।
+**बैनर के नीचे `Model Capability Warning` ("not recommended for use with cn")।** क्या हुआ: `cn` ने `config.yaml` में दिए मॉडल को सीमित रीज़निंग और टूल कॉलिंग के कारण अनुशंसित नहीं बताया। संभावित कारण: कोई छोटा मॉडल चुना गया था (यह `upstage/solar-mini-4-5` के लिए दिखा)। समाधान: `config.yaml` में कोई दूसरा मॉडल चुनें, जैसे `moonshotai/kimi-k3.1-pro`।
 
 **किसी अनुरोध में 401 या "Invalid API key" त्रुटि आती है।** क्या हुआ: PayPerQ ने कुंजी अस्वीकार कर दी। संभावित कारण: `~/.continue/.env` में कुंजी में टाइपो या अतिरिक्त वर्ण हैं, या Continue जिस स्रोत को पहले पढ़ता है (वर्कस्पेस `.env`, वर्कस्पेस `.continue/.env` या आपका प्रोसेस एनवायरनमेंट) उसमें परिभाषित `PPQ_API_KEY` इसे ओवरराइड कर रहा है। समाधान: कुंजी को [ppq.ai/api-docs](https://ppq.ai/api-docs) से दोबारा कॉपी करें, और किसी भी अन्य `PPQ_API_KEY` को हटाएँ या सही करें।
 

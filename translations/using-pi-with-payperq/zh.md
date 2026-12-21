@@ -54,8 +54,8 @@ pi --version
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ pi --version
 
 > **Windows:** `~` 是你的用户文件夹,因此该文件是 `%USERPROFILE%\.pi\agent\models.json`。
 
-> **注意:** 撰写本文时,`upstage/solar-mini-4-5` 的价格为每 100 万输入 token $0.01055,每 100 万输出 token $0.0422。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意:** 撰写本文时,`moonshotai/kimi-k3.1-pro` 的价格为每 100 万输入 token $2.11,每 100 万输出 token $10.55。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意:** 这两个模型只是示例。Pi 的 `models.json` 格式与 PayPerQ 位于 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 的目录不同:请将目录中某个模型的 `id` 复制到 `id` 中,并自行选择任意 `name`。请选择 `supported_parameters` 中包含 `tools` 的模型,因为 Pi 的代理会使用工具调用。
 
@@ -95,7 +95,7 @@ Pi 会以 `Saved API key for PayPerQ. Credentials saved to ~/.pi/agent/auth.json
 pi --list-models ppq
 ```
 
-两个模型都会出现在一个表格中,`provider` 列中显示 `ppq`:`upstage/solar-mini-4-5` 和 `openai/gpt-oss-20b`。
+两个模型都会出现在一个表格中,`provider` 列中显示 `ppq`:`moonshotai/kimi-k3.1-pro` 和 `z-ai/glm-5.4`。
 
 ![pi --list-models 显示两个 PayPerQ 模型](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi 会打开它的终端界面,包含一个输入编辑器,以及显示文件夹
 
 然后输入 `/model` 并按 Enter。选择器会列出两个 PayPerQ 模型,名称后面带有 `[ppq]`。
 
-1. **Select a model:** 输入 `solar` 筛选列表,然后在 `upstage/solar-mini-4-5 [ppq]` 上按 Enter。页脚右侧此时会显示 `upstage/solar-mini-4-5`。
+1. **Select a model:** 输入 `kimi` 筛选列表,然后在 `moonshotai/kimi-k3.1-pro [ppq]` 上按 Enter。页脚右侧此时会显示 `moonshotai/kimi-k3.1-pro`。
    ![筛选出 Solar Mini 的模型选择器](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **提示:** 在选择器中选中某个模型后按 `Ctrl+S`,即可将其保存为新会话的默认模型。

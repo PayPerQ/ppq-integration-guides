@@ -66,11 +66,11 @@ npx @deepseek-ai/dsh web --no-open
 4. **Models** の下で **Fetch available models** をクリックします。PayPerQ カタログの検索可能なリストが開き、すべてのモデルにチェックが入っています。
 5. **Deselect all** をクリックし、検索ボックスに `deepseek-v4-flash` と入力して、`deepseek/deepseek-v4-flash` にチェックを入れます。
    ![deepseek/deepseek-v4-flash にチェックが入った Choose models リスト](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. **Update list** をクリックします。フォームにモデル `deepseek/deepseek-v4-flash`(「DeepSeek V4 Flash 0423」)が表示されます。
+6. **Update list** をクリックします。フォームにモデル `deepseek/deepseek-v4-flash`(「DeepSeek V4 Pro 0423」)が表示されます。
 7. **Create provider** をクリックします。Models ページの DeepSeek API カードの隣に、**Custom** ラベル付きで **PayPerQ** が表示されます。
    ![Models ページに表示された PayPerQ](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **注:** 執筆時点で、`deepseek/deepseek-v4-flash` の料金は入力 1M トークンあたり $0.09495、出力 1M トークンあたり $0.1899 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) を参照してください。
+> **注:** 執筆時点で、`deepseek/deepseek-v4-flash` の料金は入力 1M トークンあたり $0.93703834、出力 1M トークンあたり $1.591151 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) を参照してください。
 
 > **注:** このモデルは一例です。PayPerQ のモデル一覧全体は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) にあります。DeepSeek Harness は **Fetch available models** でそのカタログを読み込みます。そのリストでは、モデル `id` がチェックを入れるモデル名で、カタログの `name` がモデルピッカーに表示されるラベルです。**Add model** を使ってモデル ID を手動で追加することもできます。
 
@@ -84,11 +84,11 @@ npx @deepseek-ai/dsh web --no-open
 
 ### 6. PayPerQ モデルを選ぶ
 
-メッセージボックス右下の **Select model** をクリックします。リストに、**DeepSeek V4 Flash 0423** を含む **PayPerQ** グループが表示されます。それをクリックします。
+メッセージボックス右下の **Select model** をクリックします。リストに、**DeepSeek V4 Pro 0423** を含む **PayPerQ** グループが表示されます。それをクリックします。
 
 ![PayPerQ と DeepSeek V4 Flash 0423 が表示されたモデルピッカー](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-ボタンの表示が **DeepSeek V4 Flash 0423** に変わります。モデルを選択すると、新しいセッションのデフォルトにもなります。
+ボタンの表示が **DeepSeek V4 Pro 0423** に変わります。モデルを選択すると、新しいセッションのデフォルトにもなります。
 
 ### 7. テストプロンプトを送信する
 

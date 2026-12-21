@@ -2,7 +2,7 @@
 title: Using Hermes Agent with PayPerQ
 slug: using-hermes-with-payperq
 date: 2026-04-20
-updated: 2026-10-28
+updated: 2026-12-21
 image: /blog-images/using-hermes-with-payperq/cover.jpg
 ogImage: /blog-images/using-hermes-with-payperq/cover.jpg
 intro: Learn how to configure Hermes Agent by Nous Research to use PayPerQ's API for pay-per-use access to hundreds of AI models across Telegram, Discord, Slack, and more.
@@ -79,7 +79,7 @@ Scroll down to **Custom endpoint (enter URL manually)** (near the bottom of the 
 | `API base URL` | `https://api.ppq.ai/v1` |
 | `API key [optional]` | `<your PayPerQ API key>` (the field is masked) |
 | `Select API compatibility mode` | press Enter (Auto-detect) |
-| `Select model [1-378] or type name` | `mistralai/mistral-nemo` |
+| `Select model [1-378] or type name` | `moonshotai/kimi-k3.1-pro` |
 | `Context length in tokens` | press Enter (auto-detect) |
 | `Display name` | `PayPerQ` |
 | `Select reasoning effort` | `Skip (keep current)` |
@@ -88,7 +88,7 @@ Scroll down to **Custom endpoint (enter URL manually)** (near the bottom of the 
 
 After you enter the key, Hermes checks the endpoint and prints `Verified endpoint via https://api.ppq.ai/v1/models` with the number of models it found. It then lists the whole live PayPerQ catalog, numbered. You can type a number or a model ID.
 
-> **Note:** `mistralai/mistral-nemo` costs $0.030595 per 1M input tokens and $0.03165 per 1M output tokens at the time of writing, with a 131,072-token context and `tools` in its `supported_parameters`. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing, with a 1,048,576-token context and `tools` in its `supported_parameters`. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 When it finishes you see this:
 
@@ -115,14 +115,14 @@ hermes status
 You should see these lines:
 
 ```
-  Model:        mistralai/mistral-nemo
+  Model:        moonshotai/kimi-k3.1-pro
   Provider:     custom
   Providers:    PayPerQ
 ```
 
 ![hermes status](/blog-images/using-hermes-with-payperq/11-custom-status.png)
 
-Then start Hermes and type `/model`. The picker shows `Current: mistralai/mistral-nemo on Custom endpoint` and `PayPerQ (378 models)  ← current` (the model count changes as the catalog grows). Press Escape to close it.
+Then start Hermes and type `/model`. The picker shows `Current: moonshotai/kimi-k3.1-pro on Custom endpoint` and `PayPerQ (378 models)  ← current` (the model count changes as the catalog grows). Press Escape to close it.
 
 ```bash
 hermes
@@ -150,12 +150,11 @@ These are examples, not a complete or Hermes-specific list. PayPerQ gives you ac
 
 Each of these IDs is in the catalog today with `tools` in `supported_parameters` and a context of at least 64,000 tokens:
 
-- `mistralai/mistral-nemo` — the economical model used in this guide
-- `moonshotai/kimi-k2.6`
-- `mistralai/devstral-2512`
-- `google/gemini-3-flash-preview`
-- `z-ai/glm-4.7`
-- `minimax/minimax-m2.1`
+- `moonshotai/kimi-k3.1-pro` — the model used in this guide
+- `z-ai/glm-5.4`
+- `deepseek/deepseek-v4-pro`
+- `minimax/minimax-m4`
+- `qwen/qwen4-max`
 
 To switch model for the current Hermes session, type `/model custom:<model id>`, for example `/model custom:moonshotai/kimi-k2.6`. Hermes then prints `(session only — add --global to persist)`. To change the default, run `hermes model` again.
 

@@ -64,8 +64,8 @@ Chat व्यू में **Add Models** पर क्लिक करें (
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ Chat व्यू में **Add Models** पर क्लिक करें (
 
 ![PayPerQ मॉडल के साथ chatLanguageModels.json](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **नोट:** `anthropic/claude-haiku-5.5` एक उदाहरण है। लिखते समय इसकी कीमत $0.1055 प्रति 1M इनपुट टोकन और $0.5275 प्रति 1M आउटपुट टोकन है; वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** `moonshotai/kimi-k3.1-pro` एक उदाहरण है। लिखते समय इसकी कीमत $2.11 प्रति 1M इनपुट टोकन और $10.55 प्रति 1M आउटपुट टोकन है; वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
 > **नोट:** https://api.ppq.ai/v1/models पर मौजूद पूरा कैटलॉग एक अलग फ़ॉर्मैट का उपयोग करता है। किसी दूसरे मॉडल के लिए, उसका `id` प्रविष्टि के `id` में कॉपी करें और `name` को कोई भी लेबल दें। `url` वही रखें। VS Code दस्तावेज़ के अनुसार एजेंट को ऐसे मॉडल चाहिए जो टूल कॉलिंग का समर्थन करते हों, इसलिए ऐसा मॉडल चुनें जिसके `supported_parameters` में `tools` सूचीबद्ध हो, और `toolCalling` को `true` पर सेट करें।
 
@@ -91,13 +91,13 @@ Chat व्यू में **Add Models** पर क्लिक करें (
 
 ### 6. जाँचें कि मॉडल सूचीबद्ध है
 
-Command Palette (Ctrl+Shift+P, macOS पर Cmd+Shift+P) से **Chat: Manage Language Models** चलाएँ। सूची में **Claude Haiku 5.5** **Tools** और **Vision** लेबल के साथ दिखना चाहिए।
+Command Palette (Ctrl+Shift+P, macOS पर Cmd+Shift+P) से **Chat: Manage Language Models** चलाएँ। सूची में **Kimi K3.1 Pro** **Tools** और **Vision** लेबल के साथ दिखना चाहिए।
 
 ![Claude Haiku 5.5 दिखाती Language Models सूची](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. मॉडल चुनें और एक टेस्ट प्रॉम्प्ट भेजें
 
-1. Chat इनपुट में मॉडल पिकर पर क्लिक करें (**Agent** के दाईं ओर का आइकन)। **PayPerQ** टैब के अंतर्गत **Claude Haiku 5.5** चुना हुआ है।
+1. Chat इनपुट में मॉडल पिकर पर क्लिक करें (**Agent** के दाईं ओर का आइकन)। **PayPerQ** टैब के अंतर्गत **Kimi K3.1 Pro** चुना हुआ है।
    ![PayPerQ ग्रुप के साथ मॉडल पिकर](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Chat इनपुट पर क्लिक करें, नीचे दिया गया प्रॉम्प्ट टाइप करें और Enter दबाएँ:
 

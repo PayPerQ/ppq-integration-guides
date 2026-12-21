@@ -2,7 +2,7 @@
 title: Using OpenCode AI Coding Agent with PayPerQ
 slug: using-opencode-with-payperq
 date: 2026-03-13
-updated: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-opencode-with-payperq/cover.jpg
 ogImage: /blog-images/using-opencode-with-payperq/cover.jpg
 intro: Learn how to integrate OpenCode, the open source AI coding agent, with PayPerQ to access premium AI models including Claude Sonnet 4.6, GPT-5.4, and Gemini 3.
@@ -83,8 +83,8 @@ Create `~/.config/opencode/opencode.json` with this content. It declares the Pay
         "baseURL": "https://api.ppq.ai/v1"
       },
       "models": {
-        "openai/gpt-5-nano": {
-          "name": "GPT-5 Nano"
+        "moonshotai/kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro"
         }
       }
     }
@@ -92,7 +92,7 @@ Create `~/.config/opencode/opencode.json` with this content. It declares the Pay
 }
 ```
 
-> **Note:** `openai/gpt-5-nano` is an economical example model; its price is $0.05275 per 1M input tokens and $0.422 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` is an example model; its price is $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 The model list above is an example. The full catalog is at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), and its format is different from OpenCode's: in OpenCode's `models` section the key is the catalog entry's `id`, and `name` is any display name you want. Per the OpenCode docs, "Each ID must match the id returned by GET /v1/models".
 
@@ -124,7 +124,7 @@ After the key is saved, OpenCode shows the PayPerQ model picker. You can open it
 
 ![OpenCode model picker showing PayPerQ and GPT-5 Nano](/blog-images/using-opencode-with-payperq/04-model-picker.png)
 
-You must see **PayPerQ** with **GPT-5 Nano** under it. Select it; the bar under the prompt then reads `Build · GPT-5 Nano PayPerQ`.
+You must see **PayPerQ** with **Kimi K3.1 Pro** under it. Select it; the bar under the prompt then reads `Build · Kimi K3.1 Pro PayPerQ`.
 
 ### 6. Verify Your Setup
 
@@ -143,7 +143,7 @@ opencode providers list
 opencode models ppq
 ```
 
-You should see `ppq api` under the credentials in `~/.local/share/opencode/auth.json`, and `ppq/openai/gpt-5-nano` in the model list.
+You should see `ppq api` under the credentials in `~/.local/share/opencode/auth.json`, and `ppq/moonshotai/kimi-k3.1-pro` in the model list.
 
 ![opencode providers list and opencode models ppq](/blog-images/using-opencode-with-payperq/06-providers-list.png)
 
@@ -189,8 +189,8 @@ Please create an OpenCode configuration file using this EXACT structure. For eac
         "baseURL": "https://api.ppq.ai/v1"
       },
       "models": {
-        "openai/gpt-5-nano": {
-          "name": "openai/gpt-5-nano"
+        "moonshotai/kimi-k3.1-pro": {
+          "name": "moonshotai/kimi-k3.1-pro"
         }
       }
     }

@@ -75,7 +75,7 @@ Agent Canvas'ı ilk açtığınızda bir kurulum sihirbazı görünür. Sorular�
 3. **Set up your LLM.** Form **Basic** sekmesinde açılır. **Advanced** sekmesine tıklayın.
    ![Advanced sekmesinin seçili olduğu Set up your LLM ekranı](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication.** **API key** seçeneğini olduğu gibi bırakın.
-5. **Custom Model.** Metni `openai/upstage/solar-mini-4-5` ile değiştirin.
+5. **Custom Model.** Metni `openai/moonshotai/kimi-k3.1-pro` ile değiştirin.
 6. **Base URL.** `https://api.ppq.ai/v1` yazın.
 7. **API Key.** `<your PayPerQ API key>` yapıştırın. Alan anahtarı değil, noktaları gösterir.
    ![PayPerQ modeli, temel URL ve maskelenmiş API anahtarıyla doldurulmuş Advanced sekmesi](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ Ana ekran, "What do you want to work on?" metniyle görünür.
 
 ![Agent Canvas ana ekranı](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **Not:** Model kimliği iki bölümden oluşur. `openai/`, Agent Canvas'a OpenAI uyumlu bir uç noktayla konuşmasını söyler. `upstage/solar-mini-4-5` ise modelin [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğunda yer alan `id` değeridir.
+> **Not:** Model kimliği iki bölümden oluşur. `openai/`, Agent Canvas'a OpenAI uyumlu bir uç noktayla konuşmasını söyler. `moonshotai/kimi-k3.1-pro` ise modelin [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğunda yer alan `id` değeridir.
 
-> **Not:** Katalog JSON'unda `id` alanı, `openai/` sonrasındaki kısımdır; `pricing` ve `supported_parameters` alanlarını kontrol edin. `solar-mini-4-5` bir örnektir; `supported_parameters` içinde `tools` listeleyen her katalog modeli aynı şekilde kullanılabilir.
+> **Not:** Katalog JSON'unda `id` alanı, `openai/` sonrasındaki kısımdır; `pricing` ve `supported_parameters` alanlarını kontrol edin. `kimi-k3.1-pro` bir örnektir; `supported_parameters` içinde `tools` listeleyen her katalog modeli aynı şekilde kullanılabilir.
 
-> **Not:** Yazıldığı sırada `upstage/solar-mini-4-5`, 1M girdi token'ı için $0.01055 ve 1M çıktı token'ı için $0.0422 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** Yazıldığı sırada `moonshotai/kimi-k3.1-pro`, 1M girdi token'ı için $2.11 ve 1M çıktı token'ı için $10.55 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 ### 6. Çalışma alanını seçin
 
@@ -109,7 +109,7 @@ Mesaj kutusunun altında bir `project` etiketi belirir.
 
 ### 7. Etkin modeli kontrol edin
 
-Mesaj kutusunun içindeki model adına (`solar-mini-4-5`) tıklayın. Sağda **LLM PROFILE** bulunan bir menü açılır. Menüde `solar-mini-4-5` listelenmeli, altında `openai/upstage/solar-mini-4-5` ve bir onay işareti görünmelidir.
+Mesaj kutusunun içindeki model adına (`kimi-k3.1-pro`) tıklayın. Sağda **LLM PROFILE** bulunan bir menü açılır. Menüde `kimi-k3.1-pro` listelenmeli, altında `openai/moonshotai/kimi-k3.1-pro` ve bir onay işareti görünmelidir.
 
 ![openai/upstage/solar-mini-4-5 ile solar-mini-4-5 profilini listeleyen model menüsü](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Kurulum tamamlandı: OpenHands, PayPerQ üzerinden yanıt veriyor. İsteklerin m
 
 **Başlatma, 8000 numaralı bağlantı noktasının zaten kullanımda olduğunu söylüyor.** Ne oldu: başka bir program bu bağlantı noktasını kullanıyor. Çözüm: `agent-canvas --port 3000` komutunu çalıştırın ve `http://localhost:3000` adresini açın.
 
-**Bir sohbet, ajan yanıt vermeden önce kimlik doğrulama veya model hatasıyla başarısız oluyor.** Ne oldu: LLM profili, PayPerQ'nun veya Agent Canvas'ın reddettiği bir istek gönderdi. Olası neden: API anahtarı eksik veya yanlış yazılmış, model kimliği `openai/` ile başlamıyor veya Base URL yanlış. Çözüm: **Agents**'ı açın, `default` profilinde **Edit**'e tıklayın, LLM profilinin yanındaki kaleme tıklayın ve **Custom Model** (`openai/upstage/solar-mini-4-5`), **Base URL** (`https://api.ppq.ai/v1`) ile [ppq.ai/api-docs](https://ppq.ai/api-docs) adresindeki anahtarı kontrol edin. Kaydettikten sonra yeni bir sohbet başlatın.
+**Bir sohbet, ajan yanıt vermeden önce kimlik doğrulama veya model hatasıyla başarısız oluyor.** Ne oldu: LLM profili, PayPerQ'nun veya Agent Canvas'ın reddettiği bir istek gönderdi. Olası neden: API anahtarı eksik veya yanlış yazılmış, model kimliği `openai/` ile başlamıyor veya Base URL yanlış. Çözüm: **Agents**'ı açın, `default` profilinde **Edit**'e tıklayın, LLM profilinin yanındaki kaleme tıklayın ve **Custom Model** (`openai/moonshotai/kimi-k3.1-pro`), **Base URL** (`https://api.ppq.ai/v1`) ile [ppq.ai/api-docs](https://ppq.ai/api-docs) adresindeki anahtarı kontrol edin. Kaydettikten sonra yeni bir sohbet başlatın.
 
-**`LLM Provider NOT provided`.** Ne oldu: model adında sağlayıcı bilgisi yok. Olası neden: **Custom Model** değerinde `openai/` öneki eksik. Çözüm: değeri `openai/` ve ardından PayPerQ model kimliği olacak şekilde ayarlayın, örneğin `openai/upstage/solar-mini-4-5`.
+**`LLM Provider NOT provided`.** Ne oldu: model adında sağlayıcı bilgisi yok. Olası neden: **Custom Model** değerinde `openai/` öneki eksik. Çözüm: değeri `openai/` ve ardından PayPerQ model kimliği olacak şekilde ayarlayın, örneğin `openai/moonshotai/kimi-k3.1-pro`.
 
 ## Sorun mu yaşıyorsunuz?
 

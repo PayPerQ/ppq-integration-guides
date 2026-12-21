@@ -64,8 +64,8 @@ Az önce açılan `chatLanguageModels.json` dosyasında, model girdisindeki üç
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ Dosyayı Ctrl+S ile kaydedin (macOS'ta Cmd+S).
 
 ![PayPerQ modelini içeren chatLanguageModels.json](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **Not:** `anthropic/claude-haiku-5.5` bir örnektir. Bu yazı hazırlanırken 1M girdi token'ı başına $0.1055, 1M çıktı token'ı başına $0.5275 maliyeti vardı; güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` bir örnektir. Bu yazı hazırlanırken 1M girdi token'ı başına $2.11, 1M çıktı token'ı başına $10.55 maliyeti vardı; güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 > **Not:** https://api.ppq.ai/v1/models adresindeki tam katalog farklı bir format kullanır. Başka bir model için onun `id` değerini girdinin `id` alanına kopyalayın ve `name` alanını istediğiniz bir etiketle ayarlayın. `url` değerini aynı bırakın. VS Code belgeleri, ajanların araç çağırmayı (tool calling) destekleyen modellere ihtiyaç duyduğunu söyler; bu nedenle `supported_parameters` alanında `tools` bulunan bir model seçin ve `toolCalling` değerini `true` olarak ayarlayın.
 
@@ -91,13 +91,13 @@ Dosyayı Ctrl+S ile kaydedin (macOS'ta Cmd+S).
 
 ### 6. Modelin listelendiğini kontrol edin
 
-Komut Paleti'nden (Ctrl+Shift+P, macOS'ta Cmd+Shift+P) **Chat: Manage Language Models** komutunu çalıştırın. Listede **Claude Haiku 5.5** modeli **Tools** ve **Vision** etiketleriyle görünmelidir.
+Komut Paleti'nden (Ctrl+Shift+P, macOS'ta Cmd+Shift+P) **Chat: Manage Language Models** komutunu çalıştırın. Listede **Kimi K3.1 Pro** modeli **Tools** ve **Vision** etiketleriyle görünmelidir.
 
 ![Claude Haiku 5.5'i gösteren Language Models listesi](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. Modeli seçin ve bir test istemi gönderin
 
-1. Chat girişindeki model seçiciye tıklayın (**Agent** ifadesinin sağındaki simge). **PayPerQ** sekmesi altında **Claude Haiku 5.5** seçili durumdadır.
+1. Chat girişindeki model seçiciye tıklayın (**Agent** ifadesinin sağındaki simge). **PayPerQ** sekmesi altında **Kimi K3.1 Pro** seçili durumdadır.
    ![PayPerQ grubunu gösteren model seçici](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Chat girişine tıklayın, aşağıdaki istemi yazın ve Enter'a basın:
 

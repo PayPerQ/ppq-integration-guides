@@ -73,7 +73,7 @@ Zed 会打开 `demo` 项目，文件列表中可以看到 `notes.txt`。
 5. **点击 Save Provider。** PayPerQ 现在会出现在 LLM Providers 列表中。
    ![显示 PayPerQ 的 LLM Providers 列表](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **注意：** `deepseek/deepseek-v4-flash` 只是一个示例。PayPerQ 的目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 列出了所有模型，其格式与 Zed 的不同：目录中的 `id` 就是 Zed 的 **Model Name**。撰写本文时，其价格为每 100 万输入 token $0.09495，每 100 万输出 token $0.1899；当前价格请查看目录。
+> **注意：** `deepseek/deepseek-v4-flash` 只是一个示例。PayPerQ 的目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 列出了所有模型，其格式与 Zed 的不同：目录中的 `id` 就是 Zed 的 **Model Name**。撰写本文时，其价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55；当前价格请查看目录。
 
 > **注意：** Zed 的文档指出，“非空的环境变量优先于钥匙串中的值”，并且对于 OpenAI 兼容提供商，该变量为大写的提供商 ID 加上 `_API_KEY`。如果设置了 `PAYPERQ_API_KEY` 变量，Zed 会使用它，而不是你输入的密钥。
 

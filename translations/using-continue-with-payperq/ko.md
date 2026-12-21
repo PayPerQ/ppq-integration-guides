@@ -68,9 +68,9 @@ version: 0.0.1
 schema: v1
 
 models:
-  - name: Mistral Nemo
+  - name: Kimi K3.1 Pro
     provider: openai
-    model: mistralai/mistral-nemo
+    model: moonshotai/kimi-k3.1-pro
     apiBase: https://api.ppq.ai/v1
     apiKey: ${{ secrets.PPQ_API_KEY }}
 ```
@@ -79,7 +79,7 @@ models:
 
 `apiBase`와 함께 쓰는 `provider: openai`는 OpenAI API 호환 제공자를 사용하기 위해 Continue가 문서화한 방법입니다. `model`는 PayPerQ 카탈로그의 모델 ID이고 `name`는 Continue에 표시되는 이름입니다.
 
-> **참고:** 작성 시점 기준 `mistralai/mistral-nemo`의 가격은 입력 토큰 100만 개당 $0.030595, 출력 토큰 100만 개당 $0.03165입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 작성 시점 기준 `moonshotai/kimi-k3.1-pro`의 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 ### 5. 모델 선택
 
@@ -99,7 +99,7 @@ cd /path/to/your/project
 cn --config ~/.continue/config.yaml
 ```
 
-Continue 배너가 열리고 `Config: PayPerQ`와 `Model: Mistral Nemo`가 표시됩니다.
+Continue 배너가 열리고 `Config: PayPerQ`와 `Model: Kimi K3.1 Pro`가 표시됩니다.
 
 ![PayPerQ 설정으로 시작된 Continue CLI](/blog-images/using-continue-with-payperq/06-cn-mistral-nemo.png)
 
@@ -107,7 +107,7 @@ Continue 배너가 열리고 `Config: PayPerQ`와 `Model: Mistral Nemo`가 표�
 
 ### 7. 활성 모델 확인
 
-Continue 프롬프트에 **/model**을 입력하고 Enter를 누르세요. 목록에 `Mistral Nemo ✔`가 표시됩니다. Esc를 눌러 닫으세요.
+Continue 프롬프트에 **/model**을 입력하고 Enter를 누르세요. 목록에 `Kimi K3.1 Pro ✔`가 표시됩니다. Esc를 눌러 닫으세요.
 
 ![Mistral Nemo가 표시된 /model 목록](/blog-images/using-continue-with-payperq/08-slash-model.png)
 
@@ -131,7 +131,7 @@ Reply with the word OK
 
 **`cn` 시작 시 `To get started, enter your Anthropic API key.`.** 상황: `cn`가 PayPerQ 설정을 불러오는 대신 최초 실행 프롬프트를 시작했습니다. 예상 원인: 그냥 `cn`만 실행했습니다. 해결: Ctrl+C를 누른 다음 `cn --config ~/.continue/config.yaml`로 시작하세요.
 
-**배너 아래에 `Model Capability Warning`("not recommended for use with cn")가 표시됨.** 상황: `cn`가 추론 및 도구 호출 능력이 제한적이라는 이유로 `config.yaml`에 지정된 모델을 권장하지 않는다고 표시합니다. 예상 원인: 소형 모델을 선택했습니다(`upstage/solar-mini-4-5`에서 이 메시지가 나타났습니다). 해결: `config.yaml`에서 `mistralai/mistral-nemo` 같은 다른 모델을 선택하세요.
+**배너 아래에 `Model Capability Warning`("not recommended for use with cn")가 표시됨.** 상황: `cn`가 추론 및 도구 호출 능력이 제한적이라는 이유로 `config.yaml`에 지정된 모델을 권장하지 않는다고 표시합니다. 예상 원인: 소형 모델을 선택했습니다(`upstage/solar-mini-4-5`에서 이 메시지가 나타났습니다). 해결: `config.yaml`에서 `moonshotai/kimi-k3.1-pro` 같은 다른 모델을 선택하세요.
 
 **요청이 401 또는 "Invalid API key" 오류로 실패함.** 상황: PayPerQ가 키를 거부했습니다. 예상 원인: `~/.continue/.env`의 키에 오타나 불필요한 문자가 있거나, Continue가 먼저 읽는 소스(워크스페이스 `.env`, 워크스페이스 `.continue/.env` 또는 프로세스 환경)에 정의된 `PPQ_API_KEY`가 이 값을 덮어쓰고 있습니다. 해결: [ppq.ai/api-docs](https://ppq.ai/api-docs)에서 키를 다시 복사하고, 다른 `PPQ_API_KEY`가 있다면 삭제하거나 수정하세요.
 

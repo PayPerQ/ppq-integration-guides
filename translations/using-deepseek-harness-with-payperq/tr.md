@@ -66,11 +66,11 @@ Bu adımda Web UI'yi kullanın. Girdiğiniz anahtar DeepSeek Harness tarafından
 4. **Models** altında **Fetch available models** düğmesine tıklayın. Tüm modellerin işaretli olduğu, aranabilir bir PayPerQ kataloğu listesi açılır.
 5. **Deselect all** düğmesine tıklayın, arama kutusuna `deepseek-v4-flash` yazın ve `deepseek/deepseek-v4-flash` öğesini işaretleyin.
    ![deepseek/deepseek-v4-flash işaretli Choose models listesi](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. **Update list** düğmesine tıklayın. Form artık `deepseek/deepseek-v4-flash` ("DeepSeek V4 Flash 0423") modelini listeler.
+6. **Update list** düğmesine tıklayın. Form artık `deepseek/deepseek-v4-flash` ("DeepSeek V4 Pro 0423") modelini listeler.
 7. **Create provider** düğmesine tıklayın. Models sayfasında DeepSeek API kartının yanında **Custom** etiketiyle **PayPerQ** listelenir.
    ![Models sayfasında listelenen PayPerQ](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **Not:** `deepseek/deepseek-v4-flash` modeli, bu yazının hazırlandığı sırada 1M girdi tokeni başına $0.09495 ve 1M çıktı tokeni başına $0.1899 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `deepseek/deepseek-v4-flash` modeli, bu yazının hazırlandığı sırada 1M girdi tokeni başına $0.93703834 ve 1M çıktı tokeni başına $1.591151 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 > **Not:** Model bir örnektir. PayPerQ modellerinin tam listesi [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindedir. DeepSeek Harness bu kataloğu **Fetch available models** ile okur; listesinde `id` işaretlediğiniz model adıdır, katalogdaki `name` ise model seçicide gösterilen etikettir. Bir model kimliğini **Add model** ile elle de ekleyebilirsiniz.
 
@@ -84,11 +84,11 @@ Bir çalışma alanı seçilene kadar oturum kutusu kullanılamaz durumda kalır
 
 ### 6. PayPerQ modelini seçin
 
-Mesaj kutusunun sağ altındaki **Select model** düğmesine tıklayın. Listede **DeepSeek V4 Flash 0423** modelini içeren bir **PayPerQ** grubu görünür. Ona tıklayın.
+Mesaj kutusunun sağ altındaki **Select model** düğmesine tıklayın. Listede **DeepSeek V4 Pro 0423** modelini içeren bir **PayPerQ** grubu görünür. Ona tıklayın.
 
 ![PayPerQ ve DeepSeek V4 Flash 0423'ü gösteren model seçici](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-Düğme artık **DeepSeek V4 Flash 0423** yazar. Bir modeli seçmek, onu yeni oturumlar için varsayılan model de yapar.
+Düğme artık **DeepSeek V4 Pro 0423** yazar. Bir modeli seçmek, onu yeni oturumlar için varsayılan model de yapar.
 
 ### 7. Bir test istemi gönderin
 

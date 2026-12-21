@@ -67,13 +67,13 @@ Zedで`demo`プロジェクトが開き、ファイル一覧に`notes.txt`が表
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`。このフィールドはマスク表示され、キーは`settings.json`ではなくシステムキーチェーンに保存されると、フォーム上に注記されています。
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![入力済みのプロバイダー追加フォーム(キーはマスク表示)](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **その他のフィールドはそのままにします。** 下にスクロールすると、フォームのデフォルトで**Supports tools**と**Supports /chat/completions**にチェックが入っています。
 5. **Save Providerをクリックします。** PayPerQがLLM Providersの一覧に表示されます。
    ![PayPerQが表示されたLLM Providers一覧](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **注:** `deepseek/deepseek-v4-flash`は一例です。PayPerQのカタログ[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)にはすべてのモデルが掲載されていますが、その形式はZedの入力形式とは異なります。カタログの`id`が、Zedの**Model Name**にあたります。執筆時点での価格は、入力トークン100万あたり$0.09495、出力トークン100万あたり$0.1899です。最新の価格はカタログをご確認ください。
+> **注:** `deepseek/deepseek-v4-flash`は一例です。PayPerQのカタログ[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)にはすべてのモデルが掲載されていますが、その形式はZedの入力形式とは異なります。カタログの`id`が、Zedの**Model Name**にあたります。執筆時点での価格は、入力トークン100万あたり$2.11、出力トークン100万あたり$10.55です。最新の価格はカタログをご確認ください。
 
 > **注:** Zedのドキュメントには、"Non-empty environment variables take precedence over keychain values"(空でない環境変数はキーチェーンの値より優先される)と記載されています。また、OpenAI互換プロバイダーの場合、その変数はプロバイダーIDを大文字にしたものに`_API_KEY`を付けた名前になります。`PAYPERQ_API_KEY`変数が設定されていると、Zedは入力したキーの代わりにその変数を使います。
 

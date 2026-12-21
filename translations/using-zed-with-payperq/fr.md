@@ -73,7 +73,7 @@ Ouvrez la palette de commandes, exécutez **`agent: open settings`**, puis rempl
 5. **Cliquez sur Save Provider.** PayPerQ apparaît maintenant dans la liste LLM Providers.
    ![Liste LLM Providers affichant PayPerQ](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Remarque :** `deepseek/deepseek-v4-flash` est un exemple. Le catalogue de PayPerQ sur [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) liste tous les modèles, dans un format différent de celui de Zed : le `id` du catalogue correspond au **Model Name** de Zed. Son prix est de $0.09495 par million de tokens en entrée et de $0.1899 par million de tokens en sortie au moment de la rédaction ; consultez le catalogue pour connaître les prix actuels.
+> **Remarque :** `deepseek/deepseek-v4-flash` est un exemple. Le catalogue de PayPerQ sur [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) liste tous les modèles, dans un format différent de celui de Zed : le `id` du catalogue correspond au **Model Name** de Zed. Son prix est de $2.11 par million de tokens en entrée et de $10.55 par million de tokens en sortie au moment de la rédaction ; consultez le catalogue pour connaître les prix actuels.
 
 > **Remarque :** la documentation de Zed indique que « Non-empty environment variables take precedence over keychain values » (les variables d'environnement non vides ont priorité sur les valeurs du trousseau de clés), et que, pour les fournisseurs compatibles OpenAI, la variable est l'identifiant du fournisseur en majuscules suivi de `_API_KEY`. Si une variable `PAYPERQ_API_KEY` est définie, Zed l'utilise à la place de la clé que vous avez saisie.
 

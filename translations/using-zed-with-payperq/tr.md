@@ -67,13 +67,13 @@ Komut paletini açın, **`agent: open settings`** komutunu çalıştırın ve ek
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. Alan maskelidir ve form, anahtarın `settings.json` dosyasında değil, sistem anahtar zincirinde saklandığını belirtir.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![Doldurulmuş sağlayıcı ekleme formu, anahtar maskeli](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **Diğer alanları olduğu gibi bırakın.** Aşağı kaydırın: formun varsayılanları arasında **Supports tools** ve **Supports /chat/completions** işaretli gelir.
 5. **Save Provider düğmesine tıklayın.** PayPerQ artık LLM Providers listesinde görünür.
    ![PayPerQ'yu gösteren LLM Providers listesi](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Not:** `deepseek/deepseek-v4-flash` bir örnektir. PayPerQ'nun [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki kataloğu tüm modelleri Zed'dekinden farklı bir biçimde listeler: katalogdaki `id` değeri Zed'in **Model Name** alanıdır. Bu modelin fiyatı yazım anında 1M girdi tokeni başına $0.09495 ve 1M çıktı tokeni başına $0.1899'dir; güncel fiyatlar için kataloğa bakın.
+> **Not:** `deepseek/deepseek-v4-flash` bir örnektir. PayPerQ'nun [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki kataloğu tüm modelleri Zed'dekinden farklı bir biçimde listeler: katalogdaki `id` değeri Zed'in **Model Name** alanıdır. Bu modelin fiyatı yazım anında 1M girdi tokeni başına $2.11 ve 1M çıktı tokeni başına $10.55'dir; güncel fiyatlar için kataloğa bakın.
 
 > **Not:** Zed'in belgeleri "Non-empty environment variables take precedence over keychain values" (boş olmayan ortam değişkenleri anahtar zinciri değerlerinden önceliklidir) der ve OpenAI uyumlu sağlayıcılar için değişkenin, büyük harfli sağlayıcı kimliği artı `_API_KEY` olduğunu belirtir. `PAYPERQ_API_KEY` değişkeni tanımlıysa Zed, girdiğiniz anahtar yerine onu kullanır.
 

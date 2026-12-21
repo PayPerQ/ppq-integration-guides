@@ -41,7 +41,7 @@ Open Interpreter 从 `~/.openinterpreter/config.toml` 读取设置。编辑该�
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows：** `~` 即你的用户文件夹，因此该文件位于 `%USERPROFILE%\.openinterpreter\config.toml`。
 
-> **注意：** `openai/gpt-oss-20b` 只是一个示例。`model` 的值是完整目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中某个条目的 `id` 字段。该目录的格式与 Open Interpreter 的不同：你只需把其中的 `id` 复制到 `model` 中。撰写本文时，该模型每百万输入 token 的价格为 $0.03165，每百万输出 token 的价格为 $0.13715；当前价格请以目录为准。
+> **注意：** `moonshotai/kimi-k3.1-pro` 只是一个示例。`model` 的值是完整目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中某个条目的 `id` 字段。该目录的格式与 Open Interpreter 的不同：你只需把其中的 `id` 复制到 `model` 中。撰写本文时，该模型每百万输入 token 的价格为 $0.03165，每百万输出 token 的价格为 $0.13715；当前价格请以目录为准。
 
 `env_key` 指定了 Open Interpreter 从哪个环境变量读取密钥，而 `wire_api = "chat"` 是文档中针对 OpenAI 兼容的 chat-completions 提供商给出的设置。
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** 选择 **1. Trust and continue** 并按 Enter。
 
-你应当进入主界面，其标题栏显示 `model:     ppq openai/gpt-oss-20b`。
+你应当进入主界面，其标题栏显示 `model:     ppq moonshotai/kimi-k3.1-pro`。
 
 ![显示 ppq 提供商和模型的 Open Interpreter 主界面](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ interpreter
 /status
 ```
 
-状态框中必须显示 `Model: openai/gpt-oss-20b` 和 `Model provider: ppq`。
+状态框中必须显示 `Model: moonshotai/kimi-k3.1-pro` 和 `Model provider: ppq`。
 
 ![显示模型和提供商的 /status 输出](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

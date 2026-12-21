@@ -66,14 +66,14 @@ Erwartetes Ergebnis: Maki gibt `✓ Configured: payperq`, den Endpunkt `https://
 Führe diesen Befehl in dem Ordner aus, in dem du arbeiten möchtest. `-m` erwartet `provider/model-id`:
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-Erwartetes Ergebnis: Die Maki-Terminaloberfläche öffnet sich, und die Statusleiste am unteren Rand endet mit `payperq/upstage/solar-mini-4-5`.
+Erwartetes Ergebnis: Die Maki-Terminaloberfläche öffnet sich, und die Statusleiste am unteren Rand endet mit `payperq/moonshotai/kimi-k3.1-pro`.
 
-> **Hinweis:** `upstage/solar-mini-4-5` ist ein Beispiel. Zum Zeitpunkt der Erstellung kostet es $0.01055 pro 1 Mio. Eingabe-Tokens und $0.0422 pro 1 Mio. Ausgabe-Tokens; aktuelle Preise und den vollständigen Modellkatalog findest du unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Hinweis:** `moonshotai/kimi-k3.1-pro` ist ein Beispiel. Zum Zeitpunkt der Erstellung kostet es $2.11 pro 1 Mio. Eingabe-Tokens und $10.55 pro 1 Mio. Ausgabe-Tokens; aktuelle Preise und den vollständigen Modellkatalog findest du unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
-> **Hinweis:** Maki schreibt ein Modell als den von dir gewählten Anbieternamen plus die Katalog-`id` aus [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Der Katalogeintrag `upstage/solar-mini-4-5` wird also zu `payperq/upstage/solar-mini-4-5`. Der Login setzt `discover_models = true`, sodass Maki die Modelle des Katalogs in `/model` auflistet, ohne dass du eine eigene Modellliste benötigst.
+> **Hinweis:** Maki schreibt ein Modell als den von dir gewählten Anbieternamen plus die Katalog-`id` aus [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Der Katalogeintrag `moonshotai/kimi-k3.1-pro` wird also zu `payperq/moonshotai/kimi-k3.1-pro`. Der Login setzt `discover_models = true`, sodass Maki die Modelle des Katalogs in `/model` auflistet, ohne dass du eine eigene Modellliste benötigst.
 
 ### 5. Anbieter und Modell prüfen
 
@@ -83,7 +83,7 @@ Gib dies in die Maki-Eingabeaufforderung ein und drücke die Eingabetaste. Dadur
 /model
 ```
 
-Erwartetes Ergebnis: eine Liste, deren Einträge `Custom (payperq)` lauten, mit einem `●` neben `upstage/solar-mini-4-5`.
+Erwartetes Ergebnis: eine Liste, deren Einträge `Custom (payperq)` lauten, mit einem `●` neben `moonshotai/kimi-k3.1-pro`.
 
 ![Modellauswahl mit dem aktiven, markierten PayPerQ-Modell](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

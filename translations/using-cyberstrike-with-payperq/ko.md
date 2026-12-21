@@ -47,11 +47,11 @@ mkdir -p ~/.config/cyberstrike
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ mkdir -p ~/.config/cyberstrike
 
 `api` 필드는 기본 URL이며, CyberStrike가 `payperq`를 공급자로 불러오게 합니다. `payperq`는 4단계에서 다시 입력할 공급자 ID입니다. `models` 아래의 키는 카탈로그에 있는 모델 ID이며, `"model"`는 `provider-id/model-id` 형식으로 이를 기본 모델로 선택합니다.
 
-> **참고:** 작성 시점 기준으로 `openai/gpt-oss-20b`의 가격은 입력 토큰 100만 개당 $0.03165, 출력 토큰 100만 개당 $0.13715입니다. 가격은 변동될 수 있으니 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 작성 시점 기준으로 `moonshotai/kimi-k3.1-pro`의 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 가격은 변동될 수 있으니 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 > **참고:** 모델 목록은 예시입니다. 전체 카탈로그는 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에 있으며, 그 형식은 CyberStrike의 형식과 다릅니다. 카탈로그의 `id`가 `models` 아래에 넣는 키(그리고 `provider-id/model-id` 값)입니다.
 
@@ -96,9 +96,9 @@ TUI를 시작하는 명령어를 실행하세요.
 cyberstrike
 ```
 
-입력 상자가 열리고 그 아래 줄에 `Cyberstrike  GPT-OSS 20B PayPerQ`가 표시됩니다. CyberStrike가 설정 파일의 기본 모델을 불러온 것입니다.
+입력 상자가 열리고 그 아래 줄에 `Cyberstrike  Kimi K3.1 Pro PayPerQ`가 표시됩니다. CyberStrike가 설정 파일의 기본 모델을 불러온 것입니다.
 
-`/models`를 입력하고 Enter를 누르세요. "Select model" 대화 상자가 열리고 `PayPerQ` 그룹 아래에 `GPT-OSS 20B`가 표시됩니다. Esc를 눌러 닫으세요.
+`/models`를 입력하고 Enter를 누르세요. "Select model" 대화 상자가 열리고 `PayPerQ` 그룹 아래에 `Kimi K3.1 Pro`가 표시됩니다. Esc를 눌러 닫으세요.
 
 ![PayPerQ 그룹이 보이는 Select model 대화 상자](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ cyberstrike
 Reply with the word OK
 ```
 
-모델이 `OK`라고 답하고, 답변 아래 줄에 `Cyberstrike · openai/gpt-oss-20b`가 표시됩니다.
+모델이 `OK`라고 답하고, 답변 아래 줄에 `Cyberstrike · moonshotai/kimi-k3.1-pro`가 표시됩니다.
 
 ![PayPerQ를 통해 OK라고 답하는 CyberStrike](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

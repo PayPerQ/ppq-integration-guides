@@ -66,11 +66,11 @@ npx @deepseek-ai/dsh web --no-open
 4. **Models**에서 **Fetch available models**를 클릭합니다. 모든 모델이 선택된 상태로 PayPerQ 카탈로그의 검색 가능한 목록이 열립니다.
 5. **Deselect all**을 클릭하고 검색창에 `deepseek-v4-flash`를 입력한 다음 `deepseek/deepseek-v4-flash`를 선택합니다.
    ![deepseek/deepseek-v4-flash가 선택된 Choose models 목록](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. **Update list**를 클릭합니다. 이제 양식에 모델 `deepseek/deepseek-v4-flash`("DeepSeek V4 Flash 0423")가 표시됩니다.
+6. **Update list**를 클릭합니다. 이제 양식에 모델 `deepseek/deepseek-v4-flash`("DeepSeek V4 Pro 0423")가 표시됩니다.
 7. **Create provider**를 클릭합니다. Models 페이지의 DeepSeek API 카드 옆에 **Custom** 라벨이 붙은 **PayPerQ**가 표시됩니다.
    ![Models 페이지에 표시된 PayPerQ](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **참고:** 작성 시점 기준으로 `deepseek/deepseek-v4-flash`의 가격은 입력 토큰 100만 개당 $0.09495, 출력 토큰 100만 개당 $0.1899입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 작성 시점 기준으로 `deepseek/deepseek-v4-flash`의 가격은 입력 토큰 100만 개당 $0.93703834, 출력 토큰 100만 개당 $1.591151입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 > **참고:** 이 모델은 예시입니다. PayPerQ 모델의 전체 목록은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에 있습니다. DeepSeek Harness는 **Fetch available models**를 통해 이 카탈로그를 읽어 옵니다. 목록에서 모델 `id`는 선택하는 모델 이름이고, 카탈로그의 `name`는 모델 선택기에 표시되는 라벨입니다. **Add model**로 모델 ID를 직접 추가할 수도 있습니다.
 
@@ -84,11 +84,11 @@ npx @deepseek-ai/dsh web --no-open
 
 ### 6. PayPerQ 모델 선택하기
 
-메시지 입력창 오른쪽 하단의 **Select model**을 클릭합니다. 목록에 **DeepSeek V4 Flash 0423**이 들어 있는 **PayPerQ** 그룹이 표시됩니다. 이를 클릭합니다.
+메시지 입력창 오른쪽 하단의 **Select model**을 클릭합니다. 목록에 **DeepSeek V4 Pro 0423**이 들어 있는 **PayPerQ** 그룹이 표시됩니다. 이를 클릭합니다.
 
 ![PayPerQ와 DeepSeek V4 Flash 0423이 표시된 모델 선택기](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-이제 버튼에 **DeepSeek V4 Flash 0423**이라고 표시됩니다. 모델을 선택하면 새 세션의 기본값으로도 설정됩니다.
+이제 버튼에 **DeepSeek V4 Pro 0423**이라고 표시됩니다. 모델을 선택하면 새 세션의 기본값으로도 설정됩니다.
 
 ### 7. 테스트 프롬프트 보내기
 

@@ -68,9 +68,9 @@ version: 0.0.1
 schema: v1
 
 models:
-  - name: Mistral Nemo
+  - name: Kimi K3.1 Pro
     provider: openai
-    model: mistralai/mistral-nemo
+    model: moonshotai/kimi-k3.1-pro
     apiBase: https://api.ppq.ai/v1
     apiKey: ${{ secrets.PPQ_API_KEY }}
 ```
@@ -79,7 +79,7 @@ models:
 
 `provider: openai` 配合 `apiBase` 是 Continue 文档中说明的使用 OpenAI API 兼容提供商的方式。`model` 是 PayPerQ 目录中的模型 ID，`name` 是 Continue 显示的名称。
 
-> **注意：** 截至撰写本文时，`mistralai/mistral-nemo` 的价格为每 100 万输入 token $0.030595，每 100 万输出 token $0.03165。当前价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 截至撰写本文时，`moonshotai/kimi-k3.1-pro` 的价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55。当前价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 ### 5. 选择模型
 
@@ -99,7 +99,7 @@ cd /path/to/your/project
 cn --config ~/.continue/config.yaml
 ```
 
-Continue 的横幅会打开，并显示 `Config: PayPerQ` 和 `Model: Mistral Nemo`。
+Continue 的横幅会打开，并显示 `Config: PayPerQ` 和 `Model: Kimi K3.1 Pro`。
 
 ![使用 PayPerQ 配置启动的 Continue CLI](/blog-images/using-continue-with-payperq/06-cn-mistral-nemo.png)
 
@@ -107,7 +107,7 @@ Continue 的横幅会打开，并显示 `Config: PayPerQ` 和 `Model: Mistral Ne
 
 ### 7. 检查当前模型
 
-在 Continue 提示符下输入 **/model** 并按 Enter。列表中会显示 `Mistral Nemo ✔`。按 Esc 关闭列表。
+在 Continue 提示符下输入 **/model** 并按 Enter。列表中会显示 `Kimi K3.1 Pro ✔`。按 Esc 关闭列表。
 
 ![显示 Mistral Nemo 的 /model 列表](/blog-images/using-continue-with-payperq/08-slash-model.png)
 
@@ -131,7 +131,7 @@ Reply with the word OK
 
 **启动 `cn` 时出现 `To get started, enter your Anthropic API key.`。** 发生了什么：`cn` 启动了首次运行的提示，而不是加载你的 PayPerQ 配置。可能原因：你直接运行了 `cn`，没有指定配置。解决方法：按 Ctrl+C，然后使用 `cn --config ~/.continue/config.yaml` 启动。
 
-**横幅下方出现 `Model Capability Warning`（"not recommended for use with cn"）。** 发生了什么：`cn` 因推理和工具调用能力有限，把 `config.yaml` 中的模型标记为不推荐。可能原因：选择了小型模型（`upstage/solar-mini-4-5` 就出现了这种情况）。解决方法：在 `config.yaml` 中选择另一个模型，例如 `mistralai/mistral-nemo`。
+**横幅下方出现 `Model Capability Warning`（"not recommended for use with cn"）。** 发生了什么：`cn` 因推理和工具调用能力有限，把 `config.yaml` 中的模型标记为不推荐。可能原因：选择了小型模型（`upstage/solar-mini-4-5` 就出现了这种情况）。解决方法：在 `config.yaml` 中选择另一个模型，例如 `moonshotai/kimi-k3.1-pro`。
 
 **请求失败，出现 401 或 "Invalid API key" 错误。** 发生了什么：PayPerQ 拒绝了该密钥。可能原因：`~/.continue/.env` 中的密钥有拼写错误或多余字符，或者在 Continue 优先读取的来源（工作区的 `.env`、工作区的 `.continue/.env` 或你的进程环境）中定义的 `PPQ_API_KEY` 覆盖了它。解决方法：从 [ppq.ai/api-docs](https://ppq.ai/api-docs) 重新复制密钥，并删除或修正其他任何 `PPQ_API_KEY`。
 

@@ -47,11 +47,11 @@ Luego crea el archivo `~/.config/cyberstrike/cyberstrike.json` con este contenid
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ Luego crea el archivo `~/.config/cyberstrike/cyberstrike.json` con este contenid
 
 El campo `api` es la URL base y hace que CyberStrike cargue `payperq` como proveedor. `payperq` es el ID del proveedor que volverás a introducir en el paso 4. La clave bajo `models` es el ID del modelo del catálogo, y `"model"` lo selecciona como predeterminado con el formato `provider-id/model-id`.
 
-> **Nota:** `openai/gpt-oss-20b` cuesta $0.03165 por 1M de tokens de entrada y $0.13715 por 1M de tokens de salida en el momento de escribir esto. Los precios cambian; consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver los precios actuales.
+> **Nota:** `moonshotai/kimi-k3.1-pro` cuesta $2.11 por 1M de tokens de entrada y $10.55 por 1M de tokens de salida en el momento de escribir esto. Los precios cambian; consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver los precios actuales.
 
 > **Nota:** La lista de modelos es un ejemplo. El catálogo completo está en [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), y su formato es distinto del de CyberStrike: el `id` del catálogo es la clave que pones bajo `models` (y el valor de `provider-id/model-id`).
 
@@ -96,9 +96,9 @@ Ejecuta un comando para iniciar la TUI:
 cyberstrike
 ```
 
-Se abre el cuadro de entrada y la línea debajo muestra `Cyberstrike  GPT-OSS 20B PayPerQ`. CyberStrike ha cargado el modelo predeterminado de tu configuración.
+Se abre el cuadro de entrada y la línea debajo muestra `Cyberstrike  Kimi K3.1 Pro PayPerQ`. CyberStrike ha cargado el modelo predeterminado de tu configuración.
 
-Escribe `/models` y pulsa Enter. Se abre el diálogo "Select model" y muestra `GPT-OSS 20B` en el grupo `PayPerQ`. Pulsa Esc para cerrarlo.
+Escribe `/models` y pulsa Enter. Se abre el diálogo "Select model" y muestra `Kimi K3.1 Pro` en el grupo `PayPerQ`. Pulsa Esc para cerrarlo.
 
 ![Diálogo Select model con el grupo PayPerQ](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ En el cuadro de entrada, escribe este prompt y pulsa Enter:
 Reply with the word OK
 ```
 
-El modelo responde `OK`, y la línea debajo de la respuesta muestra `Cyberstrike · openai/gpt-oss-20b`.
+El modelo responde `OK`, y la línea debajo de la respuesta muestra `Cyberstrike · moonshotai/kimi-k3.1-pro`.
 
 ![CyberStrike respondiendo OK a través de PayPerQ](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

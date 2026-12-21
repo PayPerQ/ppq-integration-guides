@@ -54,8 +54,8 @@ pi --version
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ pi --version
 
 > **Windows:** `~` आपका यूज़र फ़ोल्डर है, इसलिए यह फ़ाइल `%USERPROFILE%\.pi\agent\models.json` है।
 
-> **नोट:** लेखन के समय `upstage/solar-mini-4-5` की कीमत प्रति 1M इनपुट टोकन $0.01055 और प्रति 1M आउटपुट टोकन $0.0422 है। मौजूदा कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** लेखन के समय `moonshotai/kimi-k3.1-pro` की कीमत प्रति 1M इनपुट टोकन $2.11 और प्रति 1M आउटपुट टोकन $10.55 है। मौजूदा कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
 > **नोट:** ये दोनों मॉडल केवल उदाहरण हैं। Pi का `models.json` फ़ॉर्मैट [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर PayPerQ की कैटलॉग से अलग है: कैटलॉग से किसी मॉडल का `id` कॉपी करके `id` में रखें, और जो चाहें `name` चुनें। ऐसे मॉडल चुनें जिनके `supported_parameters` में `tools` शामिल हो, क्योंकि Pi का एजेंट टूल कॉल का उपयोग करता है।
 
@@ -95,7 +95,7 @@ Pi `Saved API key for PayPerQ. Credentials saved to ~/.pi/agent/auth.json` क�
 pi --list-models ppq
 ```
 
-दोनों मॉडल एक तालिका में दिखते हैं, जिसके `provider` कॉलम में `ppq` लिखा होता है: `upstage/solar-mini-4-5` और `openai/gpt-oss-20b`।
+दोनों मॉडल एक तालिका में दिखते हैं, जिसके `provider` कॉलम में `ppq` लिखा होता है: `moonshotai/kimi-k3.1-pro` और `z-ai/glm-5.4`।
 
 ![दो PayPerQ मॉडल दिखाता pi --list-models](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi अपना टर्मिनल इंटरफ़ेस खोलता �
 
 फिर `/model` टाइप करें और Enter दबाएँ। पिकर दोनों PayPerQ मॉडल दिखाता है, जिनके नाम के बाद `[ppq]` लिखा होता है।
 
-1. **Select a model:** सूची को फ़िल्टर करने के लिए `solar` टाइप करें, फिर `upstage/solar-mini-4-5 [ppq]` पर Enter दबाएँ। अब फ़ुटर के दाएँ हिस्से में `upstage/solar-mini-4-5` दिखता है।
+1. **Select a model:** सूची को फ़िल्टर करने के लिए `kimi` टाइप करें, फिर `moonshotai/kimi-k3.1-pro [ppq]` पर Enter दबाएँ। अब फ़ुटर के दाएँ हिस्से में `moonshotai/kimi-k3.1-pro` दिखता है।
    ![Solar Mini तक फ़िल्टर किया गया मॉडल पिकर](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **सुझाव:** किसी मॉडल को नए सेशनों के डिफ़ॉल्ट के रूप में सहेजने के लिए पिकर में उस मॉडल पर `Ctrl+S` दबाएँ।

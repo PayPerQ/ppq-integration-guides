@@ -2,6 +2,7 @@
 title: Using Pi with PayPerQ
 slug: using-pi-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-pi-with-payperq/cover.jpg
 ogImage: /blog-images/using-pi-with-payperq/cover.jpg
 intro: Run the Pi terminal coding agent on pay-per-use PayPerQ models instead of a subscription, with the key stored in Pi's own credential file.
@@ -66,8 +67,8 @@ Create the file `~/.pi/agent/models.json` (create the `~/.pi/agent` folder if it
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -76,7 +77,7 @@ Create the file `~/.pi/agent/models.json` (create the `~/.pi/agent` folder if it
 
 > **Windows:** `~` is your user folder, so this file is `%USERPROFILE%\.pi\agent\models.json`.
 
-> **Note:** `upstage/solar-mini-4-5` costs $0.01055 per 1M input tokens and $0.0422 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** the two models are examples. Pi's `models.json` format is different from PayPerQ's catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models): copy a model's `id` from the catalog into `id`, and choose any `name` you like. Pick models whose `supported_parameters` include `tools`, because Pi's agent uses tool calls.
 
@@ -107,7 +108,7 @@ Run the model list, filtered to the `ppq` provider:
 pi --list-models ppq
 ```
 
-Both models appear in a table with `ppq` in the `provider` column: `upstage/solar-mini-4-5` and `openai/gpt-oss-20b`.
+Both models appear in a table with `ppq` in the `provider` column: `moonshotai/kimi-k3.1-pro` and `z-ai/glm-5.4`.
 
 ![pi --list-models showing the two PayPerQ models](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -129,7 +130,7 @@ Pi opens its terminal interface with an input editor and a footer showing the fo
 
 Then type `/model` and press Enter. The picker lists both PayPerQ models with `[ppq]` after the name.
 
-1. **Select a model:** type `solar` to filter the list, then press Enter on `upstage/solar-mini-4-5 [ppq]`. The footer's right side now shows `upstage/solar-mini-4-5`.
+1. **Select a model:** type `kimi` to filter the list, then press Enter on `moonshotai/kimi-k3.1-pro [ppq]`. The footer's right side now shows `moonshotai/kimi-k3.1-pro`.
    ![Model picker filtered to Solar Mini](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **Tip:** press `Ctrl+S` on a model in the picker to save it as the default for new sessions.

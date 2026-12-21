@@ -52,10 +52,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 Execute um comando para definir o modelo:
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **Nota:** no momento da escrita, o `qwen/qwen3.7-flash` custa $0.03165 por 1 milhão de tokens de entrada e $0.13715 por 1 milhão de tokens de saída. Consulte [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver os preços atuais.
+> **Nota:** no momento da escrita, o `moonshotai/kimi-k3.1-pro` custa $2.11 por 1 milhão de tokens de entrada e $10.55 por 1 milhão de tokens de saída. Consulte [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver os preços atuais.
 
 > **Nota:** este é apenas um modelo de exemplo. O catálogo em [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lista todos os IDs de modelo que você pode usar no campo `id`; o Codewhale usa esse ID como nome do modelo. Escolha um cujos `supported_parameters` incluam `tools`, porque o agente do Codewhale chama ferramentas.
 
@@ -77,7 +77,7 @@ Execute um comando para ver qual origem o Codewhale usa para a chave:
 codewhale auth status --provider openai
 ```
 
-Você deve ver `route: https://api.ppq.ai/v1`, `model: qwen/qwen3.7-flash` e `active source: config`, seguidos dos últimos quatro caracteres da sua chave.
+Você deve ver `route: https://api.ppq.ai/v1`, `model: moonshotai/kimi-k3.1-pro` e `active source: config`, seguidos dos últimos quatro caracteres da sua chave.
 
 ### 5. Inicie o Codewhale e envie um prompt de teste
 
@@ -91,13 +91,13 @@ Quando o Codewhale iniciar, siga estes passos em ordem:
 
 1. **Trust this workspace?** Se o Codewhale perguntar se deve trabalhar com as instruções e os arquivos da pasta, pressione **1** (confiar e continuar).
    ![Codewhale perguntando se deve confiar no workspace](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. A caixa de entrada abre e o rodapé abaixo dela mostra `OpenAI-compatible · qwen/qwen3.7-flash`. Digite este comando na caixa de entrada e pressione Enter:
+2. A caixa de entrada abre e o rodapé abaixo dela mostra `OpenAI-compatible · moonshotai/kimi-k3.1-pro`. Digite este comando na caixa de entrada e pressione Enter:
 
    ```text
    /status
    ```
 
-   A linha `Route:` deve indicar `openai · qwen/qwen3.7-flash`.
+   A linha `Route:` deve indicar `openai · moonshotai/kimi-k3.1-pro`.
 
    ![Codewhale /status mostrando a rota](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. Digite este prompt na caixa de entrada e pressione Enter, substituindo `calc.py` por um arquivo pequeno da sua pasta:

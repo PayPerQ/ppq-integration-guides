@@ -2,6 +2,7 @@
 title: Using Strix with PayPerQ
 slug: using-strix-with-payperq
 date: 2026-10-28
+updated: 2026-12-21
 image: /blog-images/using-strix-with-payperq/cover.jpg
 ogImage: /blog-images/using-strix-with-payperq/cover.jpg
 intro: Run Strix, the open-source AI pentesting tool, on pay-per-use PayPerQ models instead of a separate model subscription.
@@ -57,10 +58,10 @@ You give Strix its model settings with three environment variables. In the termi
 Set the model:
 
 ```bash
-export STRIX_LLM="openai/deepseek/deepseek-v4.1-flash-1017"
+export STRIX_LLM="openai/moonshotai/kimi-k3.1-pro"
 ```
 
-> **Note:** `deepseek/deepseek-v4.1-flash-1017` costs $0.3165 per 1M input tokens and $1.266 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** this model is an example. Strix writes models as `provider/model-name` (LiteLLM format), and `openai/` selects the OpenAI-compatible protocol. The catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) uses a different format: its `id` field maps to the setting, written after `openai/`. The Strix docs add that frontier OpenAI, Anthropic and Gemini models need a cyber access program for security testing.
 
@@ -76,7 +77,7 @@ Set your key:
 export LLM_API_KEY="<your PayPerQ API key>"
 ```
 
-> **Windows:** in PowerShell, `$env:STRIX_LLM = "openai/deepseek/deepseek-v4.1-flash-1017"` sets the variable for the current window only. To keep it for new windows, run `setx STRIX_LLM "openai/deepseek/deepseek-v4.1-flash-1017"` and open a new terminal. Do the same for `LLM_API_BASE = "https://api.ppq.ai"` and `LLM_API_KEY = "<your PayPerQ API key>"`.
+> **Windows:** in PowerShell, `$env:STRIX_LLM = "openai/moonshotai/kimi-k3.1-pro"` sets the variable for the current window only. To keep it for new windows, run `setx STRIX_LLM "openai/moonshotai/kimi-k3.1-pro"` and open a new terminal. Do the same for `LLM_API_BASE = "https://api.ppq.ai"` and `LLM_API_KEY = "<your PayPerQ API key>"`.
 
 > **Note:** Strix saves these settings to `~/.strix/cli-config.json` the first time it runs, so you do not have to export them again for later runs.
 
@@ -111,7 +112,7 @@ Run a command from the folder that contains `strix-demo`:
 strix --target ./strix-demo --scan-mode quick --max-turns 6
 ```
 
-Strix opens a terminal interface in the same terminal. Within a minute or so the root agent starts answering and running commands in the sandbox, such as `ls -la` and `cat -n app.py`. The lower-right panel shows `openai/deepseek/deepseek-v4.1-flash-1017`: this is the PayPerQ model answering.
+Strix opens a terminal interface in the same terminal. Within a minute or so the root agent starts answering and running commands in the sandbox, such as `ls -la` and `cat -n app.py`. The lower-right panel shows `openai/moonshotai/kimi-k3.1-pro`: this is the PayPerQ model answering.
 
 ![Strix root agent working with the PayPerQ model](/blog-images/using-strix-with-payperq/04-agent-working.png)
 

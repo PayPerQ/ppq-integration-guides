@@ -54,8 +54,8 @@ pi --version
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ pi --version
 
 > **Windows:** `~`는 사용자 폴더이므로, 이 파일의 경로는 `%USERPROFILE%\.pi\agent\models.json`입니다.
 
-> **참고:** 작성 시점 기준으로 `upstage/solar-mini-4-5`의 가격은 입력 토큰 100만 개당 $0.01055, 출력 토큰 100만 개당 $0.0422입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 작성 시점 기준으로 `moonshotai/kimi-k3.1-pro`의 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 > **참고:** 이 두 모델은 예시입니다. Pi의 `models.json` 형식은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에 있는 PayPerQ 카탈로그와 다릅니다. 카탈로그에서 모델의 `id` 값을 `id` 항목에 복사하고, `name` 값은 원하는 대로 정하세요. Pi의 에이전트는 도구 호출을 사용하므로, `supported_parameters` 항목에 `tools`이 포함된 모델을 고르세요.
 
@@ -95,7 +95,7 @@ pi auth login ppq --api-key
 pi --list-models ppq
 ```
 
-표의 `provider` 열에 `ppq` 값이 표시된 두 모델이 나타납니다: `upstage/solar-mini-4-5`, `openai/gpt-oss-20b`
+표의 `provider` 열에 `ppq` 값이 표시된 두 모델이 나타납니다: `moonshotai/kimi-k3.1-pro`, `z-ai/glm-5.4`
 
 ![두 개의 PayPerQ 모델을 보여 주는 pi --list-models](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi가 입력 편집기와, 폴더 및 활성 모델을 보여 주는 푸터가 �
 
 그런 다음 `/model` 명령을 입력하고 Enter를 누르세요. 선택기에 두 PayPerQ 모델이 이름 뒤에 `[ppq]`와 함께 표시됩니다.
 
-1. **Select a model:** `solar`를 입력해 목록을 필터링한 다음 `upstage/solar-mini-4-5 [ppq]` 항목에서 Enter를 누르세요. 이제 푸터 오른쪽에 `upstage/solar-mini-4-5`가 표시됩니다.
+1. **Select a model:** `kimi`를 입력해 목록을 필터링한 다음 `moonshotai/kimi-k3.1-pro [ppq]` 항목에서 Enter를 누르세요. 이제 푸터 오른쪽에 `moonshotai/kimi-k3.1-pro`가 표시됩니다.
    ![Solar Mini로 필터링된 모델 선택기](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **팁:** 선택기에서 모델을 선택한 상태로 `Ctrl+S`를 누르면 새 세션의 기본 모델로 저장됩니다.

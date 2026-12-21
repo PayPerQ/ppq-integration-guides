@@ -41,7 +41,7 @@ Open Interpreter は `~/.openinterpreter/config.toml` から設定を読み込�
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~` はユーザーフォルダーなので、このファイルは `%USERPROFILE%\.openinterpreter\config.toml` になります。
 
-> **注:** `openai/gpt-oss-20b` は一例です。`model` の値は、[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) の完全なカタログにあるエントリーの `id` フィールドです。カタログの形式は Open Interpreter のものとは異なります。コピーするのは `id` だけで、それを `model` に入れます。執筆時点で、このモデルの料金は入力 100 万トークンあたり $0.03165、出力 100 万トークンあたり $0.13715 です。最新の料金はカタログで確認してください。
+> **注:** `moonshotai/kimi-k3.1-pro` は一例です。`model` の値は、[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) の完全なカタログにあるエントリーの `id` フィールドです。カタログの形式は Open Interpreter のものとは異なります。コピーするのは `id` だけで、それを `model` に入れます。執筆時点で、このモデルの料金は入力 100 万トークンあたり $0.03165、出力 100 万トークンあたり $0.13715 です。最新の料金はカタログで確認してください。
 
 `env_key` は、Open Interpreter がキーを読み取る環境変数の名前です。`wire_api = "chat"` は、OpenAI 互換の chat-completions プロバイダー向けにドキュメントで示されている設定です。
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** **1. Trust and continue** を選び、Enter を押します。
 
-メイン画面が表示されるはずです。ヘッダーには `model:     ppq openai/gpt-oss-20b` と表示されます。
+メイン画面が表示されるはずです。ヘッダーには `model:     ppq moonshotai/kimi-k3.1-pro` と表示されます。
 
 ![ppq プロバイダーとモデルを表示している Open Interpreter のメイン画面](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ interpreter
 /status
 ```
 
-ステータスボックスには `Model: openai/gpt-oss-20b` と `Model provider: ppq` が表示されている必要があります。
+ステータスボックスには `Model: moonshotai/kimi-k3.1-pro` と `Model provider: ppq` が表示されている必要があります。
 
 ![モデルとプロバイダーを示す /status の出力](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

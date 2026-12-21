@@ -83,16 +83,16 @@ Buzz の Goose エージェントは、**Settings → Agent setup → Harness de
 エージェントのプロフィールの **Identity** タブで：
 
 1. **Model** メニューを開き、**Custom model** を選択します。
-2. モデル ID `openai/gpt-5.4-mini` を入力して **Use model** をクリックします。
+2. モデル ID `moonshotai/kimi-k3.1-pro` を入力して **Use model** をクリックします。
 3. プロフィールの下部に表示される **Save** をクリックします。
 
-> **注：** 執筆時点で、`openai/gpt-5.4-mini` のコストは 100 万入力トークンあたり $0.79125、100 万出力トークンあたり $4.7475 です。最新の価格は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
+> **注：** 執筆時点で、`moonshotai/kimi-k3.1-pro` のコストは 100 万入力トークンあたり $2.11、100 万出力トークンあたり $10.55 です。最新の価格は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
 
 > **注：** **Model** メニューの ID は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) の PayPerQ カタログに由来します。カタログエントリの `id` フィールドが、入力するモデル ID です。Goose エージェントは Buzz の `send` ツールを呼び出してチャットに返信を投稿するので、カタログエントリの `supported_parameters` に `tools` が記載されているモデルを選んでください。
 
 ### 7. エージェントのプロバイダーとモデルを確認する
 
-エージェントのプロフィールで **Identity** タブを確認します。**Harness: Goose**、**Provider: OpenAI**、**Model: openai/gpt-5.4-mini** と表示されている必要があります。
+エージェントのプロフィールで **Identity** タブを確認します。**Harness: Goose**、**Provider: OpenAI**、**Model: moonshotai/kimi-k3.1-pro** と表示されている必要があります。
 
 ![Goose、OpenAI、モデルを表示するエージェントプロフィール](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -115,7 +115,7 @@ Reply with the word OK
 
 **I'm new to Buzz をクリックした後に `Couldn't sign in. Sign-in did not finish. Try again.` が表示される。** 発生したこと：新規アカウントのサインインが完了しませんでした。考えられる原因：サインインはブラウザーで実行され、それを完了したブラウザーがありませんでした。修正：戻ってブラウザーでサインインを完了するか、手順 3 のように **Join with an invite link** と **Use an existing key** を使用します。
 
-**チャットに自分のメッセージは表示されるが、エージェントの返信が現れない。** 発生したこと：モデルが Buzz の `send` ツールを呼び出さずにプレーンテキストを返したため、チャットに何も投稿されませんでした。考えられる原因：選択したモデルがツールを確実に呼び出さない。修正：エージェントのプロフィールで **Model** を `openai/gpt-5.4-mini` に設定し、**Save** をクリックして **New chat** を開始します。すでに存在する会話は、開始時に使っていたモデルを使い続ける場合があります。
+**チャットに自分のメッセージは表示されるが、エージェントの返信が現れない。** 発生したこと：モデルが Buzz の `send` ツールを呼び出さずにプレーンテキストを返したため、チャットに何も投稿されませんでした。考えられる原因：選択したモデルがツールを確実に呼び出さない。修正：エージェントのプロフィールで **Model** を `moonshotai/kimi-k3.1-pro` に設定し、**Save** をクリックして **New chat** を開始します。すでに存在する会話は、開始時に使っていたモデルを使い続ける場合があります。
 
 **会話に `Goose's provider rejected its API key or sign-in.` が表示される、または Buzz が Goose に API キーがないと表示する。** 発生したこと：Goose がプロバイダーで認証できませんでした。考えられる原因：**Settings → Agent setup → Goose** のキーが欠落しているか、誤字があります。修正：そのダイアログを再度開き、[ppq.ai/api-docs](https://ppq.ai/api-docs) の `<your PayPerQ API key>` を **API key** に貼り付けて **Save defaults** をクリックします。
 

@@ -47,11 +47,11 @@ Sonra `~/.config/cyberstrike/cyberstrike.json` dosyasını şu içerikle oluştu
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ Sonra `~/.config/cyberstrike/cyberstrike.json` dosyasını şu içerikle oluştu
 
 `api` alanı temel URL'dir ve CyberStrike'ın `payperq` değerini sağlayıcı olarak yüklemesini sağlar. `payperq`, 4. adımda tekrar gireceğiniz sağlayıcı kimliğidir. `models` altındaki anahtar, katalogdaki model kimliğidir; `"model"` ise onu `provider-id/model-id` biçiminde varsayılan olarak seçer.
 
-> **Not:** `openai/gpt-oss-20b` modelinin fiyatı, yazım anında 1M girdi token'ı için $0.03165 ve 1M çıktı token'ı için $0.13715'dir. Fiyatlar değişir; güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` modelinin fiyatı, yazım anında 1M girdi token'ı için $2.11 ve 1M çıktı token'ı için $10.55'dir. Fiyatlar değişir; güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 > **Not:** Model listesi bir örnektir. Tam katalog [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindedir ve biçimi CyberStrike'ınkinden farklıdır: katalogdaki `id` değeri, `models` altına koyduğunuz anahtardır (aynı zamanda `provider-id/model-id` değeridir).
 
@@ -96,9 +96,9 @@ TUI'yi başlatmak için bir komut çalıştırın:
 cyberstrike
 ```
 
-Giriş kutusu açılır ve altındaki satırda `Cyberstrike  GPT-OSS 20B PayPerQ` yazar. CyberStrike, yapılandırmanızdaki varsayılan modeli yüklemiştir.
+Giriş kutusu açılır ve altındaki satırda `Cyberstrike  Kimi K3.1 Pro PayPerQ` yazar. CyberStrike, yapılandırmanızdaki varsayılan modeli yüklemiştir.
 
-`/models` yazın ve Enter'a basın. "Select model" iletişim kutusu açılır ve `GPT-OSS 20B` modelini `PayPerQ` grubunun altında listeler. Kapatmak için Esc'ye basın.
+`/models` yazın ve Enter'a basın. "Select model" iletişim kutusu açılır ve `Kimi K3.1 Pro` modelini `PayPerQ` grubunun altında listeler. Kapatmak için Esc'ye basın.
 
 ![PayPerQ grubunu gösteren Select model iletişim kutusu](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ Giriş kutusuna şu istemi yazın ve Enter'a basın:
 Reply with the word OK
 ```
 
-Model `OK` yanıtını verir ve yanıtın altındaki satırda `Cyberstrike · openai/gpt-oss-20b` görünür.
+Model `OK` yanıtını verir ve yanıtın altındaki satırda `Cyberstrike · moonshotai/kimi-k3.1-pro` görünür.
 
 ![CyberStrike'ın PayPerQ üzerinden OK yanıtı vermesi](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

@@ -64,8 +64,8 @@ Chat ビューで **Add Models** をクリックします (またはコマンド
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ Ctrl+S (macOS では Cmd+S) でファイルを保存します。
 
 ![PayPerQ のモデルが入った chatLanguageModels.json](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **注:** `anthropic/claude-haiku-5.5` は一例です。執筆時点の料金は、入力 100 万トークンあたり $0.1055、出力 100 万トークンあたり $0.5275 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご確認ください。
+> **注:** `moonshotai/kimi-k3.1-pro` は一例です。執筆時点の料金は、入力 100 万トークンあたり $2.11、出力 100 万トークンあたり $10.55 です。最新の料金は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご確認ください。
 
 > **注:** https://api.ppq.ai/v1/models の完全なカタログは別の形式です。別のモデルを使う場合は、その `id` をエントリの `id` にコピーし、`name` には任意のラベルを設定します。`url` は同じままにしてください。VS Code のドキュメントによると、エージェントにはツール呼び出しをサポートするモデルが必要なので、`supported_parameters` に `tools` が含まれるモデルを選び、`toolCalling` を `true` に設定してください。
 
@@ -91,13 +91,13 @@ Ctrl+S (macOS では Cmd+S) でファイルを保存します。
 
 ### 6. モデルが一覧に表示されることを確認する
 
-コマンドパレット (Ctrl+Shift+P、macOS では Cmd+Shift+P) から **Chat: Manage Language Models** を実行します。一覧に、**Tools** と **Vision** のラベルが付いた **Claude Haiku 5.5** が表示されている必要があります。
+コマンドパレット (Ctrl+Shift+P、macOS では Cmd+Shift+P) から **Chat: Manage Language Models** を実行します。一覧に、**Tools** と **Vision** のラベルが付いた **Kimi K3.1 Pro** が表示されている必要があります。
 
 ![Claude Haiku 5.5 を表示した Language Models の一覧](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. モデルを選択してテストプロンプトを送信する
 
-1. Chat 入力欄のモデルピッカー (**Agent** の右にあるアイコン) をクリックします。**PayPerQ** タブの下で **Claude Haiku 5.5** が選択されています。
+1. Chat 入力欄のモデルピッカー (**Agent** の右にあるアイコン) をクリックします。**PayPerQ** タブの下で **Kimi K3.1 Pro** が選択されています。
    ![PayPerQ グループのあるモデルピッカー](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Chat 入力欄をクリックし、下のプロンプトを入力して Enter を押します。
 

@@ -75,7 +75,7 @@ Wenn du Agent Canvas zum ersten Mal öffnest, erscheint ein Einrichtungsassisten
 3. **Set up your LLM.** Das Formular öffnet sich auf dem Tab **Basic**. Klicke auf den Tab **Advanced**.
    ![Bildschirm „Set up your LLM“ mit ausgewähltem Tab „Advanced“](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication.** Lass **API key** stehen.
-5. **Custom Model.** Ersetze den Text durch `openai/upstage/solar-mini-4-5`.
+5. **Custom Model.** Ersetze den Text durch `openai/moonshotai/kimi-k3.1-pro`.
 6. **Base URL.** Gib `https://api.ppq.ai/v1` ein.
 7. **API Key.** Füge `<your PayPerQ API key>` ein. Das Feld zeigt Punkte statt des Schlüssels.
    ![Ausgefüllter Tab „Advanced“ mit dem PayPerQ-Modell, der Base URL und einem maskierten API-Schlüssel](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ Der Startbildschirm erscheint mit dem Text „What do you want to work on?“.
 
 ![Startbildschirm von Agent Canvas](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **Hinweis:** Die Modell-ID besteht aus zwei Teilen. `openai/` weist Agent Canvas an, mit einem OpenAI-kompatiblen Endpunkt zu kommunizieren. `upstage/solar-mini-4-5` ist das `id` des Modells im PayPerQ-Katalog unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Hinweis:** Die Modell-ID besteht aus zwei Teilen. `openai/` weist Agent Canvas an, mit einem OpenAI-kompatiblen Endpunkt zu kommunizieren. `moonshotai/kimi-k3.1-pro` ist das `id` des Modells im PayPerQ-Katalog unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
-> **Hinweis:** Im JSON des Katalogs ist das Feld `id` der Teil nach `openai/`; prüfe die Felder `pricing` und `supported_parameters`. `solar-mini-4-5` ist ein Beispiel; jedes Katalogmodell, das `tools` in `supported_parameters` aufführt, lässt sich auf die gleiche Weise verwenden.
+> **Hinweis:** Im JSON des Katalogs ist das Feld `id` der Teil nach `openai/`; prüfe die Felder `pricing` und `supported_parameters`. `kimi-k3.1-pro` ist ein Beispiel; jedes Katalogmodell, das `tools` in `supported_parameters` aufführt, lässt sich auf die gleiche Weise verwenden.
 
-> **Hinweis:** Zum Zeitpunkt der Erstellung kostet `upstage/solar-mini-4-5` $0.01055 pro 1 Mio. Eingabe-Tokens und $0.0422 pro 1 Mio. Ausgabe-Tokens. Aktuelle Preise findest du unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Hinweis:** Zum Zeitpunkt der Erstellung kostet `moonshotai/kimi-k3.1-pro` $2.11 pro 1 Mio. Eingabe-Tokens und $10.55 pro 1 Mio. Ausgabe-Tokens. Aktuelle Preise findest du unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 ### 6. Den Workspace auswählen
 
@@ -109,7 +109,7 @@ Unter dem Nachrichtenfeld erscheint ein `project`-Chip.
 
 ### 7. Das aktive Modell prüfen
 
-Klicke auf den Modellnamen im Nachrichtenfeld (`solar-mini-4-5`). Es öffnet sich ein Menü mit **LLM PROFILE** auf der rechten Seite. Dort muss `solar-mini-4-5` mit `openai/upstage/solar-mini-4-5` darunter und einem Häkchen aufgeführt sein.
+Klicke auf den Modellnamen im Nachrichtenfeld (`kimi-k3.1-pro`). Es öffnet sich ein Menü mit **LLM PROFILE** auf der rechten Seite. Dort muss `kimi-k3.1-pro` mit `openai/moonshotai/kimi-k3.1-pro` darunter und einem Häkchen aufgeführt sein.
 
 ![Modellmenü mit dem Profil solar-mini-4-5 und openai/upstage/solar-mini-4-5](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Die Einrichtung ist abgeschlossen: OpenHands antwortet über PayPerQ. Was die An
 
 **Beim Start heißt es, Port 8000 sei bereits belegt.** Was passiert ist: Ein anderes Programm verwendet den Port. Lösung: Führe `agent-canvas --port 3000` aus und öffne `http://localhost:3000`.
 
-**Eine Konversation schlägt fehl, bevor der Agent antwortet, mit einem Authentifizierungs- oder Modellfehler.** Was passiert ist: Das LLM-Profil hat eine Anfrage gesendet, die PayPerQ oder Agent Canvas abgelehnt hat. Wahrscheinliche Ursache: Der API-Schlüssel fehlt oder wurde falsch eingegeben, die Modell-ID beginnt nicht mit `openai/`, oder die Base URL ist falsch. Lösung: Öffne **Agents**, klicke beim Profil `default` auf **Edit**, klicke auf den Stift neben dem LLM-Profil und prüfe **Custom Model** (`openai/upstage/solar-mini-4-5`), **Base URL** (`https://api.ppq.ai/v1`) und den Schlüssel von [ppq.ai/api-docs](https://ppq.ai/api-docs). Starte nach dem Speichern eine neue Konversation.
+**Eine Konversation schlägt fehl, bevor der Agent antwortet, mit einem Authentifizierungs- oder Modellfehler.** Was passiert ist: Das LLM-Profil hat eine Anfrage gesendet, die PayPerQ oder Agent Canvas abgelehnt hat. Wahrscheinliche Ursache: Der API-Schlüssel fehlt oder wurde falsch eingegeben, die Modell-ID beginnt nicht mit `openai/`, oder die Base URL ist falsch. Lösung: Öffne **Agents**, klicke beim Profil `default` auf **Edit**, klicke auf den Stift neben dem LLM-Profil und prüfe **Custom Model** (`openai/moonshotai/kimi-k3.1-pro`), **Base URL** (`https://api.ppq.ai/v1`) und den Schlüssel von [ppq.ai/api-docs](https://ppq.ai/api-docs). Starte nach dem Speichern eine neue Konversation.
 
-**`LLM Provider NOT provided`.** Was passiert ist: Der Modellname enthält keine Anbieterinformation. Wahrscheinliche Ursache: Bei **Custom Model** fehlt das Präfix `openai/`. Lösung: Setze den Wert auf `openai/`, gefolgt von der PayPerQ-Modell-ID, zum Beispiel `openai/upstage/solar-mini-4-5`.
+**`LLM Provider NOT provided`.** Was passiert ist: Der Modellname enthält keine Anbieterinformation. Wahrscheinliche Ursache: Bei **Custom Model** fehlt das Präfix `openai/`. Lösung: Setze den Wert auf `openai/`, gefolgt von der PayPerQ-Modell-ID, zum Beispiel `openai/moonshotai/kimi-k3.1-pro`.
 
 ## Probleme?
 

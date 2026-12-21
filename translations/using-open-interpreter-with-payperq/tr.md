@@ -41,7 +41,7 @@ Open Interpreter ayarlarını `~/.openinterpreter/config.toml` dosyasından okur
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~` kullanıcı klasörünüzdür; dolayısıyla bu dosya `%USERPROFILE%\.openinterpreter\config.toml` yolundadır.
 
-> **Not:** `openai/gpt-oss-20b` yalnızca bir örnektir. `model` değeri, [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki tam kataloğun bir girdisinin `id` alanıdır. Kataloğun biçimi Open Interpreter'ınkinden farklıdır: yalnızca `id` değerini `model` alanına kopyalarsınız. Bu yazının hazırlandığı sırada bu modelin maliyeti 1M girdi token'ı başına $0.03165, 1M çıktı token'ı başına $0.13715 şeklindedir; güncel fiyatlar için kataloğa bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` yalnızca bir örnektir. `model` değeri, [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki tam kataloğun bir girdisinin `id` alanıdır. Kataloğun biçimi Open Interpreter'ınkinden farklıdır: yalnızca `id` değerini `model` alanına kopyalarsınız. Bu yazının hazırlandığı sırada bu modelin maliyeti 1M girdi token'ı başına $0.03165, 1M çıktı token'ı başına $0.13715 şeklindedir; güncel fiyatlar için kataloğa bakın.
 
 `env_key`, Open Interpreter'ın anahtarı okuyacağı ortam değişkeninin adını belirtir; `wire_api = "chat"` ise dokümanların OpenAI uyumlu chat-completions sağlayıcıları için verdiği ayardır.
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** **1. Trust and continue** seçeneğini seçin ve Enter'a basın.
 
-Başlığında `model:     ppq openai/gpt-oss-20b` yazan ana ekrana ulaşmalısınız.
+Başlığında `model:     ppq moonshotai/kimi-k3.1-pro` yazan ana ekrana ulaşmalısınız.
 
 ![ppq sağlayıcısını ve modeli gösteren Open Interpreter ana ekranı](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ Başlığında `model:     ppq openai/gpt-oss-20b` yazan ana ekrana ulaşmalıs�
 /status
 ```
 
-Durum kutusunda `Model: openai/gpt-oss-20b` ve `Model provider: ppq` görünmelidir.
+Durum kutusunda `Model: moonshotai/kimi-k3.1-pro` ve `Model provider: ppq` görünmelidir.
 
 ![Model ve sağlayıcıyı gösteren /status çıktısı](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

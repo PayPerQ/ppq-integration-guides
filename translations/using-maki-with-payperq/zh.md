@@ -66,14 +66,14 @@ Maki 会打印一个带编号的提供商列表。请按顺序回答各项提示
 在你要工作的文件夹中运行以下命令。`-m` 接受 `provider/model-id`：
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-预期结果：Maki 的终端界面打开，底部状态栏以 `payperq/upstage/solar-mini-4-5` 结尾。
+预期结果：Maki 的终端界面打开，底部状态栏以 `payperq/moonshotai/kimi-k3.1-pro` 结尾。
 
-> **注意：** `upstage/solar-mini-4-5` 只是示例。撰写本文时，它的价格为每 100 万输入 token $0.01055，每 100 万输出 token $0.0422；当前价格和完整的模型目录请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** `moonshotai/kimi-k3.1-pro` 只是示例。撰写本文时，它的价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55；当前价格和完整的模型目录请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
-> **注意：** Maki 将模型写成你所选的提供商名称加上 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中的目录 `id`，因此目录条目 `upstage/solar-mini-4-5` 会写成 `payperq/upstage/solar-mini-4-5`。登录命令会设置 `discover_models = true`，所以 Maki 会在 `/model` 中列出目录里的模型，无需你自己提供模型列表。
+> **注意：** Maki 将模型写成你所选的提供商名称加上 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中的目录 `id`，因此目录条目 `moonshotai/kimi-k3.1-pro` 会写成 `payperq/moonshotai/kimi-k3.1-pro`。登录命令会设置 `discover_models = true`，所以 Maki 会在 `/model` 中列出目录里的模型，无需你自己提供模型列表。
 
 ### 5. 检查提供商和模型
 
@@ -83,7 +83,7 @@ maki -m payperq/upstage/solar-mini-4-5
 /model
 ```
 
-预期结果：出现一个列表，其条目形如 `Custom (payperq)`，并且 `upstage/solar-mini-4-5` 旁边有一个 `●` 标记。
+预期结果：出现一个列表，其条目形如 `Custom (payperq)`，并且 `moonshotai/kimi-k3.1-pro` 旁边有一个 `●` 标记。
 
 ![已标出当前 PayPerQ 模型的模型选择器](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

@@ -2,6 +2,7 @@
 title: Using DeepTutor with PayPerQ
 slug: using-deeptutor-with-payperq
 date: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-deeptutor-with-payperq/cover.jpg
 ogImage: /blog-images/using-deeptutor-with-payperq/cover.jpg
 intro: Run the DeepTutor AI tutor on pay-per-use PayPerQ models instead of a subscription, configured through DeepTutor's own setup wizard.
@@ -77,15 +78,15 @@ Answer the prompts in order:
 6. **New Base URL:** type **https://api.ppq.ai/v1** and press Enter.
 7. **API key (input hidden, Enter to skip):** paste `<your PayPerQ API key>` and press Enter. Nothing is shown while you paste. DeepTutor then fetches the model list from PayPerQ and prints `Found ... model(s).`
 8. **Pick a model:** type **c** (Custom model name) and press Enter.
-9. **Custom model name:** type **openai/gpt-oss-20b** and press Enter.
+9. **Custom model name:** type **moonshotai/kimi-k3.1-pro** and press Enter.
 10. **Test connection now? [Y/n]:** press Enter. The wizard sends one request to PayPerQ.
 11. **Embedding (RAG / Knowledge Base):** type **s** (Skip / configure later) and press Enter.
 12. **Web search:** type **s** (Skip / configure later) and press Enter.
-13. **Review & save:** the review box lists `LLM  Custom · openai/gpt-oss-20b · https://api.ppq.ai/v1  ✓ probed`. Press Enter at **Save these settings? [Y/n]**. The wizard prints `Settings saved`.
+13. **Review & save:** the review box lists `LLM  Custom · moonshotai/kimi-k3.1-pro · https://api.ppq.ai/v1  ✓ probed`. Press Enter at **Save these settings? [Y/n]**. The wizard prints `Settings saved`.
 
-> **Note:** `openai/gpt-oss-20b` costs $0.03165 input and $0.13715 output per 1M tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 input and $10.55 output per 1M tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
-> **Note:** The model list at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) has its own format. The `id` field is the model name you type at **Custom model name**, and `pricing` holds the prices. `openai/gpt-oss-20b` is the model used in this guide. To try a different catalog model, pick its `id`; if the connection test fails, run `deeptutor init` again and choose another model.
+> **Note:** The model list at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) has its own format. The `id` field is the model name you type at **Custom model name**, and `pricing` holds the prices. `moonshotai/kimi-k3.1-pro` is the model used in this guide. To try a different catalog model, pick its `id`; if the connection test fails, run `deeptutor init` again and choose another model.
 
 ### 5. Check the saved provider and model
 
@@ -95,7 +96,7 @@ Run a command that shows DeepTutor's resolved configuration with the key hidden:
 deeptutor config show
 ```
 
-The `llm` block must show `"provider": "custom"`, `"model": "openai/gpt-oss-20b"`, `"base_url": "https://api.ppq.ai/v1"` and `"api_key": "***"`.
+The `llm` block must show `"provider": "custom"`, `"model": "moonshotai/kimi-k3.1-pro"`, `"base_url": "https://api.ppq.ai/v1"` and `"api_key": "***"`.
 
 ![deeptutor config show listing the custom provider, model and PayPerQ base URL](/blog-images/using-deeptutor-with-payperq/17-config-show.png)
 
@@ -137,7 +138,7 @@ The setup is complete: DeepTutor now answers through PayPerQ. Check what each re
 
 **`error: externally-managed-environment` when running `pip install`.** What happened: the system Python refused a global install. Likely cause: the virtual environment from step 2 is not active. Fix: run `source .venv/bin/activate` in `my-deeptutor` and repeat step 3.
 
-**`HTTP 404 ... No allowed providers are available for the selected model` at "Test connection now?".** What happened: PayPerQ could not route the request for that model ID. Likely cause: that model (for example `google/gemini-2.5-flash-lite`) had no provider available for the request. Fix: answer **n** to "Re-enter API key and retry?", finish and save the wizard, then run `deeptutor init` again and choose another model such as `openai/gpt-oss-20b`.
+**`HTTP 404 ... No allowed providers are available for the selected model` at "Test connection now?".** What happened: PayPerQ could not route the request for that model ID. Likely cause: that model (for example `google/gemini-2.5-flash-lite`) had no provider available for the request. Fix: answer **n** to "Re-enter API key and retry?", finish and save the wizard, then run `deeptutor init` again and choose another model such as `moonshotai/kimi-k3.1-pro`.
 
 **`401 Unauthorized` from the provider.** What happened: the key was rejected. Likely cause: the key was mistyped or revoked. Fix: copy the key again from [ppq.ai/api-docs](https://ppq.ai/api-docs) and run `deeptutor init` again and answer **n** at the `Reuse the LLM API key ...? [Y/n]` prompt so you can paste the new key; DeepTutor's docs say re-running the wizard preserves the workspace.
 

@@ -91,13 +91,13 @@ T3 Code 需要一个已安装的智能体。请在欢迎页按以下提示操作
 
 关闭 **Settings**。在主页上点击 **Start without a project** 打开一个新线程。点击消息框中的模型按钮（新线程默认使用 `Opus 5.5`）。
 
-选择器会列出 PayPerQ 实例的 Claude 模型，每个都带有 `PayPerQ` 标签，例如 `Claude Haiku 5.5`。**选择 `Claude Haiku 5.5`**；此时模型按钮显示为 `Haiku 5.5`。
+选择器会列出 PayPerQ 实例的 Claude 模型，每个都带有 `PayPerQ` 标签，例如 `Claude Sonnet 5.5`。**选择 `Claude Sonnet 5.5`**；此时模型按钮显示为 `Sonnet 5.5`。
 
 ![列出 PayPerQ 实例模型的模型选择器](/blog-images/using-t3-code-with-payperq/24-model-picker.png)
 
-> **注意：** 撰写本文时，`Claude Haiku 5.5` 的价格为每 100 万输入 token $0.1055、每 100 万输出 token $0.5275。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 撰写本文时，`Claude Sonnet 5.5` 的价格为每 100 万输入 token $2.11、每 100 万输出 token $10.55。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
-> **注意：** 选择器中的模型列表是 T3 Code 自己的 Claude 模型名称列表，此处仅作示例。[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 上的 PayPerQ 目录格式不同：每个条目的 `id`（例如 `anthropic/claude-haiku-5.5`）是模型名称，`pricing` 中包含价格。若要使用选择器中未列出的目录模型，请打开 **Settings** → **Providers** → **PayPerQ**，在 **Models** 下点击 **Add custom model**，输入目录中的 `id` 并点击 **Add**；之后它会带着 `PayPerQ` 标签出现在选择器中。
+> **注意：** 选择器中的模型列表是 T3 Code 自己的 Claude 模型名称列表，此处仅作示例。[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 上的 PayPerQ 目录格式不同：每个条目的 `id`（例如 `anthropic/claude-sonnet-5.5`）是模型名称，`pricing` 中包含价格。若要使用选择器中未列出的目录模型，请打开 **Settings** → **Providers** → **PayPerQ**，在 **Models** 下点击 **Add custom model**，输入目录中的 `id` 并点击 **Add**；之后它会带着 `PayPerQ` 标签出现在选择器中。
 
 ### 8. 发送测试提示词
 

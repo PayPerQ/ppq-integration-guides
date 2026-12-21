@@ -41,7 +41,7 @@ Open Interpreter читает настройки из `~/.openinterpreter/config
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~` — это ваша пользовательская папка, поэтому файл находится по пути `%USERPROFILE%\.openinterpreter\config.toml`.
 
-> **Примечание:** `openai/gpt-oss-20b` — это пример. Значение `model` — это поле `id` одной из записей в полном каталоге на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Формат каталога отличается от формата Open Interpreter: в `model` нужно скопировать только его `id`. На момент написания эта модель стоит $0.03165 за 1 млн входных токенов и $0.13715 за 1 млн выходных токенов; актуальные цены смотрите в каталоге.
+> **Примечание:** `moonshotai/kimi-k3.1-pro` — это пример. Значение `model` — это поле `id` одной из записей в полном каталоге на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Формат каталога отличается от формата Open Interpreter: в `model` нужно скопировать только его `id`. На момент написания эта модель стоит $0.03165 за 1 млн входных токенов и $0.13715 за 1 млн выходных токенов; актуальные цены смотрите в каталоге.
 
 `env_key` задаёт имя переменной окружения, из которой Open Interpreter читает ключ, а `wire_api = "chat"` — это параметр, который в документации указан для провайдеров, совместимых с OpenAI chat completions.
 
@@ -84,7 +84,7 @@ interpreter
 
 1. **Trust this folder?** Выберите **1. Trust and continue** и нажмите Enter.
 
-Вы должны попасть на главный экран, заголовок которого содержит `model:     ppq openai/gpt-oss-20b`.
+Вы должны попасть на главный экран, заголовок которого содержит `model:     ppq moonshotai/kimi-k3.1-pro`.
 
 ![Главный экран Open Interpreter с провайдером ppq и моделью](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ interpreter
 /status
 ```
 
-В окне статуса должны отображаться `Model: openai/gpt-oss-20b` и `Model provider: ppq`.
+В окне статуса должны отображаться `Model: moonshotai/kimi-k3.1-pro` и `Model provider: ppq`.
 
 ![Вывод /status с моделью и провайдером](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

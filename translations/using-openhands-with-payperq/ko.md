@@ -75,7 +75,7 @@ Agent Canvas를 처음 열면 설정 마법사가 나타납니다. 안내에 따
 3. **Set up your LLM.** 양식은 **Basic** 탭에서 열립니다. **Advanced** 탭을 클릭합니다.
    ![Advanced 탭이 선택된 Set up your LLM 화면](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication.** **API key**를 그대로 둡니다.
-5. **Custom Model.** 기존 텍스트를 `openai/upstage/solar-mini-4-5`로 바꿉니다.
+5. **Custom Model.** 기존 텍스트를 `openai/moonshotai/kimi-k3.1-pro`로 바꿉니다.
 6. **Base URL.** `https://api.ppq.ai/v1`를 입력합니다.
 7. **API Key.** `<your PayPerQ API key>`를 붙여넣습니다. 필드에는 키 대신 점이 표시됩니다.
    ![PayPerQ 모델, Base URL, 마스킹된 API 키가 입력된 Advanced 탭](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ Agent Canvas를 처음 열면 설정 마법사가 나타납니다. 안내에 따
 
 ![Agent Canvas 홈 화면](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **참고:** 모델 ID는 두 부분으로 이루어져 있습니다. `openai/`는 Agent Canvas가 OpenAI 호환 엔드포인트와 통신하도록 지정합니다. `upstage/solar-mini-4-5`는 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 PayPerQ 카탈로그에 있는 모델의 `id`입니다.
+> **참고:** 모델 ID는 두 부분으로 이루어져 있습니다. `openai/`는 Agent Canvas가 OpenAI 호환 엔드포인트와 통신하도록 지정합니다. `moonshotai/kimi-k3.1-pro`는 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 PayPerQ 카탈로그에 있는 모델의 `id`입니다.
 
-> **참고:** 카탈로그 JSON에서 `id` 필드는 `openai/` 뒤에 오는 부분입니다. `pricing` 및 `supported_parameters` 필드를 확인하세요. `solar-mini-4-5`는 예시일 뿐이며, `supported_parameters`에 `tools`가 나열된 카탈로그 모델이라면 같은 방식으로 사용할 수 있습니다.
+> **참고:** 카탈로그 JSON에서 `id` 필드는 `openai/` 뒤에 오는 부분입니다. `pricing` 및 `supported_parameters` 필드를 확인하세요. `kimi-k3.1-pro`는 예시일 뿐이며, `supported_parameters`에 `tools`가 나열된 카탈로그 모델이라면 같은 방식으로 사용할 수 있습니다.
 
-> **참고:** 작성 시점에 `upstage/solar-mini-4-5`의 가격은 입력 토큰 100만 개당 $0.01055, 출력 토큰 100만 개당 $0.0422입니다. 현재 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 작성 시점에 `moonshotai/kimi-k3.1-pro`의 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 현재 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 ### 6. 작업 공간 선택
 
@@ -109,7 +109,7 @@ Agent Canvas를 처음 열면 설정 마법사가 나타납니다. 안내에 따
 
 ### 7. 활성 모델 확인
 
-메시지 입력창 안의 모델 이름(`solar-mini-4-5`)을 클릭합니다. 오른쪽에 **LLM PROFILE**이 있는 메뉴가 열립니다. 여기에 `solar-mini-4-5`가 나열되고 그 아래에 `openai/upstage/solar-mini-4-5`와 체크 표시가 있어야 합니다.
+메시지 입력창 안의 모델 이름(`kimi-k3.1-pro`)을 클릭합니다. 오른쪽에 **LLM PROFILE**이 있는 메뉴가 열립니다. 여기에 `kimi-k3.1-pro`가 나열되고 그 아래에 `openai/moonshotai/kimi-k3.1-pro`와 체크 표시가 있어야 합니다.
 
 ![solar-mini-4-5 프로필과 그 아래의 openai/upstage/solar-mini-4-5가 나열된 모델 메뉴](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Read the file hello.txt and tell me exactly what it says.
 
 **시작할 때 8000번 포트가 이미 사용 중이라고 나옴.** 무슨 일인가: 다른 프로그램이 해당 포트를 사용하고 있습니다. 해결: `agent-canvas --port 3000`을 실행하고 `http://localhost:3000`를 여세요.
 
-**에이전트가 답하기 전에 대화가 인증 또는 모델 오류와 함께 실패함.** 무슨 일인가: LLM 프로필이 보낸 요청을 PayPerQ 또는 Agent Canvas가 거부했습니다. 가능한 원인: API 키가 없거나 잘못 입력되었거나, 모델 ID가 `openai/`로 시작하지 않거나, Base URL이 잘못되었습니다. 해결: **Agents**를 열고 `default` 프로필에서 **Edit**를 클릭한 다음 LLM 프로필 옆의 연필 아이콘을 클릭하여 **Custom Model**(`openai/upstage/solar-mini-4-5`), **Base URL**(`https://api.ppq.ai/v1`), 그리고 [ppq.ai/api-docs](https://ppq.ai/api-docs)의 키를 확인하세요. 저장한 뒤에는 새 대화를 시작하세요.
+**에이전트가 답하기 전에 대화가 인증 또는 모델 오류와 함께 실패함.** 무슨 일인가: LLM 프로필이 보낸 요청을 PayPerQ 또는 Agent Canvas가 거부했습니다. 가능한 원인: API 키가 없거나 잘못 입력되었거나, 모델 ID가 `openai/`로 시작하지 않거나, Base URL이 잘못되었습니다. 해결: **Agents**를 열고 `default` 프로필에서 **Edit**를 클릭한 다음 LLM 프로필 옆의 연필 아이콘을 클릭하여 **Custom Model**(`openai/moonshotai/kimi-k3.1-pro`), **Base URL**(`https://api.ppq.ai/v1`), 그리고 [ppq.ai/api-docs](https://ppq.ai/api-docs)의 키를 확인하세요. 저장한 뒤에는 새 대화를 시작하세요.
 
-**`LLM Provider NOT provided` 오류가 나타남.** 무슨 일인가: 모델 이름에 제공자 정보가 없습니다. 가능한 원인: **Custom Model**에 `openai/` 접두사가 빠져 있습니다. 해결: `openai/` 뒤에 PayPerQ 모델 ID를 붙여 설정하세요. 예: `openai/upstage/solar-mini-4-5`.
+**`LLM Provider NOT provided` 오류가 나타남.** 무슨 일인가: 모델 이름에 제공자 정보가 없습니다. 가능한 원인: **Custom Model**에 `openai/` 접두사가 빠져 있습니다. 해결: `openai/` 뒤에 PayPerQ 모델 ID를 붙여 설정하세요. 예: `openai/moonshotai/kimi-k3.1-pro`.
 
 ## 문제가 있나요?
 

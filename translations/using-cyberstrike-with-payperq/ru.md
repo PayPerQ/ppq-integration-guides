@@ -47,11 +47,11 @@ mkdir -p ~/.config/cyberstrike
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -59,7 +59,7 @@ mkdir -p ~/.config/cyberstrike
 
 Поле `api` задаёт базовый URL и заставляет CyberStrike загрузить `payperq` как провайдера. `payperq` — это ID провайдера, который вы введёте ещё раз на шаге 4. Ключ в разделе `models` — это ID модели из каталога, а `"model"` выбирает её по умолчанию в формате `provider-id/model-id`.
 
-> **Примечание:** На момент написания `openai/gpt-oss-20b` стоит $0.03165 за 1 млн входных токенов и $0.13715 за 1 млн выходных токенов. Цены меняются; актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** На момент написания `moonshotai/kimi-k3.1-pro` стоит $2.11 за 1 млн входных токенов и $10.55 за 1 млн выходных токенов. Цены меняются; актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Примечание:** Список моделей приведён как пример. Полный каталог находится на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), и его формат отличается от формата CyberStrike: `id` из каталога — это ключ, который вы указываете в разделе `models` (и значение `provider-id/model-id`).
 
@@ -96,9 +96,9 @@ CyberStrike задаст несколько вопросов:
 cyberstrike
 ```
 
-Откроется поле ввода, а строка под ним покажет `Cyberstrike  GPT-OSS 20B PayPerQ`. CyberStrike загрузил модель по умолчанию из вашего конфига.
+Откроется поле ввода, а строка под ним покажет `Cyberstrike  Kimi K3.1 Pro PayPerQ`. CyberStrike загрузил модель по умолчанию из вашего конфига.
 
-Введите `/models` и нажмите Enter. Откроется диалог "Select model", в котором `GPT-OSS 20B` указана в группе `PayPerQ`. Нажмите Esc, чтобы закрыть его.
+Введите `/models` и нажмите Enter. Откроется диалог "Select model", в котором `Kimi K3.1 Pro` указана в группе `PayPerQ`. Нажмите Esc, чтобы закрыть его.
 
 ![Диалог Select model с группой PayPerQ](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -110,7 +110,7 @@ cyberstrike
 Reply with the word OK
 ```
 
-Модель ответит `OK`, а строка под ответом покажет `Cyberstrike · openai/gpt-oss-20b`.
+Модель ответит `OK`, а строка под ответом покажет `Cyberstrike · moonshotai/kimi-k3.1-pro`.
 
 ![CyberStrike отвечает OK через PayPerQ](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 
