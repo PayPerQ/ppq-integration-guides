@@ -2,6 +2,7 @@
 title: Using Zed with PayPerQ
 slug: using-zed-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-zed-with-payperq/cover.jpg
 ogImage: /blog-images/using-zed-with-payperq/cover.jpg
 intro: "Run Zed's Agent Panel on pay-per-use PayPerQ models: add PayPerQ as an OpenAI-compatible provider from Zed's settings and pay only for what you send."
@@ -79,13 +80,13 @@ Open the command palette, run **`agent: open settings`**, and fill the screens i
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. The field is masked, and the form notes the key is stored in the system keychain, not in `settings.json`.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![Add provider form filled in, key masked](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **Leave the other fields as they are.** Scroll down: the form's defaults include **Supports tools** and **Supports /chat/completions** checked.
 5. **Click Save Provider.** PayPerQ now appears in the LLM Providers list.
    ![LLM Providers list showing PayPerQ](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Note:** `deepseek/deepseek-v4-flash` is an example. PayPerQ's catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lists every model, in a different format from Zed's: the catalog `id` is Zed's **Model Name**. Its price is $0.09495 per 1M input tokens and $0.1899 per 1M output tokens at the time of writing; see the catalog for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` is an example. PayPerQ's catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lists every model, in a different format from Zed's: the catalog `id` is Zed's **Model Name**. Its price is $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing; see the catalog for current prices.
 
 > **Note:** Zed's docs say that "Non-empty environment variables take precedence over keychain values", and that for OpenAI-compatible providers the variable is the provider ID in uppercase plus `_API_KEY`. If a `PAYPERQ_API_KEY` variable is set, Zed uses it instead of the key you entered.
 
@@ -93,7 +94,7 @@ Open the command palette, run **`agent: open settings`**, and fill the screens i
 
 Open the Agent Panel: click **Open Agent Panel** on the welcome screen. Click the model name at the bottom right of the panel.
 
-The picker lists **PayPerQ** with `deepseek/deepseek-v4-flash` and a check mark next to it. If another model is selected, click `deepseek/deepseek-v4-flash`.
+The picker lists **PayPerQ** with `moonshotai/kimi-k3.1-pro` and a check mark next to it. If another model is selected, click `moonshotai/kimi-k3.1-pro`.
 
 ![Model picker with PayPerQ and deepseek/deepseek-v4-flash selected](/blog-images/using-zed-with-payperq/08-model-picker.png)
 

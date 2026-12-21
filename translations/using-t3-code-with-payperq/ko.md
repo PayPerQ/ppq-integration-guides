@@ -91,13 +91,13 @@ T3 Code에는 설치된 에이전트가 필요합니다. Welcome 페이지에서
 
 **Settings**를 닫습니다. 홈 페이지에서 **Start without a project**를 클릭해 새 스레드를 엽니다. 메시지 입력창의 모델 버튼을 클릭합니다(새 스레드는 `Opus 5.5`에서 시작합니다).
 
-선택기에는 PayPerQ 인스턴스의 Claude 모델이 각각 `PayPerQ` 레이블과 함께 나열됩니다. 예: `Claude Haiku 5.5`. **`Claude Haiku 5.5`을(를) 선택하세요.** 그러면 모델 버튼에 `Haiku 5.5`이(가) 표시됩니다.
+선택기에는 PayPerQ 인스턴스의 Claude 모델이 각각 `PayPerQ` 레이블과 함께 나열됩니다. 예: `Claude Sonnet 5.5`. **`Claude Sonnet 5.5`을(를) 선택하세요.** 그러면 모델 버튼에 `Sonnet 5.5`이(가) 표시됩니다.
 
 ![PayPerQ 인스턴스의 모델이 나열된 모델 선택기](/blog-images/using-t3-code-with-payperq/24-model-picker.png)
 
-> **참고:** `Claude Haiku 5.5`의 가격은 작성 시점 기준으로 입력 토큰 100만 개당 $0.1055, 출력 토큰 100만 개당 $0.5275입니다. 현재 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** `Claude Sonnet 5.5`의 가격은 작성 시점 기준으로 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 현재 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
-> **참고:** 선택기의 모델 목록은 T3 Code 자체의 Claude 모델 이름 목록이며, 여기에는 예시로 표시했습니다. [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 PayPerQ 카탈로그는 형식이 다릅니다. 각 항목의 `id`(예: `anthropic/claude-haiku-5.5`)가 모델 이름이고, `pricing`에 가격이 들어 있습니다. 선택기에 없는 카탈로그 모델을 사용하려면 **Settings** → **Providers** → **PayPerQ**를 열고 **Models** 아래의 **Add custom model**을 클릭한 뒤 카탈로그의 `id`을(를) 입력하고 **Add**를 클릭하세요. 그러면 해당 모델이 `PayPerQ` 레이블과 함께 선택기에 나타납니다.
+> **참고:** 선택기의 모델 목록은 T3 Code 자체의 Claude 모델 이름 목록이며, 여기에는 예시로 표시했습니다. [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 PayPerQ 카탈로그는 형식이 다릅니다. 각 항목의 `id`(예: `anthropic/claude-sonnet-5.5`)가 모델 이름이고, `pricing`에 가격이 들어 있습니다. 선택기에 없는 카탈로그 모델을 사용하려면 **Settings** → **Providers** → **PayPerQ**를 열고 **Models** 아래의 **Add custom model**을 클릭한 뒤 카탈로그의 `id`을(를) 입력하고 **Add**를 클릭하세요. 그러면 해당 모델이 `PayPerQ` 레이블과 함께 선택기에 나타납니다.
 
 ### 8. 테스트 프롬프트 보내기
 

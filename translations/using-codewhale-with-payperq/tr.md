@@ -52,10 +52,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 Modeli ayarlamak için bir komut çalıştırın:
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **Not:** `qwen/qwen3.7-flash` modeli, yazıldığı sırada 1 milyon girdi token'ı için $0.03165, 1 milyon çıktı token'ı için $0.13715 tutarındadır. Güncel fiyatlar için [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` modeli, yazıldığı sırada 1 milyon girdi token'ı için $2.11, 1 milyon çıktı token'ı için $10.55 tutarındadır. Güncel fiyatlar için [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 > **Not:** Bu yalnızca bir örnek modeldir. [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki katalog, `id` alanında kullanabileceğiniz tüm model kimliklerini listeler; Codewhale bu kimliği model adı olarak alır. Codewhale'in ajanı araç çağırdığı için `supported_parameters` içinde `tools` yer alan bir model seçin.
 
@@ -77,7 +77,7 @@ Codewhale'in anahtar için hangi kaynağı kullandığını görmek üzere bir k
 codewhale auth status --provider openai
 ```
 
-`route: https://api.ppq.ai/v1`, `model: qwen/qwen3.7-flash` ve `active source: config` ifadelerini, ardından anahtarınızın son dört karakterini görmelisiniz.
+`route: https://api.ppq.ai/v1`, `model: moonshotai/kimi-k3.1-pro` ve `active source: config` ifadelerini, ardından anahtarınızın son dört karakterini görmelisiniz.
 
 ### 5. Codewhale'i başlatın ve bir test istemi gönderin
 
@@ -91,13 +91,13 @@ Codewhale başladığında şu adımları sırayla izleyin:
 
 1. **Trust this workspace?** Codewhale, klasördeki yönergelerle ve dosyalarla çalışıp çalışmayacağını sorarsa **1** tuşuna basın (güven ve devam et).
    ![Çalışma alanına güvenilip güvenilmeyeceğini soran Codewhale](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. Giriş kutusu açılır ve altındaki alt bilgi `OpenAI-compatible · qwen/qwen3.7-flash` olarak görünür. Giriş kutusuna şu komutu yazıp Enter'a basın:
+2. Giriş kutusu açılır ve altındaki alt bilgi `OpenAI-compatible · moonshotai/kimi-k3.1-pro` olarak görünür. Giriş kutusuna şu komutu yazıp Enter'a basın:
 
    ```text
    /status
    ```
 
-   `Route:` satırı `openai · qwen/qwen3.7-flash` olmalıdır.
+   `Route:` satırı `openai · moonshotai/kimi-k3.1-pro` olmalıdır.
 
    ![Rotayı gösteren Codewhale /status çıktısı](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. Giriş kutusuna şu istemi yazıp Enter'a basın; `calc.py` yerine klasörünüzdeki küçük bir dosyayı yazın:

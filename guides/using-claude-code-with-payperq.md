@@ -2,7 +2,7 @@
 title: Using Claude Code with PayPerQ
 slug: using-claude-code-with-payperq
 date: 2026-01-13
-updated: 2026-10-28
+updated: 2026-12-21
 image: /blog-images/using-claude-code-with-payperq/cover.jpg
 ogImage: /blog-images/using-claude-code-with-payperq/cover.jpg
 intro: Learn how to integrate Claude Code, Anthropic's official AI coding CLI, with PayPerQ to access premium AI models.
@@ -112,7 +112,7 @@ The first launch shows three screens before the prompt appears. With the configu
 
    ![Trust this folder prompt](/blog-images/using-claude-code-with-payperq/04-first-run-trust-folder.png)
 
-The main screen then shows the current model in its header. Until you choose a model, the header reads `Opus 5.5 · API Usage Billing`, so choose an economical model (step 6) before you send anything.
+The main screen then shows the current model in its header. Until you choose a model, the header reads `Opus 5.5 · API Usage Billing`, so choose a model (step 6) before you send anything.
 
 ### 5. Check that Claude Code points at PayPerQ
 
@@ -128,29 +128,29 @@ Model:                      Default (claude-opus-5-5)
 
 `Anthropic base URL: https://api.ppq.ai` means requests go to PayPerQ. Press Esc to close the screen. If the `Anthropic base URL` line is missing, the `env` block was not read: check the file path and that the JSON is valid.
 
-### 6. Choose an economical model
+### 6. Choose a model
 
 Claude Code takes a model ID as text, not a models file. Use the `id` field of an entry in the [PayPerQ model catalog](https://api.ppq.ai/v1/models); the catalog's other fields (`pricing`, `supported_parameters`) are for your own comparison. Type:
 
 ```text
-/model qwen/qwen3.7-flash
+/model moonshotai/kimi-k3.1-pro
 ```
 
-Claude Code answers `Set model to qwen/qwen3.7-flash and saved as your default for new sessions` and writes `"model": "qwen/qwen3.7-flash"` into `~/.claude/settings.json`.
+Claude Code answers `Set model to moonshotai/kimi-k3.1-pro and saved as your default for new sessions` and writes `"model": "moonshotai/kimi-k3.1-pro"` into `~/.claude/settings.json`.
 
-> **Note:** `qwen/qwen3.7-flash` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. Current prices are in the [catalog](https://api.ppq.ai/v1/models) (`pricing.input_per_1M_tokens`, `pricing.output_per_1M_tokens`). The catalog lists `tools` in its `supported_parameters` and accepts text, image and video input.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. Current prices are in the [catalog](https://api.ppq.ai/v1/models) (`pricing.input_per_1M_tokens`, `pricing.output_per_1M_tokens`). The catalog lists `tools` in its `supported_parameters` and accepts text, image and video input.
 
 ![/model confirming the saved model](/blog-images/using-claude-code-with-payperq/08-model-set-qwen.png)
 
 Run `/status` again. The model line must read:
 
 ```text
-Model:                      qwen/qwen3.7-flash
+Model:                      moonshotai/kimi-k3.1-pro
 ```
 
 ![/status showing the chosen model](/blog-images/using-claude-code-with-payperq/09-status-qwen.png)
 
-A warning like `Model "qwen/qwen3.7-flash" isn't recognized · context assumed to be 200k tokens` can appear in the header at later launches. The model still answers.
+A warning like `Model "moonshotai/kimi-k3.1-pro" isn't recognized · context assumed to be 200k tokens` can appear in the header at later launches. The model still answers.
 ### 7. Send a test prompt
 
 Type this and press Enter:

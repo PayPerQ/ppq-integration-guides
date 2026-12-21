@@ -2,6 +2,7 @@
 title: Using DeepSeek Harness with PayPerQ
 slug: using-deepseek-harness-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-deepseek-harness-with-payperq/cover.jpg
 ogImage: /blog-images/using-deepseek-harness-with-payperq/cover.jpg
 intro: Run DeepSeek Harness's agent Web UI on pay-per-use PayPerQ models by adding PayPerQ as a custom model provider in Settings → Models.
@@ -76,13 +77,13 @@ In this step, use the Web UI. The key you enter is stored by DeepSeek Harness (i
    - **API key:** `<your PayPerQ API key>` (the field is masked)
    ![Custom model API form filled in](/blog-images/using-deepseek-harness-with-payperq/09-custom-form-filled.png)
 4. Under **Models**, click **Fetch available models**. A searchable list of the PayPerQ catalog opens with every model ticked.
-5. Click **Deselect all**, type `deepseek-v4-flash` in the search box and tick `deepseek/deepseek-v4-flash`.
+5. Click **Deselect all**, type `deepseek-v4-pro` in the search box and tick `deepseek/deepseek-v4-pro`.
    ![Choose models list with deepseek/deepseek-v4-flash ticked](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. Click **Update list**. The form now lists the model `deepseek/deepseek-v4-flash` ("DeepSeek V4 Flash 0423").
+6. Click **Update list**. The form now lists the model `deepseek/deepseek-v4-pro` ("DeepSeek V4 Pro 0423").
 7. Click **Create provider**. The Models page lists **PayPerQ** with a **Custom** label next to the DeepSeek API card.
    ![PayPerQ listed on the Models page](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **Note:** `deepseek/deepseek-v4-flash` costs $0.09495 per 1M input tokens and $0.1899 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `deepseek/deepseek-v4-pro` costs $0.93703834 per 1M input tokens and $1.591151 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** the model is an example. The full list of PayPerQ models is at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). DeepSeek Harness reads that catalog through **Fetch available models**; in its list the model `id` is the model name you tick and the catalog `name` is the label shown in the model picker. You can also add a model ID by hand with **Add model**.
 
@@ -96,11 +97,11 @@ The session box stays unavailable until a workspace is selected.
 
 ### 6. Pick the PayPerQ model
 
-Click **Select model** at the bottom right of the message box. The list shows a **PayPerQ** group with **DeepSeek V4 Flash 0423**. Click it.
+Click **Select model** at the bottom right of the message box. The list shows a **PayPerQ** group with **DeepSeek V4 Pro 0423**. Click it.
 
 ![Model picker showing PayPerQ and DeepSeek V4 Flash 0423](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-The button now reads **DeepSeek V4 Flash 0423**. Selecting a model also makes it the default for new sessions.
+The button now reads **DeepSeek V4 Pro 0423**. Selecting a model also makes it the default for new sessions.
 
 ### 7. Send a test prompt
 

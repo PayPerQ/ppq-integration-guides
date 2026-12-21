@@ -2,7 +2,7 @@
 title: Using OpenClaw with PayPerQ
 slug: using-openclaw-with-payperq
 date: 2026-01-30
-updated: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-openclaw-with-payperq/cover.jpg
 ogImage: /blog-images/using-openclaw-with-payperq/cover.jpg
 intro: Learn how to configure OpenClaw (Clawdbot) to use PayPerQ's API for pay-per-use access to Claude and hundreds of other AI models.
@@ -61,12 +61,12 @@ In the wizard, answer the prompts like this (run `openclaw onboard` to start it 
 4. **API Base URL:** `https://api.ppq.ai/v1`
 5. **How do you want to provide this API key?** Paste API key now, then paste `<your PayPerQ API key>` (the field is masked).
 6. **Endpoint compatibility:** OpenAI-compatible (Uses /chat/completions).
-7. **Model ID:** `mistralai/mistral-nemo`
+7. **Model ID:** `moonshotai/kimi-k3.1-pro`
 8. **Endpoint ID** and **Model alias:** press Enter to accept the defaults (the endpoint ID is `custom-api-ppq-ai`).
 
-> **Note:** `mistralai/mistral-nemo` costs $0.030595 per 1M input tokens and $0.03165 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
-The wizard then sends a real request to PayPerQ and prints `Inference verified: custom-api-ppq-ai/mistralai/mistral-nemo` and `AI check: replied in …`:
+The wizard then sends a real request to PayPerQ and prints `Inference verified: custom-api-ppq-ai/moonshotai/kimi-k3.1-pro` and `AI check: replied in …`:
 
 ![The wizard verifies the PayPerQ model](/blog-images/using-openclaw-with-payperq/04-onboarding-ppq-values.png)
 
@@ -86,7 +86,7 @@ The wizard writes a `models.providers.custom-api-ppq-ai` entry (base URL, `opena
         "apiKey": "YOUR_PAYPERQ_API_KEY",
         "api": "openai-completions",
         "models": [
-          { "id": "mistralai/mistral-nemo", "name": "Mistral Nemo", "input": ["text"], "contextWindow": 131072 }
+          { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro", "input": ["text"], "contextWindow": 1048576 }
         ]
       }
     }
@@ -136,11 +136,11 @@ List the configured models:
 openclaw models list
 ```
 
-You must see a row for `custom-api-ppq-ai/mistralai/mistral-nemo` tagged `default,configured`:
+You must see a row for `custom-api-ppq-ai/moonshotai/kimi-k3.1-pro` tagged `default,configured`:
 
 ![openclaw models list shows the PayPerQ model](/blog-images/using-openclaw-with-payperq/05-models-list.png)
 
-With the Gateway running, start the terminal chat with `openclaw`. Its footer shows `mistralai/mistral-nemo`. Send a short message such as `Reply with only the word OK. Do not ask anything else.` and the model answers through PayPerQ:
+With the Gateway running, start the terminal chat with `openclaw`. Its footer shows `moonshotai/kimi-k3.1-pro`. Send a short message such as `Reply with only the word OK. Do not ask anything else.` and the model answers through PayPerQ:
 
 ![The test prompt answered through PayPerQ](/blog-images/using-openclaw-with-payperq/06-tui-test-prompt.png)
 

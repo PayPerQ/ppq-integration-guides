@@ -91,13 +91,13 @@ Les deux lignes affichent désormais `Stored secret, enter a new value to replac
 
 Fermez **Settings**. Sur la page d'accueil, cliquez sur **Start without a project** pour ouvrir un nouveau thread. Cliquez sur le bouton du modèle dans la zone de message (un nouveau thread démarre sur `Opus 5.5`).
 
-Le sélecteur liste les modèles Claude de l'instance PayPerQ, chacun étiqueté `PayPerQ`, par exemple `Claude Haiku 5.5`. **Sélectionnez `Claude Haiku 5.5`** ; le bouton du modèle affiche alors `Haiku 5.5`.
+Le sélecteur liste les modèles Claude de l'instance PayPerQ, chacun étiqueté `PayPerQ`, par exemple `Claude Sonnet 5.5`. **Sélectionnez `Claude Sonnet 5.5`** ; le bouton du modèle affiche alors `Sonnet 5.5`.
 
 ![Sélecteur de modèle listant les modèles de l'instance PayPerQ](/blog-images/using-t3-code-with-payperq/24-model-picker.png)
 
-> **Remarque :** au moment de la rédaction, `Claude Haiku 5.5` coûte $0.1055 par million de tokens en entrée et $0.5275 par million de tokens en sortie. Consultez [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) pour les prix actuels.
+> **Remarque :** au moment de la rédaction, `Claude Sonnet 5.5` coûte $2.11 par million de tokens en entrée et $10.55 par million de tokens en sortie. Consultez [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) pour les prix actuels.
 
-> **Remarque :** la liste de modèles du sélecteur est la propre liste de noms de modèles Claude de T3 Code, présentée ici à titre d'exemple. Le catalogue PayPerQ sur [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) a un format différent : le `id` de chaque entrée (par exemple `anthropic/claude-haiku-5.5`) est le nom du modèle, et `pricing` contient les prix. Pour utiliser un modèle du catalogue que le sélecteur ne liste pas, ouvrez **Settings** → **Providers** → **PayPerQ**, cliquez sur **Add custom model** sous **Models**, saisissez le `id` du catalogue et cliquez sur **Add** ; il apparaît ensuite dans le sélecteur avec l'étiquette `PayPerQ`.
+> **Remarque :** la liste de modèles du sélecteur est la propre liste de noms de modèles Claude de T3 Code, présentée ici à titre d'exemple. Le catalogue PayPerQ sur [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) a un format différent : le `id` de chaque entrée (par exemple `anthropic/claude-sonnet-5.5`) est le nom du modèle, et `pricing` contient les prix. Pour utiliser un modèle du catalogue que le sélecteur ne liste pas, ouvrez **Settings** → **Providers** → **PayPerQ**, cliquez sur **Add custom model** sous **Models**, saisissez le `id` du catalogue et cliquez sur **Add** ; il apparaît ensuite dans le sélecteur avec l'étiquette `PayPerQ`.
 
 ### 8. Envoyer une invite de test
 

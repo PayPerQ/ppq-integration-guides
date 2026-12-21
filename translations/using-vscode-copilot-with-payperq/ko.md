@@ -64,8 +64,8 @@ Chat 보기에서 **Add Models**를 클릭합니다(또는 명령 팔레트에�
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ Ctrl+S(macOS에서는 Cmd+S)로 파일을 저장합니다.
 
 ![PayPerQ 모델이 들어 있는 chatLanguageModels.json](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **참고:** `anthropic/claude-haiku-5.5` 는 예시입니다. 작성 시점 기준으로 입력 토큰 100만 개당 $0.1055, 출력 토큰 100만 개당 $0.5275 의 비용이 듭니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** `moonshotai/kimi-k3.1-pro` 는 예시입니다. 작성 시점 기준으로 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55 의 비용이 듭니다. 최신 가격은 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 > **참고:** https://api.ppq.ai/v1/models 의 전체 카탈로그는 다른 형식을 사용합니다. 다른 모델을 사용하려면 해당 모델의 `id` 를 항목의 `id` 에 복사하고 `name` 은 원하는 이름으로 설정합니다. `url` 은 그대로 유지합니다. VS Code 문서에 따르면 에이전트에는 도구 호출(tool calling)을 지원하는 모델이 필요하므로, `supported_parameters` 에 `tools` 가 나열된 모델을 선택하고 `toolCalling` 을 `true` 로 설정하세요.
 
@@ -91,13 +91,13 @@ Ctrl+S(macOS에서는 Cmd+S)로 파일을 저장합니다.
 
 ### 6. 모델이 목록에 표시되는지 확인하기
 
-명령 팔레트(Ctrl+Shift+P, macOS에서는 Cmd+Shift+P)에서 **Chat: Manage Language Models**를 실행합니다. 목록에 **Claude Haiku 5.5**가 **Tools** 및 **Vision** 레이블과 함께 표시되어야 합니다.
+명령 팔레트(Ctrl+Shift+P, macOS에서는 Cmd+Shift+P)에서 **Chat: Manage Language Models**를 실행합니다. 목록에 **Kimi K3.1 Pro**가 **Tools** 및 **Vision** 레이블과 함께 표시되어야 합니다.
 
 ![Claude Haiku 5.5가 표시된 Language Models 목록](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. 모델을 선택하고 테스트 프롬프트 보내기
 
-1. Chat 입력란에서 모델 선택기(**Agent** 오른쪽의 아이콘)를 클릭합니다. **PayPerQ** 탭 아래에 **Claude Haiku 5.5**가 선택되어 있습니다.
+1. Chat 입력란에서 모델 선택기(**Agent** 오른쪽의 아이콘)를 클릭합니다. **PayPerQ** 탭 아래에 **Kimi K3.1 Pro**가 선택되어 있습니다.
    ![PayPerQ 그룹이 표시된 모델 선택기](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Chat 입력란을 클릭하고 아래 프롬프트를 입력한 다음 Enter를 누릅니다.
 

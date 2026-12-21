@@ -66,11 +66,11 @@ npx @deepseek-ai/dsh web --no-open
 4. **Models** के अंतर्गत **Fetch available models** पर क्लिक करें। PayPerQ कैटलॉग की एक खोजने योग्य सूची खुलती है, जिसमें सभी मॉडल टिक किए हुए होते हैं।
 5. **Deselect all** पर क्लिक करें, सर्च बॉक्स में `deepseek-v4-flash` टाइप करें और `deepseek/deepseek-v4-flash` को टिक करें।
    ![deepseek/deepseek-v4-flash टिक किए हुए Choose models की सूची](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. **Update list** पर क्लिक करें। अब फ़ॉर्म में मॉडल `deepseek/deepseek-v4-flash` ("DeepSeek V4 Flash 0423") सूचीबद्ध दिखता है।
+6. **Update list** पर क्लिक करें। अब फ़ॉर्म में मॉडल `deepseek/deepseek-v4-flash` ("DeepSeek V4 Pro 0423") सूचीबद्ध दिखता है।
 7. **Create provider** पर क्लिक करें। Models पेज पर DeepSeek API कार्ड के बगल में **Custom** लेबल के साथ **PayPerQ** सूचीबद्ध दिखता है।
    ![Models पेज पर सूचीबद्ध PayPerQ](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **नोट:** लेखन के समय `deepseek/deepseek-v4-flash` की कीमत $0.09495 प्रति 1M इनपुट टोकन और $0.1899 प्रति 1M आउटपुट टोकन है। वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** लेखन के समय `deepseek/deepseek-v4-flash` की कीमत $0.93703834 प्रति 1M इनपुट टोकन और $1.591151 प्रति 1M आउटपुट टोकन है। वर्तमान कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
 > **नोट:** यह मॉडल केवल एक उदाहरण है। PayPerQ मॉडलों की पूरी सूची [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर है। DeepSeek Harness उस कैटलॉग को **Fetch available models** के ज़रिए पढ़ता है; उसकी सूची में मॉडल `id` वह मॉडल नाम है जिसे आप टिक करते हैं, और कैटलॉग का `name` वह लेबल है जो मॉडल पिकर में दिखता है। आप **Add model** से मॉडल ID हाथ से भी जोड़ सकते हैं।
 
@@ -84,11 +84,11 @@ npx @deepseek-ai/dsh web --no-open
 
 ### 6. PayPerQ मॉडल चुनें
 
-मैसेज बॉक्स के नीचे दाईं ओर **Select model** पर क्लिक करें। सूची में **PayPerQ** समूह दिखता है, जिसमें **DeepSeek V4 Flash 0423** है। उस पर क्लिक करें।
+मैसेज बॉक्स के नीचे दाईं ओर **Select model** पर क्लिक करें। सूची में **PayPerQ** समूह दिखता है, जिसमें **DeepSeek V4 Pro 0423** है। उस पर क्लिक करें।
 
 ![PayPerQ और DeepSeek V4 Flash 0423 दिखाता मॉडल पिकर](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-अब बटन पर **DeepSeek V4 Flash 0423** लिखा दिखता है। मॉडल चुनने से वह नए सत्रों के लिए डिफ़ॉल्ट भी बन जाता है।
+अब बटन पर **DeepSeek V4 Pro 0423** लिखा दिखता है। मॉडल चुनने से वह नए सत्रों के लिए डिफ़ॉल्ट भी बन जाता है।
 
 ### 7. टेस्ट प्रॉम्प्ट भेजें
 

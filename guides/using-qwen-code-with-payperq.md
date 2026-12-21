@@ -2,6 +2,7 @@
 title: Using Qwen Code with PayPerQ
 slug: using-qwen-code-with-payperq
 date: 2026-11-17
+updated: 2026-12-21
 image: /blog-images/using-qwen-code-with-payperq/cover.jpg
 ogImage: /blog-images/using-qwen-code-with-payperq/cover.jpg
 intro: Run the Qwen Code terminal coding agent on pay-per-use PayPerQ models instead of a subscription, using its built-in Custom Provider setup.
@@ -63,16 +64,16 @@ Then **answer the seven prompts** of the Custom Provider wizard, in order:
 2. **API.** Select **Chat Completions** and press Enter.
 3. **Base URL.** The field is prefilled with `https://api.openai.com/v1`. Clear it, type `https://api.ppq.ai` and press Enter.
 4. **API Key.** Paste `<your PayPerQ API key>` and press Enter.
-5. **Model IDs.** Type `qwen/qwen3.7-flash` and press Enter.
+5. **Model IDs.** Type `moonshotai/kimi-k3.1-pro` and press Enter.
 6. **Advanced generation settings.** Leave all options as they are and press Enter.
-7. **Review.** Qwen Code shows the settings it will save. Check that the base URL is `https://api.ppq.ai` and the model is `qwen/qwen3.7-flash`, then press Enter.
+7. **Review.** Qwen Code shows the settings it will save. Check that the base URL is `https://api.ppq.ai` and the model is `moonshotai/kimi-k3.1-pro`, then press Enter.
    ![Review screen of the Custom Provider wizard](/blog-images/using-qwen-code-with-payperq/11-step7.png)
 
-Qwen Code shows `Successfully configured Custom Provider.` and the model `qwen/qwen3.7-flash` in the footer.
+Qwen Code shows `Successfully configured Custom Provider.` and the model `moonshotai/kimi-k3.1-pro` in the footer.
 
 ![Qwen Code after saving the provider](/blog-images/using-qwen-code-with-payperq/12-after-save.png)
 
-> **Note:** `qwen/qwen3.7-flash` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices. It is an example: the wizard's **Model IDs** field takes the `id` of any model in that catalog, and several IDs can be separated by commas.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices. It is an example: the wizard's **Model IDs** field takes the `id` of any model in that catalog, and several IDs can be separated by commas.
 
 > **Note:** the wizard saves the provider and the key in `~/.qwen/settings.json`. The Qwen Code docs list where an API key can come from, highest priority first: CLI flags, system environment variables (`export`), `.env` files, then the `env` field of `settings.json`.
 
@@ -86,7 +87,7 @@ Qwen Code shows `Successfully configured Custom Provider.` and the model `qwen/q
 /model
 ```
 
-The list shows `1. [openai] qwen/qwen3.7-flash`, with `Base URL: https://api.ppq.ai`.
+The list shows `1. [openai] moonshotai/kimi-k3.1-pro`, with `Base URL: https://api.ppq.ai`.
 
 ![Qwen Code /model list showing the PayPerQ model](/blog-images/using-qwen-code-with-payperq/13-model.png)
 

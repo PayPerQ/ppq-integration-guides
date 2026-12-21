@@ -54,8 +54,8 @@ Bir sürüm numarası yazdırır, örneğin `1.10.0`.
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ Bir sürüm numarası yazdırır, örneğin `1.10.0`.
 
 > **Windows:** `~` kullanıcı klasörünüzdür, dolayısıyla bu dosya `%USERPROFILE%\.pi\agent\models.json` olur.
 
-> **Not:** `upstage/solar-mini-4-5`, yazının hazırlandığı tarihte 1M girdi token'ı için $0.01055, 1M çıktı token'ı için $0.0422 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro`, yazının hazırlandığı tarihte 1M girdi token'ı için $2.11, 1M çıktı token'ı için $10.55 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 > **Not:** bu iki model örnektir. Pi'nin `models.json` biçimi, [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğundan farklıdır: bir modelin `id` değerini katalogdan `id` içine kopyalayın ve `name` değerini istediğiniz gibi seçin. Pi'nin ajanı araç çağrıları kullandığından, `supported_parameters` değerleri arasında `tools` bulunan modelleri seçin.
 
@@ -95,7 +95,7 @@ Model listesini `ppq` sağlayıcısına göre filtreleyerek çalıştırın:
 pi --list-models ppq
 ```
 
-Her iki model de `provider` sütununda `ppq` ile bir tabloda görünür: `upstage/solar-mini-4-5` ve `openai/gpt-oss-20b`.
+Her iki model de `provider` sütununda `ppq` ile bir tabloda görünür: `moonshotai/kimi-k3.1-pro` ve `z-ai/glm-5.4`.
 
 ![İki PayPerQ modelini gösteren pi --list-models çıktısı](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi, bir girdi düzenleyicisi ile klasörü ve etkin modeli gösteren bir alt bil
 
 Sonra `/model` yazıp Enter'a basın. Seçici, her iki PayPerQ modelini adın yanında `[ppq]` ile listeler.
 
-1. **Select a model:** listeyi filtrelemek için `solar` yazın, ardından `upstage/solar-mini-4-5 [ppq]` üzerinde Enter'a basın. Alt bilgi satırının sağ tarafında artık `upstage/solar-mini-4-5` görünür.
+1. **Select a model:** listeyi filtrelemek için `kimi` yazın, ardından `moonshotai/kimi-k3.1-pro [ppq]` üzerinde Enter'a basın. Alt bilgi satırının sağ tarafında artık `moonshotai/kimi-k3.1-pro` görünür.
    ![Solar Mini için filtrelenmiş model seçici](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **İpucu:** seçicide bir model üzerindeyken `Ctrl+S` tuşuna basarak onu yeni oturumlar için varsayılan olarak kaydedin.

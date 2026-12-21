@@ -68,7 +68,7 @@ client = Anthropic(
 )
 
 message = client.messages.create(
-    model="claude-haiku-5.5",
+    model="claude-sonnet-5.5",
     max_tokens=200,
     messages=[{"role": "user", "content": "Say hello in one short sentence."}],
 )
@@ -103,7 +103,7 @@ client = Anthropic(
 )
 
 with client.messages.stream(
-    model="claude-haiku-5.5",
+    model="claude-sonnet-5.5",
     max_tokens=300,
     messages=[{"role": "user", "content": "Count from 1 to 5, one number per line."}],
 ) as stream:
@@ -120,7 +120,7 @@ python stream.py
 
 モデルが書き進めるのに合わせて、1 から 5 までの数字が 1 行ずつ表示されます。
 
-これでセットアップは完了です。別の Claude モデルを使うには、`claude-haiku-5.5` を[モデル一覧](https://ppq.ai/models)にある ID（例: `claude-sonnet-5.5`）に置き換えてください。リクエストとその費用は [ppq.ai/account-activity](https://ppq.ai/account-activity) で確認できます。
+これでセットアップは完了です。別の Claude モデルを使うには、`claude-sonnet-5.5` を[モデル一覧](https://ppq.ai/models)にある ID（例: `claude-opus-5.5`）に置き換えてください。リクエストとその費用は [ppq.ai/account-activity](https://ppq.ai/account-activity) で確認できます。
 
 ### トラブルシューティング
 

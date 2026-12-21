@@ -2,6 +2,7 @@
 title: Using Daily Stock Analysis with PayPerQ
 slug: using-daily-stock-analysis-with-payperq
 date: 2026-11-17
+updated: 2026-12-21
 image: /blog-images/using-daily-stock-analysis-with-payperq/cover.jpg
 ogImage: /blog-images/using-daily-stock-analysis-with-payperq/cover.jpg
 intro: Run Daily Stock Analysis, the open-source LLM stock analyzer, on pay-per-use PayPerQ models instead of a subscription.
@@ -77,12 +78,12 @@ Edit the file `.env` in the project folder (use any text editor) and add these t
 ```env
 OPENAI_API_KEY=<your PayPerQ API key>
 OPENAI_BASE_URL=https://api.ppq.ai/v1
-LITELLM_MODEL=openai/inclusionai/ling-3.0-flash
+LITELLM_MODEL=openai/moonshotai/kimi-k3.1-pro
 ```
 
 Save the file. `OPENAI_API_KEY` and `OPENAI_BASE_URL` are DSA's settings for an OpenAI-compatible platform, and `LITELLM_MODEL` must start with `openai/` followed by the PayPerQ model ID.
 
-> **Note:** `inclusionai/ling-3.0-flash` costs $0.022155 per 1M input tokens and $0.066465 per 1M output tokens at the time of writing. Current prices are in the catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. Current prices are in the catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Note:** the model line is an example. Pick any ID from the [full catalog](https://api.ppq.ai/v1/models) and write it after `openai/`. The catalog is JSON with one entry per model; for `LITELLM_MODEL`, use the entry's `id` field.
 

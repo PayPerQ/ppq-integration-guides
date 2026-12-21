@@ -66,14 +66,14 @@ Maki प्रोवाइडरों की एक क्रमांकित
 जिस फ़ोल्डर में काम करना है, उसमें यह कमांड चलाएँ। `-m` में `provider/model-id` दिया जाता है:
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-अपेक्षित परिणाम: Maki का टर्मिनल UI खुलता है और नीचे की स्टेटस बार `payperq/upstage/solar-mini-4-5` पर समाप्त होती है।
+अपेक्षित परिणाम: Maki का टर्मिनल UI खुलता है और नीचे की स्टेटस बार `payperq/moonshotai/kimi-k3.1-pro` पर समाप्त होती है।
 
-> **नोट:** `upstage/solar-mini-4-5` एक उदाहरण है। लेखन के समय इसकी कीमत प्रति 1M इनपुट टोकन $0.01055 और प्रति 1M आउटपुट टोकन $0.0422 है; वर्तमान कीमतों और पूरे मॉडल कैटलॉग के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** `moonshotai/kimi-k3.1-pro` एक उदाहरण है। लेखन के समय इसकी कीमत प्रति 1M इनपुट टोकन $2.11 और प्रति 1M आउटपुट टोकन $10.55 है; वर्तमान कीमतों और पूरे मॉडल कैटलॉग के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
-> **नोट:** Maki किसी मॉडल को आपके चुने हुए प्रोवाइडर नाम और [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) के कैटलॉग में दिए `id` को जोड़कर लिखता है, इसलिए कैटलॉग प्रविष्टि `upstage/solar-mini-4-5` `payperq/upstage/solar-mini-4-5` बन जाती है। login `discover_models = true` सेट करता है, इसलिए Maki को अपनी कोई मॉडल सूची दिए बिना ही कैटलॉग के मॉडल `/model` में दिखते हैं।
+> **नोट:** Maki किसी मॉडल को आपके चुने हुए प्रोवाइडर नाम और [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) के कैटलॉग में दिए `id` को जोड़कर लिखता है, इसलिए कैटलॉग प्रविष्टि `moonshotai/kimi-k3.1-pro` `payperq/moonshotai/kimi-k3.1-pro` बन जाती है। login `discover_models = true` सेट करता है, इसलिए Maki को अपनी कोई मॉडल सूची दिए बिना ही कैटलॉग के मॉडल `/model` में दिखते हैं।
 
 ### 5. प्रोवाइडर और मॉडल जाँचें
 
@@ -83,7 +83,7 @@ Maki प्रॉम्प्ट में यह टाइप करें औ�
 /model
 ```
 
-अपेक्षित परिणाम: एक सूची, जिसकी प्रविष्टियाँ `Custom (payperq)` जैसी दिखती हैं, और `upstage/solar-mini-4-5` के आगे `●` लगा होता है।
+अपेक्षित परिणाम: एक सूची, जिसकी प्रविष्टियाँ `Custom (payperq)` जैसी दिखती हैं, और `moonshotai/kimi-k3.1-pro` के आगे `●` लगा होता है।
 
 ![सक्रिय PayPerQ मॉडल पर निशान के साथ मॉडल पिकर](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

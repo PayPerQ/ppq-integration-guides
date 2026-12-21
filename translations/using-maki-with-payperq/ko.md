@@ -66,14 +66,14 @@ Maki가 번호가 매겨진 프로바이더 목록을 출력합니다. 프롬프
 작업하려는 폴더에서 다음 명령을 실행하세요. `-m`은(는) `provider/model-id` 형식의 값을 받습니다.
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-예상 결과: Maki 터미널 UI가 열리고 하단 상태 표시줄이 `payperq/upstage/solar-mini-4-5`(으)로 끝납니다.
+예상 결과: Maki 터미널 UI가 열리고 하단 상태 표시줄이 `payperq/moonshotai/kimi-k3.1-pro`(으)로 끝납니다.
 
-> **참고:** `upstage/solar-mini-4-5`은(는) 예시입니다. 작성 시점 기준으로 입력 토큰 100만 개당 $0.01055, 출력 토큰 100만 개당 $0.0422입니다. 최신 가격과 전체 모델 카탈로그는 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** `moonshotai/kimi-k3.1-pro`은(는) 예시입니다. 작성 시점 기준으로 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 최신 가격과 전체 모델 카탈로그는 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
-> **참고:** Maki는 모델을 직접 정한 프로바이더 이름 뒤에 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 카탈로그 `id`을(를) 붙여 표기합니다. 따라서 카탈로그 항목 `upstage/solar-mini-4-5`은(는) `payperq/upstage/solar-mini-4-5`이(가) 됩니다. 로그인 시 `discover_models = true`이(가) 설정되므로, 별도의 모델 목록을 만들지 않아도 Maki가 `/model`에 카탈로그의 모델을 나열합니다.
+> **참고:** Maki는 모델을 직접 정한 프로바이더 이름 뒤에 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 카탈로그 `id`을(를) 붙여 표기합니다. 따라서 카탈로그 항목 `moonshotai/kimi-k3.1-pro`은(는) `payperq/moonshotai/kimi-k3.1-pro`이(가) 됩니다. 로그인 시 `discover_models = true`이(가) 설정되므로, 별도의 모델 목록을 만들지 않아도 Maki가 `/model`에 카탈로그의 모델을 나열합니다.
 
 ### 5. 프로바이더와 모델 확인
 
@@ -83,7 +83,7 @@ Maki 프롬프트에 다음을 입력하고 Enter를 누르세요. 모델 선택
 /model
 ```
 
-예상 결과: `Custom (payperq)` 형태의 항목이 나열되고, `upstage/solar-mini-4-5` 옆에 `●`이(가) 표시됩니다.
+예상 결과: `Custom (payperq)` 형태의 항목이 나열되고, `moonshotai/kimi-k3.1-pro` 옆에 `●`이(가) 표시됩니다.
 
 ![활성 PayPerQ 모델이 표시된 모델 선택기](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

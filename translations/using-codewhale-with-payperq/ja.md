@@ -52,10 +52,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 モデルを設定するコマンドを実行します。
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **注意:** `qwen/qwen3.7-flash` の料金は、執筆時点で入力 100 万トークンあたり $0.03165、出力 100 万トークンあたり $0.13715 です。最新の料金は [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) で確認してください。
+> **注意:** `moonshotai/kimi-k3.1-pro` の料金は、執筆時点で入力 100 万トークンあたり $2.11、出力 100 万トークンあたり $10.55 です。最新の料金は [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) で確認してください。
 
 > **注意:** これはあくまで 1 つのモデルの例です。[https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) のカタログには、`id` フィールドに使用できるすべてのモデル ID が掲載されており、Codewhale はその ID をモデル名として受け取ります。Codewhale のエージェントはツールを呼び出すため、`supported_parameters` に `tools` が含まれるモデルを選んでください。
 
@@ -77,7 +77,7 @@ Codewhale がキーにどのソースを使っているかを確認するコマ�
 codewhale auth status --provider openai
 ```
 
-`route: https://api.ppq.ai/v1`、`model: qwen/qwen3.7-flash`、`active source: config` に続けて、キーの末尾 4 文字が表示されている必要があります。
+`route: https://api.ppq.ai/v1`、`model: moonshotai/kimi-k3.1-pro`、`active source: config` に続けて、キーの末尾 4 文字が表示されている必要があります。
 
 ### 5. Codewhale を起動してテストプロンプトを送る
 
@@ -91,13 +91,13 @@ Codewhale が起動したら、次の手順を順番に実行します。
 
 1. **Trust this workspace?** フォルダー内の指示やファイルを使って作業してよいかを Codewhale が尋ねてきたら、**1**(信頼して続行)を押します。
    ![ワークスペースを信頼するか尋ねる Codewhale](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. 入力ボックスが開き、その下のフッターに `OpenAI-compatible · qwen/qwen3.7-flash` と表示されます。入力ボックスに次のコマンドを入力して Enter を押します。
+2. 入力ボックスが開き、その下のフッターに `OpenAI-compatible · moonshotai/kimi-k3.1-pro` と表示されます。入力ボックスに次のコマンドを入力して Enter を押します。
 
    ```text
    /status
    ```
 
-   `Route:` の行が `openai · qwen/qwen3.7-flash` になっている必要があります。
+   `Route:` の行が `openai · moonshotai/kimi-k3.1-pro` になっている必要があります。
 
    ![ルートを表示する Codewhale の /status](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. 入力ボックスに次のプロンプトを入力して Enter を押します。`calc.py` は、フォルダー内にある小さなファイルに置き換えてください。

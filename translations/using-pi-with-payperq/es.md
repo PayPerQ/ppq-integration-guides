@@ -54,8 +54,8 @@ Crea el archivo `~/.pi/agent/models.json` (crea la carpeta `~/.pi/agent` si no e
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ Crea el archivo `~/.pi/agent/models.json` (crea la carpeta `~/.pi/agent` si no e
 
 > **Windows:** `~` es tu carpeta de usuario, por lo que este archivo es `%USERPROFILE%\.pi\agent\models.json`.
 
-> **Nota:** `upstage/solar-mini-4-5` cuesta $0.01055 por 1M de tokens de entrada y $0.0422 por 1M de tokens de salida en el momento de escribir esto. Consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver los precios actuales.
+> **Nota:** `moonshotai/kimi-k3.1-pro` cuesta $2.11 por 1M de tokens de entrada y $10.55 por 1M de tokens de salida en el momento de escribir esto. Consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para ver los precios actuales.
 
 > **Nota:** los dos modelos son ejemplos. El formato `models.json` de Pi es distinto del catálogo de PayPerQ en [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models): copia el `id` de un modelo del catálogo en `id` y elige el `name` que prefieras. Elige modelos cuyos `supported_parameters` incluyan `tools`, porque el agente de Pi usa llamadas a herramientas.
 
@@ -95,7 +95,7 @@ Ejecuta la lista de modelos, filtrada por el proveedor `ppq`:
 pi --list-models ppq
 ```
 
-Ambos modelos aparecen en una tabla con `ppq` en la columna `provider`: `upstage/solar-mini-4-5` y `openai/gpt-oss-20b`.
+Ambos modelos aparecen en una tabla con `ppq` en la columna `provider`: `moonshotai/kimi-k3.1-pro` y `z-ai/glm-5.4`.
 
 ![pi --list-models mostrando los dos modelos de PayPerQ](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi abre su interfaz de terminal con un editor de entrada y un pie de página que
 
 Después escribe `/model` y pulsa Enter. El selector muestra ambos modelos de PayPerQ con `[ppq]` después del nombre.
 
-1. **Select a model:** escribe `solar` para filtrar la lista y pulsa Enter sobre `upstage/solar-mini-4-5 [ppq]`. El lado derecho del pie de página muestra ahora `upstage/solar-mini-4-5`.
+1. **Select a model:** escribe `kimi` para filtrar la lista y pulsa Enter sobre `moonshotai/kimi-k3.1-pro [ppq]`. El lado derecho del pie de página muestra ahora `moonshotai/kimi-k3.1-pro`.
    ![Selector de modelos filtrado por Solar Mini](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **Consejo:** pulsa `Ctrl+S` sobre un modelo en el selector para guardarlo como predeterminado en las sesiones nuevas.

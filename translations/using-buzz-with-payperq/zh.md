@@ -83,16 +83,16 @@ Buzz 的 Goose 代理从 **Settings → Agent setup → Harness defaults → Goo
 在代理的资料页上，**Identity** 标签页下：
 
 1. 打开 **Model** 菜单，选择 **Custom model**。
-2. 输入模型 ID `openai/gpt-5.4-mini`，然后点击 **Use model**。
+2. 输入模型 ID `moonshotai/kimi-k3.1-pro`，然后点击 **Use model**。
 3. 点击 **Save**，该按钮位于资料页底部。
 
-> **注意：** 撰写本文时，`openai/gpt-5.4-mini` 每 100 万输入 token 的价格为 $0.79125，每 100 万输出 token 的价格为 $4.7475。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 撰写本文时，`moonshotai/kimi-k3.1-pro` 每 100 万输入 token 的价格为 $2.11，每 100 万输出 token 的价格为 $10.55。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意：** **Model** 菜单中的 ID 来自 PayPerQ 的模型目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)；目录条目中的 `id` 字段就是你要输入的模型 ID。Goose 代理会调用 Buzz 的 `send` 工具把回复发到聊天中，因此请选择这样的模型：其目录条目里 `tools` 出现在 `supported_parameters` 中。
 
 ### 7. 检查代理的提供商和模型
 
-在代理的资料页中查看 **Identity** 标签页。它必须显示 **Harness: Goose**、**Provider: OpenAI** 和 **Model: openai/gpt-5.4-mini**。
+在代理的资料页中查看 **Identity** 标签页。它必须显示 **Harness: Goose**、**Provider: OpenAI** 和 **Model: moonshotai/kimi-k3.1-pro**。
 
 ![显示 Goose、OpenAI 和模型的代理资料页](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -115,7 +115,7 @@ Reply with the word OK
 
 **点击 I'm new to Buzz 后出现 `Couldn't sign in. Sign-in did not finish. Try again.`。** 发生了什么：新账户的登录没有完成。可能原因：登录需要在浏览器中完成，但没有浏览器完成该流程。解决办法：返回上一步，在浏览器中完成登录，或者按第 3 步使用 **Join with an invite link** 和 **Use an existing key**。
 
-**聊天中显示了你的消息，但没有出现代理的回复。** 发生了什么：模型返回了纯文本，没有调用 Buzz 的 `send` 工具，因此没有任何内容被发到聊天中。可能原因：所选模型不能稳定地调用工具。解决办法：在代理的资料页上把 **Model** 设为 `openai/gpt-5.4-mini`，点击 **Save**，然后新开一个 **New chat**。已经存在的对话可能会继续使用它开始时所用的模型。
+**聊天中显示了你的消息，但没有出现代理的回复。** 发生了什么：模型返回了纯文本，没有调用 Buzz 的 `send` 工具，因此没有任何内容被发到聊天中。可能原因：所选模型不能稳定地调用工具。解决办法：在代理的资料页上把 **Model** 设为 `moonshotai/kimi-k3.1-pro`，点击 **Save**，然后新开一个 **New chat**。已经存在的对话可能会继续使用它开始时所用的模型。
 
 **对话中出现 `Goose's provider rejected its API key or sign-in.`，或 Buzz 提示 Goose 缺少 API 密钥。** 发生了什么：Goose 无法通过提供商完成身份验证。可能原因：**Settings → Agent setup → Goose** 中的密钥缺失或存在拼写错误。解决办法：重新打开该对话框，将 `<your PayPerQ API key>`（可从 [ppq.ai/api-docs](https://ppq.ai/api-docs) 获取）粘贴到 **API key** 中，然后点击 **Save defaults**。
 

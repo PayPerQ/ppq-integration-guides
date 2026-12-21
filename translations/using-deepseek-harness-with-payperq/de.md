@@ -66,11 +66,11 @@ Verwenden Sie in diesem Schritt die Web UI. Den eingegebenen Schlüssel speicher
 4. Klicken Sie unter **Models** auf **Fetch available models**. Es öffnet sich eine durchsuchbare Liste des PayPerQ-Katalogs, in der alle Modelle angehakt sind.
 5. Klicken Sie auf **Deselect all**, geben Sie `deepseek-v4-flash` in das Suchfeld ein und haken Sie `deepseek/deepseek-v4-flash` an.
    ![Liste „Choose models“ mit angehaktem deepseek/deepseek-v4-flash](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. Klicken Sie auf **Update list**. Das Formular listet nun das Modell `deepseek/deepseek-v4-flash` („DeepSeek V4 Flash 0423“).
+6. Klicken Sie auf **Update list**. Das Formular listet nun das Modell `deepseek/deepseek-v4-flash` („DeepSeek V4 Pro 0423“).
 7. Klicken Sie auf **Create provider**. Die Seite „Models“ listet **PayPerQ** mit dem Label **Custom** neben der Karte „DeepSeek API“.
    ![PayPerQ auf der Seite „Models“ aufgelistet](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **Hinweis:** `deepseek/deepseek-v4-flash` kostet zum Zeitpunkt der Erstellung $0.09495 pro 1 Mio. Eingabe-Tokens und $0.1899 pro 1 Mio. Ausgabe-Tokens. Aktuelle Preise finden Sie unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Hinweis:** `deepseek/deepseek-v4-flash` kostet zum Zeitpunkt der Erstellung $0.93703834 pro 1 Mio. Eingabe-Tokens und $1.591151 pro 1 Mio. Ausgabe-Tokens. Aktuelle Preise finden Sie unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Hinweis:** Das Modell ist nur ein Beispiel. Die vollständige Liste der PayPerQ-Modelle finden Sie unter [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). DeepSeek Harness liest diesen Katalog über **Fetch available models** ein; in dessen Liste ist `id` der Modellname, den Sie anhaken, und der Katalogeintrag `name` die Bezeichnung, die in der Modellauswahl angezeigt wird. Eine Modell-ID können Sie auch manuell mit **Add model** hinzufügen.
 
@@ -84,11 +84,11 @@ Das Sitzungsfeld bleibt deaktiviert, bis ein Workspace ausgewählt ist.
 
 ### 6. Das PayPerQ-Modell auswählen
 
-Klicken Sie unten rechts im Nachrichtenfeld auf **Select model**. Die Liste zeigt eine Gruppe **PayPerQ** mit **DeepSeek V4 Flash 0423**. Klicken Sie darauf.
+Klicken Sie unten rechts im Nachrichtenfeld auf **Select model**. Die Liste zeigt eine Gruppe **PayPerQ** mit **DeepSeek V4 Pro 0423**. Klicken Sie darauf.
 
 ![Modellauswahl mit PayPerQ und DeepSeek V4 Flash 0423](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-Die Schaltfläche zeigt nun **DeepSeek V4 Flash 0423**. Mit der Auswahl eines Modells wird es auch zum Standard für neue Sitzungen.
+Die Schaltfläche zeigt nun **DeepSeek V4 Pro 0423**. Mit der Auswahl eines Modells wird es auch zum Standard für neue Sitzungen.
 
 ### 7. Einen Test-Prompt senden
 

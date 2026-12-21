@@ -67,13 +67,13 @@ Zed가 파일 목록에 `notes.txt`이(가) 보이는 `demo` 프로젝트를 엽
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. 이 필드는 가려져 표시되며, 폼에는 키가 `settings.json`이(가) 아니라 시스템 키체인에 저장된다고 안내됩니다.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![키가 가려진 상태로 채워진 제공자 추가 폼](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **나머지 필드는 그대로 둡니다.** 아래로 스크롤하면 폼의 기본값으로 **Supports tools**와 **Supports /chat/completions**가 체크되어 있습니다.
 5. **Save Provider를 클릭합니다.** 이제 LLM Providers 목록에 PayPerQ가 나타납니다.
    ![PayPerQ가 표시된 LLM Providers 목록](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **참고:** `deepseek/deepseek-v4-flash`은(는) 예시입니다. PayPerQ의 카탈로그 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에 모든 모델이 나열되어 있으며, 형식은 Zed와 다릅니다. 카탈로그의 `id`이(가) Zed의 **Model Name**입니다. 작성 시점 기준 가격은 입력 토큰 100만 개당 $0.09495, 출력 토큰 100만 개당 $0.1899입니다. 최신 가격은 카탈로그를 확인하세요.
+> **참고:** `deepseek/deepseek-v4-flash`은(는) 예시입니다. PayPerQ의 카탈로그 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에 모든 모델이 나열되어 있으며, 형식은 Zed와 다릅니다. 카탈로그의 `id`이(가) Zed의 **Model Name**입니다. 작성 시점 기준 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 최신 가격은 카탈로그를 확인하세요.
 
 > **참고:** Zed 문서에는 "Non-empty environment variables take precedence over keychain values"(비어 있지 않은 환경 변수가 키체인 값보다 우선한다)라고 나와 있으며, OpenAI 호환 제공자의 경우 이 변수는 대문자로 쓴 제공자 ID 뒤에 `_API_KEY`을(를) 붙인 이름입니다. `PAYPERQ_API_KEY` 변수가 설정되어 있으면 Zed는 입력한 키 대신 그 값을 사용합니다.
 

@@ -54,8 +54,8 @@ pi --version
       "baseUrl": "https://api.ppq.ai/v1",
       "api": "openai-completions",
       "models": [
-        { "id": "upstage/solar-mini-4-5", "name": "Solar Mini 4.5" },
-        { "id": "openai/gpt-oss-20b", "name": "GPT-OSS 20B" }
+        { "id": "moonshotai/kimi-k3.1-pro", "name": "Kimi K3.1 Pro" },
+        { "id": "z-ai/glm-5.4", "name": "GLM 5.4" }
       ]
     }
   }
@@ -64,7 +64,7 @@ pi --version
 
 > **Windows:** `~` — это ваша пользовательская папка, поэтому путь к файлу будет `%USERPROFILE%\.pi\agent\models.json`.
 
-> **Примечание:** на момент написания `upstage/solar-mini-4-5` стоит $0.01055 за 1 млн входных токенов и $0.0422 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** на момент написания `moonshotai/kimi-k3.1-pro` стоит $2.11 за 1 млн входных токенов и $10.55 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Примечание:** эти две модели приведены как примеры. Формат `models.json` в Pi отличается от каталога PayPerQ на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models): скопируйте `id` модели из каталога в `id`, а `name` выберите на своё усмотрение. Выбирайте модели, у которых `supported_parameters` включают `tools`, потому что агент Pi использует вызовы инструментов.
 
@@ -95,7 +95,7 @@ Pi подтвердит сохранение сообщением `Saved API key
 pi --list-models ppq
 ```
 
-Обе модели появятся в таблице со значением `ppq` в столбце `provider`: `upstage/solar-mini-4-5` и `openai/gpt-oss-20b`.
+Обе модели появятся в таблице со значением `ppq` в столбце `provider`: `moonshotai/kimi-k3.1-pro` и `z-ai/glm-5.4`.
 
 ![pi --list-models показывает две модели PayPerQ](/blog-images/using-pi-with-payperq/17-list-models-final.png)
 
@@ -117,7 +117,7 @@ Pi откроет терминальный интерфейс с редакто�
 
 Затем введите `/model` и нажмите Enter. В списке выбора будут обе модели PayPerQ, после названия которых указано `[ppq]`.
 
-1. **Select a model:** введите `solar`, чтобы отфильтровать список, затем нажмите Enter на `upstage/solar-mini-4-5 [ppq]`. В правой части нижней строки теперь отображается `upstage/solar-mini-4-5`.
+1. **Select a model:** введите `kimi`, чтобы отфильтровать список, затем нажмите Enter на `moonshotai/kimi-k3.1-pro [ppq]`. В правой части нижней строки теперь отображается `moonshotai/kimi-k3.1-pro`.
    ![Список выбора моделей, отфильтрованный по Solar Mini](/blog-images/using-pi-with-payperq/15-model-picker-solar.png)
 
 > **Совет:** нажмите `Ctrl+S` на модели в списке выбора, чтобы сохранить её как модель по умолчанию для новых сессий.

@@ -83,16 +83,16 @@ Buzz'ın Goose ajanı model sağlayıcısını ve anahtarını **Settings → Ag
 Ajanın profilinde, **Identity** sekmesi altında:
 
 1. **Model** menüsünü açın ve **Custom model** seçeneğini seçin.
-2. `openai/gpt-5.4-mini` model kimliğini yazın ve **Use model** düğmesine tıklayın.
+2. `moonshotai/kimi-k3.1-pro` model kimliğini yazın ve **Use model** düğmesine tıklayın.
 3. Profilin alt kısmında görünen **Save** düğmesine tıklayın.
 
-> **Not:** Yazım sırasında `openai/gpt-5.4-mini`, 1M giriş token'ı başına $0.79125 ve 1M çıkış token'ı başına $4.7475 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) sayfasına bakın.
+> **Not:** Yazım sırasında `moonshotai/kimi-k3.1-pro`, 1M giriş token'ı başına $2.11 ve 1M çıkış token'ı başına $10.55 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) sayfasına bakın.
 
 > **Not:** **Model** menüsündeki kimlikler, [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki PayPerQ kataloğundan gelir; bir katalog girdisinin `id` alanı, yazdığınız model kimliğidir. Bir Goose ajanı yanıtını sohbete Buzz'ın `send` aracını çağırarak gönderir; bu yüzden katalog girdisinde `supported_parameters` alanında `tools` listelenen bir model seçin.
 
 ### 7. Ajanın sağlayıcısını ve modelini kontrol edin
 
-Ajanın profilinde **Identity** sekmesini okuyun. Burada **Harness: Goose**, **Provider: OpenAI** ve **Model: openai/gpt-5.4-mini** görünmelidir.
+Ajanın profilinde **Identity** sekmesini okuyun. Burada **Harness: Goose**, **Provider: OpenAI** ve **Model: moonshotai/kimi-k3.1-pro** görünmelidir.
 
 ![Goose, OpenAI ve modeli gösteren ajan profili](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -115,7 +115,7 @@ Kurulum tamamlandı: Buzz'ın Goose ajanı artık PayPerQ üzerinde çalışıyo
 
 **`Couldn't sign in. Sign-in did not finish. Try again.`—I'm new to Buzz düğmesine tıkladıktan sonra.** Ne oldu: yeni hesap için oturum açma tamamlanmadı. Olası neden: oturum açma bir tarayıcıda çalışır ve hiçbir tarayıcı bunu tamamlamadı. Çözüm: geri dönün, oturum açmayı bir tarayıcıda tamamlayın ya da 3. adımdaki gibi **Join with an invite link** ve **Use an existing key** yolunu kullanın.
 
-**Sohbet mesajınızı gösteriyor ama ajan yanıtı görünmüyor.** Ne oldu: model, Buzz'ın `send` aracını çağırmadan düz metin döndürdü, bu yüzden sohbete hiçbir şey gönderilmedi. Olası neden: seçilen model araçları güvenilir biçimde çağırmıyor. Çözüm: ajanın profilinde **Model** seçeneğini `openai/gpt-5.4-mini` olarak ayarlayın, **Save** düğmesine tıklayın ve bir **New chat** başlatın. Zaten var olan bir konuşma, başladığı modeli kullanmaya devam edebilir.
+**Sohbet mesajınızı gösteriyor ama ajan yanıtı görünmüyor.** Ne oldu: model, Buzz'ın `send` aracını çağırmadan düz metin döndürdü, bu yüzden sohbete hiçbir şey gönderilmedi. Olası neden: seçilen model araçları güvenilir biçimde çağırmıyor. Çözüm: ajanın profilinde **Model** seçeneğini `moonshotai/kimi-k3.1-pro` olarak ayarlayın, **Save** düğmesine tıklayın ve bir **New chat** başlatın. Zaten var olan bir konuşma, başladığı modeli kullanmaya devam edebilir.
 
 **Konuşmada `Goose's provider rejected its API key or sign-in.` görünüyor ya da Buzz, Goose'un API anahtarının eksik olduğunu söylüyor.** Ne oldu: Goose, sağlayıcıyla kimlik doğrulaması yapamadı. Olası neden: **Settings → Agent setup → Goose** bölümündeki anahtar eksik veya yanlış yazılmış. Çözüm: o iletişim kutusunu yeniden açın, [ppq.ai/api-docs](https://ppq.ai/api-docs) adresinden `<your PayPerQ API key>` değerini **API key** alanına yapıştırın ve **Save defaults** düğmesine tıklayın.
 

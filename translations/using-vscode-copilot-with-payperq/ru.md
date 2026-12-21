@@ -64,8 +64,8 @@ sudo apt install ./<file>.deb
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ sudo apt install ./<file>.deb
 
 ![chatLanguageModels.json с моделью PayPerQ](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **Примечание:** `anthropic/claude-haiku-5.5` — это пример. На момент написания эта модель стоит $0.1055 за 1 млн входных токенов и $0.5275 за 1 млн выходных токенов; актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** `moonshotai/kimi-k3.1-pro` — это пример. На момент написания эта модель стоит $2.11 за 1 млн входных токенов и $10.55 за 1 млн выходных токенов; актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Примечание:** полный каталог по адресу https://api.ppq.ai/v1/models использует другой формат. Для другой модели скопируйте её `id` в поле `id` записи, а в `name` укажите любую подпись. Оставьте тот же `url`. В документации VS Code сказано, что агентам нужны модели с поддержкой вызова инструментов, поэтому выберите модель, у которой в `supported_parameters` указано `tools`, и установите `toolCalling` в значение `true`.
 
@@ -91,13 +91,13 @@ sudo apt install ./<file>.deb
 
 ### 6. Проверьте, что модель появилась в списке
 
-Выполните команду **Chat: Manage Language Models** из палитры команд (Ctrl+Shift+P, на macOS Cmd+Shift+P). В списке должна быть **Claude Haiku 5.5** с метками **Tools** и **Vision**.
+Выполните команду **Chat: Manage Language Models** из палитры команд (Ctrl+Shift+P, на macOS Cmd+Shift+P). В списке должна быть **Kimi K3.1 Pro** с метками **Tools** и **Vision**.
 
 ![Список Language Models с Claude Haiku 5.5](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. Выберите модель и отправьте тестовый запрос
 
-1. Нажмите на выбор модели в поле ввода Chat (значок справа от **Agent**). На вкладке **PayPerQ** выбрана модель **Claude Haiku 5.5**.
+1. Нажмите на выбор модели в поле ввода Chat (значок справа от **Agent**). На вкладке **PayPerQ** выбрана модель **Kimi K3.1 Pro**.
    ![Выбор модели с группой PayPerQ](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Щёлкните в поле ввода Chat, введите приведённый ниже запрос и нажмите Enter:
 

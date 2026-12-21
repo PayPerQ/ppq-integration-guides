@@ -66,11 +66,11 @@ npx @deepseek-ai/dsh web --no-open
 4. В разделе **Models** нажмите **Fetch available models**. Откроется список каталога PayPerQ с поиском, в котором отмечены все модели.
 5. Нажмите **Deselect all**, введите `deepseek-v4-flash` в поле поиска и отметьте `deepseek/deepseek-v4-flash`.
    ![Список Choose models с отмеченной моделью deepseek/deepseek-v4-flash](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. Нажмите **Update list**. Теперь в форме указана модель `deepseek/deepseek-v4-flash` («DeepSeek V4 Flash 0423»).
+6. Нажмите **Update list**. Теперь в форме указана модель `deepseek/deepseek-v4-flash` («DeepSeek V4 Pro 0423»).
 7. Нажмите **Create provider**. На странице Models появится **PayPerQ** с меткой **Custom** рядом с карточкой DeepSeek API.
    ![PayPerQ в списке на странице Models](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **Примечание:** на момент написания `deepseek/deepseek-v4-flash` стоит $0.09495 за 1 млн входных токенов и $0.1899 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+> **Примечание:** на момент написания `deepseek/deepseek-v4-flash` стоит $0.93703834 за 1 млн входных токенов и $1.591151 за 1 млн выходных токенов. Актуальные цены смотрите на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 > **Примечание:** эта модель приведена как пример. Полный список моделей PayPerQ находится на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). DeepSeek Harness читает этот каталог через **Fetch available models**; в его списке `id` — это имя модели, которую вы отмечаете, а `name` из каталога — подпись, показываемая в выборе модели. Идентификатор модели можно также добавить вручную через **Add model**.
 
@@ -84,11 +84,11 @@ npx @deepseek-ai/dsh web --no-open
 
 ### 6. Выберите модель PayPerQ
 
-Нажмите **Select model** в правом нижнем углу поля сообщения. В списке будет группа **PayPerQ** с моделью **DeepSeek V4 Flash 0423**. Нажмите на неё.
+Нажмите **Select model** в правом нижнем углу поля сообщения. В списке будет группа **PayPerQ** с моделью **DeepSeek V4 Pro 0423**. Нажмите на неё.
 
 ![Выбор модели с PayPerQ и DeepSeek V4 Flash 0423](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-Теперь на кнопке написано **DeepSeek V4 Flash 0423**. Выбранная модель также становится моделью по умолчанию для новых сессий.
+Теперь на кнопке написано **DeepSeek V4 Pro 0423**. Выбранная модель также становится моделью по умолчанию для новых сессий.
 
 ### 7. Отправьте тестовый запрос
 

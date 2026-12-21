@@ -91,13 +91,13 @@ T3 Codeにはインストール済みのエージェントが必要です。Welc
 
 **Settings**を閉じます。ホームページで**Start without a project**をクリックして新しいスレッドを開きます。メッセージボックス内のモデルボタンをクリックします(新しいスレッドは`Opus 5.5`で始まります)。
 
-ピッカーには、PayPerQインスタンスのClaudeモデルが、それぞれ`PayPerQ`というラベル付きで一覧表示されます(例: `Claude Haiku 5.5`)。**`Claude Haiku 5.5`を選択**します。モデルボタンの表示が`Haiku 5.5`に変わります。
+ピッカーには、PayPerQインスタンスのClaudeモデルが、それぞれ`PayPerQ`というラベル付きで一覧表示されます(例: `Claude Sonnet 5.5`)。**`Claude Sonnet 5.5`を選択**します。モデルボタンの表示が`Sonnet 5.5`に変わります。
 
 ![PayPerQインスタンスのモデルを一覧表示したモデルピッカー](/blog-images/using-t3-code-with-payperq/24-model-picker.png)
 
-> **注:** `Claude Haiku 5.5`の料金は、執筆時点で入力100万トークンあたり$0.1055、出力100万トークンあたり$0.5275です。最新の料金は[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)で確認してください。
+> **注:** `Claude Sonnet 5.5`の料金は、執筆時点で入力100万トークンあたり$2.11、出力100万トークンあたり$10.55です。最新の料金は[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)で確認してください。
 
-> **注:** ピッカーのモデル一覧はT3 Code独自のClaudeモデル名のリストで、ここでは例として表示しています。[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)にあるPayPerQのカタログは形式が異なります。各エントリの`id`(例: `anthropic/claude-haiku-5.5`)がモデル名で、`pricing`に料金が入っています。ピッカーに表示されないカタログのモデルを使うには、**Settings** → **Providers** → **PayPerQ**を開き、**Models**の下にある**Add custom model**をクリックして、カタログの`id`を入力し、**Add**をクリックします。すると、そのモデルが`PayPerQ`ラベル付きでピッカーに表示されます。
+> **注:** ピッカーのモデル一覧はT3 Code独自のClaudeモデル名のリストで、ここでは例として表示しています。[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)にあるPayPerQのカタログは形式が異なります。各エントリの`id`(例: `anthropic/claude-sonnet-5.5`)がモデル名で、`pricing`に料金が入っています。ピッカーに表示されないカタログのモデルを使うには、**Settings** → **Providers** → **PayPerQ**を開き、**Models**の下にある**Add custom model**をクリックして、カタログの`id`を入力し、**Add**をクリックします。すると、そのモデルが`PayPerQ`ラベル付きでピッカーに表示されます。
 
 ### 8. テストプロンプトを送信する
 

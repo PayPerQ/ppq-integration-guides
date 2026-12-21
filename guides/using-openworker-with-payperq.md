@@ -2,6 +2,7 @@
 title: Using OpenWorker with PayPerQ
 slug: using-openworker-with-payperq
 date: 2026-11-17
+updated: 2026-12-21
 image: /blog-images/using-openworker-with-payperq/cover.jpg
 ogImage: /blog-images/using-openworker-with-payperq/cover.jpg
 intro: Run the OpenWorker desktop app on pay-per-use PayPerQ models by adding PayPerQ as an OpenAI-compatible provider in Settings.
@@ -55,24 +56,24 @@ Click **No model** in the composer. Settings opens on **Models & Keys**. (You ca
 In the **Models** section of the PayPerQ card, type the model ID into **Add another model…** and click **Add**:
 
 ```
-openai/gpt-oss-20b
+moonshotai/kimi-k3.1-pro
 ```
 
 The model appears in a list with its checkbox ticked; ticked models show in the composer's model picker.
 
 ![PayPerQ card with openai/gpt-oss-20b added and ticked](/blog-images/using-openworker-with-payperq/06-model-added.png)
 
-> **Note:** `openai/gpt-oss-20b` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** this is an example. The full list of model IDs is the catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). OpenWorker takes the model ID as plain text, so copy the catalog's `id` field exactly. OpenWorker's docs say "Adding any model string works at your own risk" for models outside its curated list; for a tool-using session, choose a model whose `supported_parameters` includes `tools`.
 
 ### 6. Select the model and check it
 
-Click **Back to app**. Click the model button in the composer (it may show another model, such as **GPT-5.6 Sol**). The picker lists `openai/gpt-oss-20b` with `payperq` on the right. Click it.
+Click **Back to app**. Click the model button in the composer (it may show another model, such as **GPT-5.6 Sol**). The picker lists `moonshotai/kimi-k3.1-pro` with `payperq` on the right. Click it.
 
 ![Model picker listing openai/gpt-oss-20b under payperq](/blog-images/using-openworker-with-payperq/09-model-picker.png)
 
-The composer's model button now reads `openai/gpt-oss-20b`.
+The composer's model button now reads `moonshotai/kimi-k3.1-pro`.
 
 ### 7. Send a test prompt
 

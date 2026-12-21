@@ -67,13 +67,13 @@ Zed `demo` प्रोजेक्ट खोलता है, और फ़ा�
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`। यह फ़ील्ड मास्क की हुई (छिपी) रहती है, और फ़ॉर्म बताता है कि कुंजी सिस्टम कीचेन में स्टोर होती है, `settings.json` में नहीं।
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![भरा हुआ Add provider फ़ॉर्म, कुंजी छिपी हुई](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **बाकी फ़ील्ड जैसे हैं वैसे रहने दें।** नीचे स्क्रॉल करें: फ़ॉर्म के डिफ़ॉल्ट में **Supports tools** और **Supports /chat/completions** चेक किए हुए हैं।
 5. **Save Provider पर क्लिक करें।** अब PayPerQ, LLM Providers सूची में दिखता है।
    ![PayPerQ दिखाती LLM Providers सूची](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **नोट:** `deepseek/deepseek-v4-flash` एक उदाहरण है। PayPerQ का कैटलॉग [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर हर मॉडल सूचीबद्ध करता है, Zed से अलग फ़ॉर्मैट में: कैटलॉग का `id` ही Zed का **Model Name** है। इसकी कीमत इसे लिखे जाने के समय $0.09495 प्रति 1M इनपुट टोकन और $0.1899 प्रति 1M आउटपुट टोकन है; वर्तमान कीमतों के लिए कैटलॉग देखें।
+> **नोट:** `deepseek/deepseek-v4-flash` एक उदाहरण है। PayPerQ का कैटलॉग [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर हर मॉडल सूचीबद्ध करता है, Zed से अलग फ़ॉर्मैट में: कैटलॉग का `id` ही Zed का **Model Name** है। इसकी कीमत इसे लिखे जाने के समय $2.11 प्रति 1M इनपुट टोकन और $10.55 प्रति 1M आउटपुट टोकन है; वर्तमान कीमतों के लिए कैटलॉग देखें।
 
 > **नोट:** Zed के डॉक्स कहते हैं कि "Non-empty environment variables take precedence over keychain values" (यानी खाली न होने वाले एनवायरनमेंट वेरिएबल कीचेन के मानों पर प्राथमिकता रखते हैं), और OpenAI-संगत प्रोवाइडर के लिए वेरिएबल का नाम प्रोवाइडर ID को अपरकेस में लिखकर उसके बाद `_API_KEY` जोड़ने से बनता है। अगर `PAYPERQ_API_KEY` वेरिएबल सेट है, तो Zed आपकी दर्ज की गई कुंजी की जगह उसका उपयोग करता है।
 

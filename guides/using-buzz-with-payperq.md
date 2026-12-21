@@ -2,6 +2,7 @@
 title: Using Buzz with PayPerQ
 slug: using-buzz-with-payperq
 date: 2026-12-21
+updated: 2026-12-21
 image: /blog-images/using-buzz-with-payperq/cover.jpg
 ogImage: /blog-images/using-buzz-with-payperq/cover.jpg
 intro: Run the AI agents in the Buzz team workspace on pay-per-use PayPerQ models, using Buzz's bundled Goose agent and its OpenAI provider settings. This guide is for readers who already have a Buzz community invite or address and an identity key.
@@ -95,16 +96,16 @@ Buzz's Goose agent takes its model provider and key from **Settings → Agent se
 On the agent's profile, under the **Identity** tab:
 
 1. Open the **Model** menu and choose **Custom model**.
-2. Type the model ID `openai/gpt-5.4-mini` and click **Use model**.
+2. Type the model ID `moonshotai/kimi-k3.1-pro` and click **Use model**.
 3. Click **Save**, which appears at the bottom of the profile.
 
-> **Note:** `openai/gpt-5.4-mini` costs $0.79125 per 1M input tokens and $4.7475 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** The IDs in the **Model** menu come from PayPerQ's catalog at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models); the `id` field of a catalog entry is the model ID you type. A Goose agent posts its reply in the chat by calling Buzz's `send` tool, so pick a model whose catalog entry lists `tools` in `supported_parameters`.
 
 ### 7. Check the agent's provider and model
 
-On the agent's profile, read the **Identity** tab. It must show **Harness: Goose**, **Provider: OpenAI** and **Model: openai/gpt-5.4-mini**.
+On the agent's profile, read the **Identity** tab. It must show **Harness: Goose**, **Provider: OpenAI** and **Model: moonshotai/kimi-k3.1-pro**.
 
 ![Agent profile showing Goose, OpenAI and the model](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -127,7 +128,7 @@ The setup is complete: Buzz's Goose agent now runs on PayPerQ. Check what each r
 
 **`Couldn't sign in. Sign-in did not finish. Try again.` after clicking I'm new to Buzz.** What happened: the sign-in for a new account did not complete. Likely cause: the sign-in runs in a browser and no browser finished it. Fix: go back, finish the sign-in in a browser, or use **Join with an invite link** and **Use an existing key** as in step 3.
 
-**The chat shows your message but no agent reply appears.** What happened: the model returned plain text without calling Buzz's `send` tool, so nothing was posted to the chat. Likely cause: the selected model does not reliably call tools. Fix: set **Model** to `openai/gpt-5.4-mini` on the agent's profile, click **Save** and start a **New chat**. A conversation that already exists may keep using the model it started with.
+**The chat shows your message but no agent reply appears.** What happened: the model returned plain text without calling Buzz's `send` tool, so nothing was posted to the chat. Likely cause: the selected model does not reliably call tools. Fix: set **Model** to `moonshotai/kimi-k3.1-pro` on the agent's profile, click **Save** and start a **New chat**. A conversation that already exists may keep using the model it started with.
 
 **`Goose's provider rejected its API key or sign-in.` appears in the conversation, or Buzz says Goose is missing an API key.** What happened: Goose could not authenticate with the provider. Likely cause: the key in **Settings → Agent setup → Goose** is missing or has a typo. Fix: open that dialog again, paste `<your PayPerQ API key>` from [ppq.ai/api-docs](https://ppq.ai/api-docs) into **API key** and click **Save defaults**.
 

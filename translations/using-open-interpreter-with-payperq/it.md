@@ -41,7 +41,7 @@ Open Interpreter legge le sue impostazioni da `~/.openinterpreter/config.toml`. 
 
 ```toml
 model_provider = "ppq"
-model = "openai/gpt-oss-20b"
+model = "moonshotai/kimi-k3.1-pro"
 
 [model_providers.ppq]
 name = "PayPerQ"
@@ -52,7 +52,7 @@ wire_api = "chat"
 
 > **Windows:** `~` è la tua cartella utente, quindi questo file è `%USERPROFILE%\.openinterpreter\config.toml`.
 
-> **Nota:** `openai/gpt-oss-20b` è un esempio. Il valore `model` è il campo `id` di una voce nel catalogo completo su [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Il formato del catalogo è diverso da quello di Open Interpreter: copia solo il suo `id` in `model`. Al momento della stesura questo modello costa $0.03165 per 1M di token in ingresso e $0.13715 per 1M di token in uscita; consulta il catalogo per i prezzi aggiornati.
+> **Nota:** `moonshotai/kimi-k3.1-pro` è un esempio. Il valore `model` è il campo `id` di una voce nel catalogo completo su [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models). Il formato del catalogo è diverso da quello di Open Interpreter: copia solo il suo `id` in `model`. Al momento della stesura questo modello costa $0.03165 per 1M di token in ingresso e $0.13715 per 1M di token in uscita; consulta il catalogo per i prezzi aggiornati.
 
 `env_key` indica la variabile d'ambiente da cui Open Interpreter legge la chiave, e `wire_api = "chat"` è l'impostazione indicata nella documentazione per i provider compatibili con OpenAI che usano le chat completions.
 
@@ -84,7 +84,7 @@ Rispondi alle richieste in ordine:
 
 1. **Trust this folder?** Scegli **1. Trust and continue** e premi Invio.
 
-Dovresti arrivare alla schermata principale, la cui intestazione riporta `model:     ppq openai/gpt-oss-20b`.
+Dovresti arrivare alla schermata principale, la cui intestazione riporta `model:     ppq moonshotai/kimi-k3.1-pro`.
 
 ![Schermata principale di Open Interpreter con il provider ppq e il modello](/blog-images/using-open-interpreter-with-payperq/06-main-screen.png)
 
@@ -98,7 +98,7 @@ Digita questo nel prompt e premi Invio:
 /status
 ```
 
-La casella di stato deve mostrare `Model: openai/gpt-oss-20b` e `Model provider: ppq`.
+La casella di stato deve mostrare `Model: moonshotai/kimi-k3.1-pro` e `Model provider: ppq`.
 
 ![L'output di /status con modello e provider](/blog-images/using-open-interpreter-with-payperq/09-status.png)
 

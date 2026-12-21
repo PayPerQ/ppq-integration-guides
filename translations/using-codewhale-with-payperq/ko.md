@@ -52,10 +52,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 모델을 설정하는 명령을 실행하세요.
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **참고:** 이 글을 작성하는 시점에 `qwen/qwen3.7-flash`의 가격은 입력 토큰 100만 개당 $0.03165, 출력 토큰 100만 개당 $0.13715입니다. 현재 가격은 [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
+> **참고:** 이 글을 작성하는 시점에 `moonshotai/kimi-k3.1-pro`의 가격은 입력 토큰 100만 개당 $2.11, 출력 토큰 100만 개당 $10.55입니다. 현재 가격은 [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)에서 확인하세요.
 
 > **참고:** 이는 예시 모델 하나일 뿐입니다. [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)의 카탈로그에는 `id` 필드에 사용할 수 있는 모든 모델 ID가 나와 있으며, Codewhale은 그 ID를 모델 이름으로 받습니다. Codewhale의 에이전트는 도구를 호출하므로 `supported_parameters`에 `tools`가 포함된 모델을 고르세요.
 
@@ -77,7 +77,7 @@ Codewhale이 키를 어떤 출처에서 가져오는지 확인하는 명령을 �
 codewhale auth status --provider openai
 ```
 
-`route: https://api.ppq.ai/v1`, `model: qwen/qwen3.7-flash`, `active source: config`이 표시되고 그 뒤에 키의 마지막 네 글자가 보여야 합니다.
+`route: https://api.ppq.ai/v1`, `model: moonshotai/kimi-k3.1-pro`, `active source: config`이 표시되고 그 뒤에 키의 마지막 네 글자가 보여야 합니다.
 
 ### 5. Codewhale을 시작하고 테스트 프롬프트 보내기
 
@@ -91,13 +91,13 @@ Codewhale이 시작되면 다음 단계를 순서대로 따르세요.
 
 1. **Trust this workspace?** Codewhale이 폴더 안의 지침과 파일을 사용해도 되는지 물으면 **1**(trust and continue)을 누르세요.
    ![작업 공간을 신뢰할지 묻는 Codewhale 화면](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. 입력 상자가 열리고, 그 아래 하단 표시줄에 `OpenAI-compatible · qwen/qwen3.7-flash`가 표시됩니다. 입력 상자에 다음 명령을 입력하고 Enter를 누르세요.
+2. 입력 상자가 열리고, 그 아래 하단 표시줄에 `OpenAI-compatible · moonshotai/kimi-k3.1-pro`가 표시됩니다. 입력 상자에 다음 명령을 입력하고 Enter를 누르세요.
 
    ```text
    /status
    ```
 
-   `Route:` 줄에는 `openai · qwen/qwen3.7-flash`가 표시되어야 합니다.
+   `Route:` 줄에는 `openai · moonshotai/kimi-k3.1-pro`가 표시되어야 합니다.
 
    ![요청 경로를 보여 주는 Codewhale /status 화면](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. 입력 상자에 다음 프롬프트를 입력하고 Enter를 누르세요. `calc.py`는 폴더에 있는 작은 파일로 바꾸세요.

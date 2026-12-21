@@ -66,11 +66,11 @@ npx @deepseek-ai/dsh web --no-open
 4. 在 **Models** 下，点击 **Fetch available models**。此时会打开一个可搜索的 PayPerQ 目录列表，所有模型均已勾选。
 5. 点击 **Deselect all**，在搜索框中输入 `deepseek-v4-flash`，并勾选 `deepseek/deepseek-v4-flash`。
    ![已勾选 deepseek/deepseek-v4-flash 的 Choose models 列表](/blog-images/using-deepseek-harness-with-payperq/10-choose-models.png)
-6. 点击 **Update list**。表单中现在列出了模型 `deepseek/deepseek-v4-flash`（“DeepSeek V4 Flash 0423”）。
+6. 点击 **Update list**。表单中现在列出了模型 `deepseek/deepseek-v4-flash`（“DeepSeek V4 Pro 0423”）。
 7. 点击 **Create provider**。Models 页面会在 DeepSeek API 卡片旁列出带有 **Custom** 标签的 **PayPerQ**。
    ![Models 页面中列出的 PayPerQ](/blog-images/using-deepseek-harness-with-payperq/12-provider-created.png)
 
-> **注意：** 截至撰写时，`deepseek/deepseek-v4-flash` 的价格为每 100 万输入 token $0.09495，每 100 万输出 token $0.1899。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** 截至撰写时，`deepseek/deepseek-v4-flash` 的价格为每 100 万输入 token $0.93703834，每 100 万输出 token $1.591151。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意：** 该模型仅为示例。PayPerQ 的完整模型列表见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。DeepSeek Harness 通过 **Fetch available models** 读取该目录；在其列表中，模型 `id` 是你勾选的模型名称，目录中的 `name` 是模型选择器中显示的标签。你也可以通过 **Add model** 手动添加模型 ID。
 
@@ -84,11 +84,11 @@ npx @deepseek-ai/dsh web --no-open
 
 ### 6. 选择 PayPerQ 模型
 
-点击消息框右下角的 **Select model**。列表中会显示 **PayPerQ** 分组，其中包含 **DeepSeek V4 Flash 0423**。点击它。
+点击消息框右下角的 **Select model**。列表中会显示 **PayPerQ** 分组，其中包含 **DeepSeek V4 Pro 0423**。点击它。
 
 ![显示 PayPerQ 和 DeepSeek V4 Flash 0423 的模型选择器](/blog-images/using-deepseek-harness-with-payperq/14-model-picker.png)
 
-按钮现在显示为 **DeepSeek V4 Flash 0423**。选择一个模型后，它也会成为新会话的默认模型。
+按钮现在显示为 **DeepSeek V4 Pro 0423**。选择一个模型后，它也会成为新会话的默认模型。
 
 ### 7. 发送测试提示
 

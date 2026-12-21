@@ -2,6 +2,7 @@
 title: Using VS Code with GitHub Copilot with PayPerQ
 slug: using-vscode-copilot-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 intro: Chat with pay-per-use PayPerQ models in the Copilot Chat view of Visual Studio Code, using a custom endpoint instead of a GitHub Copilot subscription.
 author: PayPerQ
 tags:
@@ -74,8 +75,8 @@ In the `chatLanguageModels.json` file that just opened, set the three empty valu
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -91,7 +92,7 @@ Save the file with Ctrl+S (Cmd+S on macOS).
 
 ![chatLanguageModels.json with the PayPerQ model](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **Note:** `anthropic/claude-haiku-5.5` is an example. At the time of writing it costs $0.1055 per 1M input tokens and $0.5275 per 1M output tokens; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` is an example. At the time of writing it costs $2.11 per 1M input tokens and $10.55 per 1M output tokens; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** the full catalog at https://api.ppq.ai/v1/models uses a different format. For another model, copy its `id` into the entry's `id` and set `name` to any label. Keep the same `url`. The VS Code docs say agents need models that support tool calling, so pick a model whose `supported_parameters` lists `tools`, and set `toolCalling` to `true`.
 
@@ -101,13 +102,13 @@ Save the file with Ctrl+S (Cmd+S on macOS).
 
 ### 6. Check that the model is listed
 
-Run **Chat: Manage Language Models** from the Command Palette (Ctrl+Shift+P, Cmd+Shift+P on macOS). The list must show **Claude Haiku 5.5** with the **Tools** and **Vision** labels.
+Run **Chat: Manage Language Models** from the Command Palette (Ctrl+Shift+P, Cmd+Shift+P on macOS). The list must show **Kimi K3.1 Pro** with the **Tools** and **Vision** labels.
 
 ![Language Models list showing Claude Haiku 5.5](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. Select the model and send a test prompt
 
-1. Click the model picker in the Chat input (the icon right of **Agent**). Under the **PayPerQ** tab, **Claude Haiku 5.5** is selected.
+1. Click the model picker in the Chat input (the icon right of **Agent**). Under the **PayPerQ** tab, **Kimi K3.1 Pro** is selected.
    ![Model picker with the PayPerQ group](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. Click the Chat input, type the prompt below and press Enter:
 

@@ -2,6 +2,7 @@
 title: Using Open Notebook with PayPerQ
 slug: using-open-notebook-with-payperq
 date: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-open-notebook-with-payperq/cover.jpg
 ogImage: /blog-images/using-open-notebook-with-payperq/cover.jpg
 intro: Run the self-hosted Open Notebook research app on pay-per-use PayPerQ models for chat and embeddings, using its built-in PayPerQ provider.
@@ -100,25 +101,25 @@ In the left sidebar, under **Manage**, click **Models**. Then:
 
 ### 6. Pick the models
 
-Open Notebook needs one **Language** model (chat) and one **Embedding** model (search and Ask). This guide uses `mistralai/mistral-nemo` for chat and `openai/text-embedding-3-small` for embeddings.
+Open Notebook needs one **Language** model (chat) and one **Embedding** model (search and Ask). This guide uses `moonshotai/kimi-k3.1-pro` for chat and `openai/text-embedding-3-small` for embeddings.
 
-> **Note:** `mistralai/mistral-nemo` costs $0.030595 per 1M input tokens and $0.03165 per 1M output tokens at the time of writing, and `openai/text-embedding-3-small` costs $0.022 per 1M input tokens. Both are examples; see [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for the full catalog and current prices (embedding models are listed at [https://api.ppq.ai/v1/models?type=embedding](https://api.ppq.ai/v1/models?type=embedding)). Open Notebook uses the catalog's `id` as the model name.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing, and `openai/text-embedding-3-small` costs $0.022 per 1M input tokens. Both are examples; see [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for the full catalog and current prices (embedding models are listed at [https://api.ppq.ai/v1/models?type=embedding](https://api.ppq.ai/v1/models?type=embedding)). Open Notebook uses the catalog's `id` as the model name.
 
 1. **Open the model list.** On the `Personal` configuration, click **Models**. The **Discover Models - PayPerQ** dialog opens.
 2. **Model Type.** Leave **Language** selected.
-3. **Search.** Type `mistral-nemo` in the search box.
-4. **Tick the model.** Tick `mistralai/mistral-nemo (Mistral Nemo)`, then click **Add (1)**. A "Success" message appears and the model is listed under the configuration.
+3. **Search.** Type `kimi-k3.1-pro` in the search box.
+4. **Tick the model.** Tick `moonshotai/kimi-k3.1-pro (Kimi K3.1 Pro)`, then click **Add (1)**. A "Success" message appears and the model is listed under the configuration.
 5. **Open the list again.** Click **Models** on the configuration.
 6. **Model Type.** Open the dropdown and choose **Embedding**.
 7. **Search.** Type `text-embedding-3-small`.
 8. **Tick the model.** Tick `openai/text-embedding-3-small (Text Embedding 3 Small)`, then click **Add (1)**.
    ![Discover Models dialog with the embedding model ticked](/blog-images/using-open-notebook-with-payperq/14-discover-ticked-embedding.png)
-9. **Assign defaults.** At the top of the page, click **Auto-assign Defaults** in the "Missing required models" notice. **Chat Model** now shows `mistralai/mistral-nemo` and **Embedding Model** shows `openai/text-embedding-3-small`, each tagged `ppq`.
+9. **Assign defaults.** At the top of the page, click **Auto-assign Defaults** in the "Missing required models" notice. **Chat Model** now shows `moonshotai/kimi-k3.1-pro` and **Embedding Model** shows `openai/text-embedding-3-small`, each tagged `ppq`.
    ![Default Model Assignments showing the two PayPerQ models](/blog-images/using-open-notebook-with-payperq/16-defaults-assigned.png)
 
 ### 7. Check the active model
 
-In the left sidebar click **Notebooks**, click **New Notebook**, type a name such as `PPQ test` and click **Create New Notebook**. Click the notebook to open it. In the **Chat with Notebook** panel at the right, the **Model** button at the bottom must show `mistralai/mistral-nemo`.
+In the left sidebar click **Notebooks**, click **New Notebook**, type a name such as `PPQ test` and click **Create New Notebook**. Click the notebook to open it. In the **Chat with Notebook** panel at the right, the **Model** button at the bottom must show `moonshotai/kimi-k3.1-pro`.
 
 ![Chat panel with the model button showing mistralai/mistral-nemo](/blog-images/using-open-notebook-with-payperq/19-notebook-open.png)
 

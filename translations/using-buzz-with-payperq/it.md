@@ -83,16 +83,16 @@ L'agente Goose di Buzz prende il provider del modello e la chiave da **Settings 
 Nel profilo dell'agente, nella scheda **Identity**:
 
 1. Apri il menu **Model** e scegli **Custom model**.
-2. Digita l'ID del modello `openai/gpt-5.4-mini` e fai clic su **Use model**.
+2. Digita l'ID del modello `moonshotai/kimi-k3.1-pro` e fai clic su **Use model**.
 3. Fai clic su **Save**, che compare in fondo al profilo.
 
-> **Nota:** Al momento della stesura, `openai/gpt-5.4-mini` costa $0.79125 per 1M di token in input e $4.7475 per 1M di token in output. Vedi [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) per i prezzi attuali.
+> **Nota:** Al momento della stesura, `moonshotai/kimi-k3.1-pro` costa $2.11 per 1M di token in input e $10.55 per 1M di token in output. Vedi [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) per i prezzi attuali.
 
 > **Nota:** Gli ID nel menu **Model** provengono dal catalogo di PayPerQ su [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models); il campo `id` di una voce del catalogo è l'ID del modello da digitare. Un agente Goose pubblica la propria risposta nella chat chiamando lo strumento `send` di Buzz, quindi scegli un modello la cui voce nel catalogo elenchi `tools` in `supported_parameters`.
 
 ### 7. Controlla il provider e il modello dell'agente
 
-Nel profilo dell'agente, leggi la scheda **Identity**. Deve mostrare **Harness: Goose**, **Provider: OpenAI** e **Model: openai/gpt-5.4-mini**.
+Nel profilo dell'agente, leggi la scheda **Identity**. Deve mostrare **Harness: Goose**, **Provider: OpenAI** e **Model: moonshotai/kimi-k3.1-pro**.
 
 ![Profilo dell'agente con Goose, OpenAI e il modello](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -115,7 +115,7 @@ La configurazione è completa: l'agente Goose di Buzz ora funziona su PayPerQ. C
 
 **`Couldn't sign in. Sign-in did not finish. Try again.` dopo aver fatto clic su I'm new to Buzz.** Che cosa è successo: l'accesso per un nuovo account non è andato a buon fine. Causa probabile: l'accesso avviene in un browser e nessun browser lo ha completato. Soluzione: torna indietro, completa l'accesso in un browser, oppure usa **Join with an invite link** e **Use an existing key** come nel passaggio 3.
 
-**La chat mostra il tuo messaggio ma non compare alcuna risposta dell'agente.** Che cosa è successo: il modello ha restituito testo semplice senza chiamare lo strumento `send` di Buzz, quindi nulla è stato pubblicato nella chat. Causa probabile: il modello selezionato non chiama in modo affidabile gli strumenti. Soluzione: imposta **Model** su `openai/gpt-5.4-mini` nel profilo dell'agente, fai clic su **Save** e avvia una **New chat**. Una conversazione già esistente potrebbe continuare a usare il modello con cui è iniziata.
+**La chat mostra il tuo messaggio ma non compare alcuna risposta dell'agente.** Che cosa è successo: il modello ha restituito testo semplice senza chiamare lo strumento `send` di Buzz, quindi nulla è stato pubblicato nella chat. Causa probabile: il modello selezionato non chiama in modo affidabile gli strumenti. Soluzione: imposta **Model** su `moonshotai/kimi-k3.1-pro` nel profilo dell'agente, fai clic su **Save** e avvia una **New chat**. Una conversazione già esistente potrebbe continuare a usare il modello con cui è iniziata.
 
 **`Goose's provider rejected its API key or sign-in.` compare nella conversazione, oppure Buzz dice che a Goose manca una chiave API.** Che cosa è successo: Goose non è riuscito ad autenticarsi con il provider. Causa probabile: la chiave in **Settings → Agent setup → Goose** manca o contiene un errore di battitura. Soluzione: riapri quella finestra di dialogo, incolla `<your PayPerQ API key>` da [ppq.ai/api-docs](https://ppq.ai/api-docs) in **API key** e fai clic su **Save defaults**.
 

@@ -67,13 +67,13 @@ Zed откроет проект `demo`, и в списке файлов появ
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. Поле скрыто маской, а форма сообщает, что ключ хранится в системной связке ключей, а не в `settings.json`.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![Заполненная форма добавления провайдера, ключ скрыт](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **Остальные поля оставьте как есть.** Прокрутите вниз: по умолчанию в форме отмечены **Supports tools** и **Supports /chat/completions**.
 5. **Нажмите Save Provider.** PayPerQ появится в списке LLM Providers.
    ![Список LLM Providers с PayPerQ](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Примечание:** `deepseek/deepseek-v4-flash` — это пример. В каталоге PayPerQ на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) перечислены все модели, причём в формате, отличающемся от формата Zed: значение `id` из каталога — это **Model Name** в Zed. На момент написания цена составляет $0.09495 за 1 млн входных токенов и $0.1899 за 1 млн выходных токенов; актуальные цены смотрите в каталоге.
+> **Примечание:** `deepseek/deepseek-v4-flash` — это пример. В каталоге PayPerQ на [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) перечислены все модели, причём в формате, отличающемся от формата Zed: значение `id` из каталога — это **Model Name** в Zed. На момент написания цена составляет $2.11 за 1 млн входных токенов и $10.55 за 1 млн выходных токенов; актуальные цены смотрите в каталоге.
 
 > **Примечание:** в документации Zed сказано: «Non-empty environment variables take precedence over keychain values» (непустые переменные окружения имеют приоритет над значениями из связки ключей), а для OpenAI-совместимых провайдеров такая переменная называется как идентификатор провайдера в верхнем регистре плюс `_API_KEY`. Если задана переменная `PAYPERQ_API_KEY`, Zed будет использовать её вместо введённого вами ключа.
 

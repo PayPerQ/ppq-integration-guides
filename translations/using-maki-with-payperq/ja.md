@@ -66,14 +66,14 @@ Makiが番号付きのプロバイダー一覧を表示します。プロンプ�
 作業したいフォルダで次のコマンドを実行します。`-m` には `provider/model-id` を指定します。
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-期待される結果: MakiのターミナルUIが開き、下部のステータスバーの末尾に `payperq/upstage/solar-mini-4-5` が表示されます。
+期待される結果: MakiのターミナルUIが開き、下部のステータスバーの末尾に `payperq/moonshotai/kimi-k3.1-pro` が表示されます。
 
-> **注意:** `upstage/solar-mini-4-5` は一例です。執筆時点の料金は、入力100万トークンあたり $0.01055、出力100万トークンあたり $0.0422 です。最新の料金とモデルカタログ全体は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
+> **注意:** `moonshotai/kimi-k3.1-pro` は一例です。執筆時点の料金は、入力100万トークンあたり $2.11、出力100万トークンあたり $10.55 です。最新の料金とモデルカタログ全体は [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) をご覧ください。
 
-> **注意:** Makiでは、モデルを「自分で付けたプロバイダー名」と、[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) のカタログにある `id` を組み合わせて指定します。たとえばカタログのエントリ `upstage/solar-mini-4-5` は `payperq/upstage/solar-mini-4-5` になります。ログインで `discover_models = true` が設定されるため、自分でモデル一覧を用意しなくても、Makiは `/model` にカタログのモデルを一覧表示します。
+> **注意:** Makiでは、モデルを「自分で付けたプロバイダー名」と、[api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) のカタログにある `id` を組み合わせて指定します。たとえばカタログのエントリ `moonshotai/kimi-k3.1-pro` は `payperq/moonshotai/kimi-k3.1-pro` になります。ログインで `discover_models = true` が設定されるため、自分でモデル一覧を用意しなくても、Makiは `/model` にカタログのモデルを一覧表示します。
 
 ### 5. プロバイダーとモデルを確認する
 
@@ -83,7 +83,7 @@ Makiのプロンプトに次のように入力してEnterを押します。モ�
 /model
 ```
 
-期待される結果: `Custom (payperq)` という形式のエントリが並んだ一覧が表示され、`upstage/solar-mini-4-5` の横に `●` が付いています。
+期待される結果: `Custom (payperq)` という形式のエントリが並んだ一覧が表示され、`moonshotai/kimi-k3.1-pro` の横に `●` が付いています。
 
 ![有効なPayPerQモデルにマークが付いたモデルピッカー](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

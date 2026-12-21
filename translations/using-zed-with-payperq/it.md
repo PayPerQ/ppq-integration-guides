@@ -67,13 +67,13 @@ Apri la command palette, esegui **`agent: open settings`** e compila le schermat
    - **Provider Name:** `PayPerQ`
    - **API URL:** `https://api.ppq.ai/v1`
    - **API Key:** `<your PayPerQ API key>`. Il campo è mascherato e il modulo indica che la chiave viene salvata nel portachiavi di sistema, non in `settings.json`.
-   - **Model Name:** `deepseek/deepseek-v4-flash`
+   - **Model Name:** `moonshotai/kimi-k3.1-pro`
    ![Modulo del provider compilato, chiave mascherata](/blog-images/using-zed-with-payperq/05-add-provider-form-filled.png)
 4. **Lascia invariati gli altri campi.** Scorri in basso: tra i valori predefiniti del modulo risultano selezionate le opzioni **Supports tools** e **Supports /chat/completions**.
 5. **Fai clic su Save Provider.** PayPerQ ora compare nell'elenco LLM Providers.
    ![Elenco LLM Providers con PayPerQ](/blog-images/using-zed-with-payperq/07-provider-saved.png)
 
-> **Nota:** `deepseek/deepseek-v4-flash` è solo un esempio. Il catalogo di PayPerQ su [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) elenca tutti i modelli, in un formato diverso da quello di Zed: il valore `id` del catalogo corrisponde al **Model Name** di Zed. Al momento della stesura il prezzo è $0.09495 per 1M di token in input e $0.1899 per 1M di token in output; consulta il catalogo per i prezzi aggiornati.
+> **Nota:** `deepseek/deepseek-v4-flash` è solo un esempio. Il catalogo di PayPerQ su [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) elenca tutti i modelli, in un formato diverso da quello di Zed: il valore `id` del catalogo corrisponde al **Model Name** di Zed. Al momento della stesura il prezzo è $2.11 per 1M di token in input e $10.55 per 1M di token in output; consulta il catalogo per i prezzi aggiornati.
 
 > **Nota:** la documentazione di Zed afferma che "Non-empty environment variables take precedence over keychain values" (le variabili d'ambiente non vuote hanno la precedenza sui valori del portachiavi) e che, per i provider compatibili con OpenAI, la variabile è l'ID del provider in maiuscolo più `_API_KEY`. Se è impostata una variabile `PAYPERQ_API_KEY`, Zed la usa al posto della chiave che hai inserito.
 

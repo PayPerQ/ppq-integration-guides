@@ -2,6 +2,7 @@
 title: Using CyberStrike with PayPerQ
 slug: using-cyberstrike-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-cyberstrike-with-payperq/cover.jpg
 ogImage: /blog-images/using-cyberstrike-with-payperq/cover.jpg
 intro: Run the CyberStrike terminal pentesting agent on pay-per-use PayPerQ models, with PayPerQ added as a custom provider in CyberStrike's own config.
@@ -59,11 +60,11 @@ Then create the file `~/.config/cyberstrike/cyberstrike.json` with this content:
       "name": "PayPerQ",
       "api": "https://api.ppq.ai",
       "models": {
-        "openai/gpt-oss-20b": { "name": "GPT-OSS 20B" }
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" }
       }
     }
   },
-  "model": "payperq/openai/gpt-oss-20b"
+  "model": "payperq/moonshotai/kimi-k3.1-pro"
 }
 ```
 
@@ -71,7 +72,7 @@ Then create the file `~/.config/cyberstrike/cyberstrike.json` with this content:
 
 The `api` field is the base URL and makes CyberStrike load `payperq` as a provider. `payperq` is the provider ID you will enter again in step 4. The key under `models` is the model ID from the catalog, and `"model"` selects it as the default in the form `provider-id/model-id`.
 
-> **Note:** `openai/gpt-oss-20b` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. Prices change; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. Prices change; see [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** The models list is an example. The full catalog is at [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), and its format is different from CyberStrike's: the catalog's `id` is the key you put under `models` (and the `provider-id/model-id` value).
 
@@ -108,9 +109,9 @@ Run a command to start the TUI:
 cyberstrike
 ```
 
-The input box opens and the line under it reads `Cyberstrike  GPT-OSS 20B PayPerQ`. CyberStrike has loaded the default model from your config.
+The input box opens and the line under it reads `Cyberstrike  Kimi K3.1 Pro PayPerQ`. CyberStrike has loaded the default model from your config.
 
-Type `/models` and press Enter. The "Select model" dialog opens and lists `GPT-OSS 20B` under the `PayPerQ` group. Press Esc to close it.
+Type `/models` and press Enter. The "Select model" dialog opens and lists `Kimi K3.1 Pro` under the `PayPerQ` group. Press Esc to close it.
 
 ![Select model dialog with the PayPerQ group](/blog-images/using-cyberstrike-with-payperq/12-models.png)
 
@@ -122,7 +123,7 @@ In the input box, type this prompt and press Enter:
 Reply with the word OK
 ```
 
-The model answers `OK`, and the line under the answer shows `Cyberstrike · openai/gpt-oss-20b`.
+The model answers `OK`, and the line under the answer shows `Cyberstrike · moonshotai/kimi-k3.1-pro`.
 
 ![CyberStrike answering OK through PayPerQ](/blog-images/using-cyberstrike-with-payperq/13-test-prompt.png)
 

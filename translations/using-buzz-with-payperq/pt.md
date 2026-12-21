@@ -83,16 +83,16 @@ O agente Goose do Buzz obtém o provedor de modelo e a chave em **Settings → A
 No perfil do agente, na aba **Identity**:
 
 1. Abra o menu **Model** e escolha **Custom model**.
-2. Digite o ID do modelo `openai/gpt-5.4-mini` e clique em **Use model**.
+2. Digite o ID do modelo `moonshotai/kimi-k3.1-pro` e clique em **Use model**.
 3. Clique em **Save**, que aparece na parte inferior do perfil.
 
-> **Nota:** `openai/gpt-5.4-mini` custa $0.79125 por 1M de tokens de entrada e $4.7475 por 1M de tokens de saída no momento em que este guia foi escrito. Veja [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para os preços atuais.
+> **Nota:** `moonshotai/kimi-k3.1-pro` custa $2.11 por 1M de tokens de entrada e $10.55 por 1M de tokens de saída no momento em que este guia foi escrito. Veja [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) para os preços atuais.
 
 > **Nota:** Os IDs no menu **Model** vêm do catálogo do PayPerQ em [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models); o campo `id` de uma entrada do catálogo é o ID de modelo que você digita. Um agente Goose publica sua resposta no chat chamando a ferramenta `send` do Buzz, então escolha um modelo cuja entrada no catálogo liste `tools` em `supported_parameters`.
 
 ### 7. Verificar o provedor e o modelo do agente
 
-No perfil do agente, leia a aba **Identity**. Ela deve mostrar **Harness: Goose**, **Provider: OpenAI** e **Model: openai/gpt-5.4-mini**.
+No perfil do agente, leia a aba **Identity**. Ela deve mostrar **Harness: Goose**, **Provider: OpenAI** e **Model: moonshotai/kimi-k3.1-pro**.
 
 ![Perfil do agente mostrando Goose, OpenAI e o modelo](/blog-images/using-buzz-with-payperq/54-profile-gpt-5.4-mini-saved.png)
 
@@ -115,7 +115,7 @@ A configuração está completa: o agente Goose do Buzz agora roda no PayPerQ. C
 
 **`Couldn't sign in. Sign-in did not finish. Try again.` depois de clicar em I'm new to Buzz.** O que aconteceu: o login de uma nova conta não foi concluído. Causa provável: o login roda em um navegador e nenhum navegador o concluiu. Correção: volte, conclua o login em um navegador ou use **Join with an invite link** e **Use an existing key** como na etapa 3.
 
-**O chat mostra sua mensagem, mas nenhuma resposta do agente aparece.** O que aconteceu: o modelo retornou texto simples sem chamar a ferramenta `send` do Buzz, então nada foi publicado no chat. Causa provável: o modelo selecionado não chama ferramentas de forma confiável. Correção: defina **Model** como `openai/gpt-5.4-mini` no perfil do agente, clique em **Save** e inicie um **New chat**. Uma conversa que já existe pode continuar usando o modelo com que começou.
+**O chat mostra sua mensagem, mas nenhuma resposta do agente aparece.** O que aconteceu: o modelo retornou texto simples sem chamar a ferramenta `send` do Buzz, então nada foi publicado no chat. Causa provável: o modelo selecionado não chama ferramentas de forma confiável. Correção: defina **Model** como `moonshotai/kimi-k3.1-pro` no perfil do agente, clique em **Save** e inicie um **New chat**. Uma conversa que já existe pode continuar usando o modelo com que começou.
 
 **`Goose's provider rejected its API key or sign-in.` aparece na conversa, ou o Buzz avisa que falta ao Goose uma chave de API.** O que aconteceu: o Goose não conseguiu se autenticar no provedor. Causa provável: a chave em **Settings → Agent setup → Goose** está ausente ou tem um erro de digitação. Correção: abra essa caixa de diálogo de novo, cole `<your PayPerQ API key>` de [ppq.ai/api-docs](https://ppq.ai/api-docs) em **API key** e clique em **Save defaults**.
 

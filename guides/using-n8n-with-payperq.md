@@ -2,6 +2,7 @@
 title: Using n8n with PayPerQ
 slug: using-n8n-with-payperq
 date: 2026-12-03
+updated: 2026-12-21
 image: /blog-images/using-n8n-with-payperq/cover.jpg
 ogImage: /blog-images/using-n8n-with-payperq/cover.jpg
 intro: Run n8n's AI workflows on pay-per-use PayPerQ models instead of a subscription, by pointing n8n's Custom Endpoint Chat Model at the PayPerQ API.
@@ -79,12 +80,12 @@ In the **Custom Endpoint Chat Model** window, click **Connect to Custom Model En
 In the same node window, leave **Model** on **By ID** and type this model ID in the field:
 
 ```
-upstage/solar-mini-4-5
+moonshotai/kimi-k3.1-pro
 ```
 
 ![Model ID entered in the Custom Endpoint Chat Model node](/blog-images/using-n8n-with-payperq/25-model-entered.png)
 
-> **Note:** Solar Mini 4.5 costs $0.01055 per 1M input tokens and $0.0422 per 1M output tokens at the time of writing. See [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** Kimi K3.1 Pro costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** this is one example. Any ID from the full catalog at [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) can go in the **Model** field; type the catalog's `id` value exactly, including the part before the slash.
 

@@ -66,14 +66,14 @@ Beklenen sonuç: Maki `✓ Configured: payperq`, `https://api.ppq.ai/v1` uç nok
 Çalışmak istediğiniz klasörde şu komutu çalıştırın. `-m` seçeneği `provider/model-id` değerini alır:
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-Beklenen sonuç: Maki terminal arayüzü açılır ve alttaki durum çubuğu `payperq/upstage/solar-mini-4-5` ile biter.
+Beklenen sonuç: Maki terminal arayüzü açılır ve alttaki durum çubuğu `payperq/moonshotai/kimi-k3.1-pro` ile biter.
 
-> **Not:** `upstage/solar-mini-4-5` bir örnektir. Yazım sırasında 1M girdi tokeni başına $0.01055, 1M çıktı tokeni başına $0.0422 maliyeti vardır; güncel fiyatlar ve tam model kataloğu için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` bir örnektir. Yazım sırasında 1M girdi tokeni başına $2.11, 1M çıktı tokeni başına $10.55 maliyeti vardır; güncel fiyatlar ve tam model kataloğu için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
-> **Not:** Maki bir modeli, seçtiğiniz sağlayıcı adı ile [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki katalog `id` değerinin birleşimi olarak yazar; dolayısıyla `upstage/solar-mini-4-5` katalog girdisi `payperq/upstage/solar-mini-4-5` olur. Login `discover_models = true` ayarını yapar; böylece Maki, kendi model listenizi oluşturmanıza gerek kalmadan kataloğun modellerini `/model` içinde listeler.
+> **Not:** Maki bir modeli, seçtiğiniz sağlayıcı adı ile [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresindeki katalog `id` değerinin birleşimi olarak yazar; dolayısıyla `moonshotai/kimi-k3.1-pro` katalog girdisi `payperq/moonshotai/kimi-k3.1-pro` olur. Login `discover_models = true` ayarını yapar; böylece Maki, kendi model listenizi oluşturmanıza gerek kalmadan kataloğun modellerini `/model` içinde listeler.
 
 ### 5. Sağlayıcıyı ve modeli denetleyin
 
@@ -83,7 +83,7 @@ Beklenen sonuç: Maki terminal arayüzü açılır ve alttaki durum çubuğu `pa
 /model
 ```
 
-Beklenen sonuç: girdileri `Custom (payperq)` biçiminde olan bir liste ve `upstage/solar-mini-4-5` yanında bir `●` işareti.
+Beklenen sonuç: girdileri `Custom (payperq)` biçiminde olan bir liste ve `moonshotai/kimi-k3.1-pro` yanında bir `●` işareti.
 
 ![Etkin PayPerQ modelinin işaretlendiği model seçici](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

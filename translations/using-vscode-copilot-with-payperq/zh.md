@@ -64,8 +64,8 @@ sudo apt install ./<file>.deb
 		"apiType": "chat-completions",
 		"models": [
 			{
-				"id": "anthropic/claude-haiku-5.5",
-				"name": "Claude Haiku 5.5",
+				"id": "moonshotai/kimi-k3.1-pro",
+				"name": "Kimi K3.1 Pro",
 				"url": "https://api.ppq.ai/v1/chat/completions",
 				"toolCalling": true,
 				"vision": true,
@@ -81,7 +81,7 @@ sudo apt install ./<file>.deb
 
 ![包含 PayPerQ 模型的 chatLanguageModels.json](/blog-images/using-vscode-copilot-with-payperq/10-chatLanguageModels-json-filled.png)
 
-> **注意：** `anthropic/claude-haiku-5.5` 只是一个示例。撰写本文时，其价格为每 100 万输入 token $0.1055，每 100 万输出 token $0.5275；最新价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意：** `moonshotai/kimi-k3.1-pro` 只是一个示例。撰写本文时，其价格为每 100 万输入 token $2.11，每 100 万输出 token $10.55；最新价格请查看 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 > **注意：** 完整目录 https://api.ppq.ai/v1/models 使用的是另一种格式。若要使用其他模型，请将其 `id` 复制到条目的 `id` 中，并将 `name` 设置为任意标签。`url` 保持不变。VS Code 文档指出，智能体需要支持工具调用（tool calling）的模型，因此请选择 `supported_parameters` 中列有 `tools` 的模型，并将 `toolCalling` 设置为 `true`。
 
@@ -91,13 +91,13 @@ sudo apt install ./<file>.deb
 
 ### 6. 检查模型是否已列出
 
-在命令面板中运行 **Chat: Manage Language Models**（Ctrl+Shift+P，macOS 上为 Cmd+Shift+P）。列表中必须显示带有 **Tools** 和 **Vision** 标签的 **Claude Haiku 5.5**。
+在命令面板中运行 **Chat: Manage Language Models**（Ctrl+Shift+P，macOS 上为 Cmd+Shift+P）。列表中必须显示带有 **Tools** 和 **Vision** 标签的 **Kimi K3.1 Pro**。
 
 ![显示 Claude Haiku 5.5 的 Language Models 列表](/blog-images/using-vscode-copilot-with-payperq/11-language-models-list.png)
 
 ### 7. 选择模型并发送测试提示
 
-1. 点击 Chat 输入框中的模型选择器（**Agent** 右侧的图标）。在 **PayPerQ** 标签下，**Claude Haiku 5.5** 处于选中状态。
+1. 点击 Chat 输入框中的模型选择器（**Agent** 右侧的图标）。在 **PayPerQ** 标签下，**Kimi K3.1 Pro** 处于选中状态。
    ![带有 PayPerQ 分组的模型选择器](/blog-images/using-vscode-copilot-with-payperq/12-model-picker-payperq.png)
 2. 点击 Chat 输入框，输入下面的提示并按 Enter：
 

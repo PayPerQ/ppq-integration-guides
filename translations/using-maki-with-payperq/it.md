@@ -66,14 +66,14 @@ Risultato atteso: Maki stampa `✓ Configured: payperq`, l'endpoint `https://api
 Esegui questo comando nella cartella in cui vuoi lavorare. `-m` accetta `provider/model-id`:
 
 ```bash
-maki -m payperq/upstage/solar-mini-4-5
+maki -m payperq/moonshotai/kimi-k3.1-pro
 ```
 
-Risultato atteso: si apre l'interfaccia da terminale di Maki e la barra di stato in basso termina con `payperq/upstage/solar-mini-4-5`.
+Risultato atteso: si apre l'interfaccia da terminale di Maki e la barra di stato in basso termina con `payperq/moonshotai/kimi-k3.1-pro`.
 
-> **Nota:** `upstage/solar-mini-4-5` è un esempio. Al momento della stesura costa $0.01055 per 1M di token in ingresso e $0.0422 per 1M di token in uscita; consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) per i prezzi aggiornati e il catalogo completo dei modelli.
+> **Nota:** `moonshotai/kimi-k3.1-pro` è un esempio. Al momento della stesura costa $2.11 per 1M di token in ingresso e $10.55 per 1M di token in uscita; consulta [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) per i prezzi aggiornati e il catalogo completo dei modelli.
 
-> **Nota:** Maki scrive un modello come il nome del provider che hai scelto più il `id` del catalogo da [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), quindi la voce di catalogo `upstage/solar-mini-4-5` diventa `payperq/upstage/solar-mini-4-5`. Il login imposta `discover_models = true`, quindi Maki elenca i modelli del catalogo in `/model` senza bisogno di un tuo elenco di modelli.
+> **Nota:** Maki scrive un modello come il nome del provider che hai scelto più il `id` del catalogo da [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models), quindi la voce di catalogo `moonshotai/kimi-k3.1-pro` diventa `payperq/moonshotai/kimi-k3.1-pro`. Il login imposta `discover_models = true`, quindi Maki elenca i modelli del catalogo in `/model` senza bisogno di un tuo elenco di modelli.
 
 ### 5. Verifica provider e modello
 
@@ -83,7 +83,7 @@ Digita questo nel prompt di Maki e premi Invio. Apre il selettore dei modelli:
 /model
 ```
 
-Risultato atteso: un elenco le cui voci hanno la forma `Custom (payperq)`, con un `●` accanto a `upstage/solar-mini-4-5`.
+Risultato atteso: un elenco le cui voci hanno la forma `Custom (payperq)`, con un `●` accanto a `moonshotai/kimi-k3.1-pro`.
 
 ![Selettore dei modelli con il modello PayPerQ attivo contrassegnato](/blog-images/using-maki-with-payperq/22-model-list-with-flag.png)
 

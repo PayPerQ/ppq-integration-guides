@@ -68,9 +68,9 @@ version: 0.0.1
 schema: v1
 
 models:
-  - name: Mistral Nemo
+  - name: Kimi K3.1 Pro
     provider: openai
-    model: mistralai/mistral-nemo
+    model: moonshotai/kimi-k3.1-pro
     apiBase: https://api.ppq.ai/v1
     apiKey: ${{ secrets.PPQ_API_KEY }}
 ```
@@ -79,7 +79,7 @@ models:
 
 `provider: openai` ile `apiBase` birlikte, Continue'nun OpenAI API uyumlu bir sağlayıcıyı kullanmak için belgelenmiş yöntemidir. `model` PayPerQ kataloğundaki model kimliğidir, `name` ise Continue'nun gösterdiği etikettir.
 
-> **Not:** `mistralai/mistral-nemo` modelinin maliyeti, yazım sırasında 1M girdi token'ı başına $0.030595 ve 1M çıktı token'ı başına $0.03165 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
+> **Not:** `moonshotai/kimi-k3.1-pro` modelinin maliyeti, yazım sırasında 1M girdi token'ı başına $2.11 ve 1M çıktı token'ı başına $10.55 tutarındadır. Güncel fiyatlar için [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) adresine bakın.
 
 ### 5. Bir model seçin
 
@@ -99,7 +99,7 @@ Ardından Continue'yu yapılandırma dosyanızla başlatın:
 cn --config ~/.continue/config.yaml
 ```
 
-Continue başlığı açılır ve `Config: PayPerQ` ile `Model: Mistral Nemo` gösterilir.
+Continue başlığı açılır ve `Config: PayPerQ` ile `Model: Kimi K3.1 Pro` gösterilir.
 
 ![Continue CLI, PayPerQ yapılandırmasıyla başlatıldı](/blog-images/using-continue-with-payperq/06-cn-mistral-nemo.png)
 
@@ -107,7 +107,7 @@ Continue başlığı açılır ve `Config: PayPerQ` ile `Model: Mistral Nemo` g�
 
 ### 7. Etkin modeli kontrol edin
 
-Continue isteminde **/model** yazın ve Enter'a basın. Listede `Mistral Nemo ✔` görünür. Kapatmak için Esc'ye basın.
+Continue isteminde **/model** yazın ve Enter'a basın. Listede `Kimi K3.1 Pro ✔` görünür. Kapatmak için Esc'ye basın.
 
 ![Mistral Nemo'yu gösteren /model listesi](/blog-images/using-continue-with-payperq/08-slash-model.png)
 
@@ -131,7 +131,7 @@ Kurulum tamamlandı: Continue artık istemlerinizi PayPerQ'ya gönderiyor. Her i
 
 **`cn` başlatılırken `To get started, enter your Anthropic API key.` görünüyor.** Ne oldu: `cn`, PayPerQ yapılandırmanızı yüklemek yerine ilk çalıştırma istemini başlattı. Olası neden: Yalın `cn` komutunu çalıştırdınız. Çözüm: Ctrl+C'ye basın, ardından `cn --config ~/.continue/config.yaml` ile başlatın.
 
-**Başlığın altında `Model Capability Warning` ("not recommended for use with cn").** Ne oldu: `cn`, `config.yaml` içindeki modeli, sınırlı akıl yürütme ve araç çağırma yeteneği nedeniyle önerilmeyen olarak işaretledi. Olası neden: Küçük bir model seçildi (bu uyarı `upstage/solar-mini-4-5` için görüldü). Çözüm: `config.yaml` içinde `mistralai/mistral-nemo` gibi başka bir model seçin.
+**Başlığın altında `Model Capability Warning` ("not recommended for use with cn").** Ne oldu: `cn`, `config.yaml` içindeki modeli, sınırlı akıl yürütme ve araç çağırma yeteneği nedeniyle önerilmeyen olarak işaretledi. Olası neden: Küçük bir model seçildi (bu uyarı `upstage/solar-mini-4-5` için görüldü). Çözüm: `config.yaml` içinde `moonshotai/kimi-k3.1-pro` gibi başka bir model seçin.
 
 **Bir istek 401 veya "Invalid API key" hatasıyla başarısız oluyor.** Ne oldu: PayPerQ anahtarı reddetti. Olası neden: `~/.continue/.env` içindeki anahtarda yazım hatası veya fazladan karakterler var ya da Continue'nun önce okuduğu bir kaynakta (çalışma alanındaki `.env`, çalışma alanındaki `.continue/.env` veya işlem ortamınız) tanımlı bir `PPQ_API_KEY` onu geçersiz kılıyor. Çözüm: Anahtarı [ppq.ai/api-docs](https://ppq.ai/api-docs) adresinden yeniden kopyalayın ve diğer `PPQ_API_KEY` tanımlarını kaldırın veya düzeltin.
 

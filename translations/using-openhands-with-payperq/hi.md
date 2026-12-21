@@ -75,7 +75,7 @@ The PayPerQ test file says: pineapple-42
 3. **Set up your LLM.** फ़ॉर्म **Basic** टैब पर खुलता है। **Advanced** टैब पर क्लिक करें।
    ![Advanced टैब चुनी हुई Set up your LLM स्क्रीन](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication.** **API key** रहने दें।
-5. **Custom Model.** टेक्स्ट को `openai/upstage/solar-mini-4-5` से बदलें।
+5. **Custom Model.** टेक्स्ट को `openai/moonshotai/kimi-k3.1-pro` से बदलें।
 6. **Base URL.** `https://api.ppq.ai/v1` टाइप करें।
 7. **API Key.** `<your PayPerQ API key>` पेस्ट करें। फ़ील्ड में कुंजी नहीं, बिंदु दिखते हैं।
    ![PayPerQ मॉडल, बेस URL और मास्क की गई API कुंजी के साथ भरा हुआ Advanced टैब](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ The PayPerQ test file says: pineapple-42
 
 ![Agent Canvas की होम स्क्रीन](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **नोट:** मॉडल ID के दो भाग हैं। `openai/` Agent Canvas को बताता है कि उसे OpenAI-संगत एंडपॉइंट से बात करनी है। `upstage/solar-mini-4-5` [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर PayPerQ कैटलॉग में मॉडल का `id` है।
+> **नोट:** मॉडल ID के दो भाग हैं। `openai/` Agent Canvas को बताता है कि उसे OpenAI-संगत एंडपॉइंट से बात करनी है। `moonshotai/kimi-k3.1-pro` [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) पर PayPerQ कैटलॉग में मॉडल का `id` है।
 
-> **नोट:** कैटलॉग JSON में, `id` फ़ील्ड वह हिस्सा है जो `openai/` के बाद आता है; `pricing` और `supported_parameters` फ़ील्ड जाँचें। `solar-mini-4-5` एक उदाहरण है; कैटलॉग का कोई भी मॉडल जिसके `supported_parameters` में `tools` सूचीबद्ध हो, उसी तरह इस्तेमाल किया जा सकता है।
+> **नोट:** कैटलॉग JSON में, `id` फ़ील्ड वह हिस्सा है जो `openai/` के बाद आता है; `pricing` और `supported_parameters` फ़ील्ड जाँचें। `kimi-k3.1-pro` एक उदाहरण है; कैटलॉग का कोई भी मॉडल जिसके `supported_parameters` में `tools` सूचीबद्ध हो, उसी तरह इस्तेमाल किया जा सकता है।
 
-> **नोट:** लेखन के समय, `upstage/solar-mini-4-5` की कीमत प्रति 1M इनपुट टोकन $0.01055 और प्रति 1M आउटपुट टोकन $0.0422 है। मौजूदा कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
+> **नोट:** लेखन के समय, `moonshotai/kimi-k3.1-pro` की कीमत प्रति 1M इनपुट टोकन $2.11 और प्रति 1M आउटपुट टोकन $10.55 है। मौजूदा कीमतों के लिए [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) देखें।
 
 ### 6. वर्कस्पेस चुनें
 
@@ -109,7 +109,7 @@ The PayPerQ test file says: pineapple-42
 
 ### 7. सक्रिय मॉडल जाँचें
 
-संदेश बॉक्स के अंदर मॉडल के नाम (`solar-mini-4-5`) पर क्लिक करें। एक मेनू खुलता है जिसके दाईं ओर **LLM PROFILE** होता है। उसमें `solar-mini-4-5` सूचीबद्ध होना चाहिए, उसके नीचे `openai/upstage/solar-mini-4-5` और एक चेक मार्क के साथ।
+संदेश बॉक्स के अंदर मॉडल के नाम (`kimi-k3.1-pro`) पर क्लिक करें। एक मेनू खुलता है जिसके दाईं ओर **LLM PROFILE** होता है। उसमें `kimi-k3.1-pro` सूचीबद्ध होना चाहिए, उसके नीचे `openai/moonshotai/kimi-k3.1-pro` और एक चेक मार्क के साथ।
 
 ![openai/upstage/solar-mini-4-5 के साथ solar-mini-4-5 प्रोफ़ाइल दिखाता मॉडल मेनू](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Read the file hello.txt and tell me exactly what it says.
 
 **स्टार्टअप कहता है कि पोर्ट 8000 पहले से उपयोग में है।** क्या हुआ: कोई दूसरा प्रोग्राम उस पोर्ट का उपयोग कर रहा है। समाधान: `agent-canvas --port 3000` चलाएँ और `http://localhost:3000` खोलें।
 
-**एजेंट के उत्तर देने से पहले बातचीत ऑथेंटिकेशन या मॉडल त्रुटि के साथ विफल हो जाती है।** क्या हुआ: LLM प्रोफ़ाइल ने ऐसा अनुरोध भेजा जिसे PayPerQ या Agent Canvas ने अस्वीकार कर दिया। संभावित कारण: API कुंजी गायब है या गलत टाइप हुई है, मॉडल ID `openai/` से शुरू नहीं होती, या Base URL गलत है। समाधान: **Agents** खोलें, `default` प्रोफ़ाइल पर **Edit** क्लिक करें, LLM प्रोफ़ाइल के पास पेंसिल पर क्लिक करें और **Custom Model** (`openai/upstage/solar-mini-4-5`), **Base URL** (`https://api.ppq.ai/v1`) तथा [ppq.ai/api-docs](https://ppq.ai/api-docs) से ली गई कुंजी जाँचें। सेव करने के बाद नई बातचीत शुरू करें।
+**एजेंट के उत्तर देने से पहले बातचीत ऑथेंटिकेशन या मॉडल त्रुटि के साथ विफल हो जाती है।** क्या हुआ: LLM प्रोफ़ाइल ने ऐसा अनुरोध भेजा जिसे PayPerQ या Agent Canvas ने अस्वीकार कर दिया। संभावित कारण: API कुंजी गायब है या गलत टाइप हुई है, मॉडल ID `openai/` से शुरू नहीं होती, या Base URL गलत है। समाधान: **Agents** खोलें, `default` प्रोफ़ाइल पर **Edit** क्लिक करें, LLM प्रोफ़ाइल के पास पेंसिल पर क्लिक करें और **Custom Model** (`openai/moonshotai/kimi-k3.1-pro`), **Base URL** (`https://api.ppq.ai/v1`) तथा [ppq.ai/api-docs](https://ppq.ai/api-docs) से ली गई कुंजी जाँचें। सेव करने के बाद नई बातचीत शुरू करें।
 
-**`LLM Provider NOT provided`।** क्या हुआ: मॉडल के नाम में प्रोवाइडर की जानकारी नहीं है। संभावित कारण: **Custom Model** में `openai/` प्रीफ़िक्स नहीं है। समाधान: इसे `openai/` के बाद PayPerQ मॉडल ID पर सेट करें, उदाहरण के लिए `openai/upstage/solar-mini-4-5`।
+**`LLM Provider NOT provided`।** क्या हुआ: मॉडल के नाम में प्रोवाइडर की जानकारी नहीं है। संभावित कारण: **Custom Model** में `openai/` प्रीफ़िक्स नहीं है। समाधान: इसे `openai/` के बाद PayPerQ मॉडल ID पर सेट करें, उदाहरण के लिए `openai/moonshotai/kimi-k3.1-pro`।
 
 ## समस्याएँ?
 

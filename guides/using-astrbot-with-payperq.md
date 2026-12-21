@@ -2,6 +2,7 @@
 title: Using AstrBot with PayPerQ
 slug: using-astrbot-with-payperq
 date: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-astrbot-with-payperq/cover.jpg
 ogImage: /blog-images/using-astrbot-with-payperq/cover.jpg
 intro: "Run your own AstrBot chatbot on pay-per-use PayPerQ models instead of a subscription: add PayPerQ as an OpenAI-compatible provider in the AstrBot WebUI and chat with it."
@@ -100,26 +101,26 @@ The provider source form is now filled in and ready for **Save And Fetch Models*
 
 Click **Save And Fetch Models**. The **Available Models** count shows the models PayPerQ returned.
 
-Type `mistralai/mistral-nemo` in **Search models or ID**, then click the `+` beside it in **Available Models**. An **Add payperq/mistralai/mistral-nemo** dialog opens with **Enable** switched on and **Text** and **Tool use** ticked. Click **Save**.
+Type `moonshotai/kimi-k3.1-pro` in **Search models or ID**, then click the `+` beside it in **Available Models**. An **Add payperq/moonshotai/kimi-k3.1-pro** dialog opens with **Enable** switched on and **Text** and **Tool use** ticked. Click **Save**.
 
 ![Add model dialog for mistralai/mistral-nemo](/blog-images/using-astrbot-with-payperq/18-model-add-dialog.png)
 
-> **Note:** `mistralai/mistral-nemo` is the example model for this guide. At the time of writing it costs $0.030595 per 1M input tokens and $0.03165 per 1M output tokens. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model list; any model ID from that list can be added the same way. The catalog lists plain IDs such as `mistralai/mistral-nemo`; AstrBot shows them as `payperq/mistralai/mistral-nemo`, with your provider ID in front.
+> **Note:** `moonshotai/kimi-k3.1-pro` is the example model for this guide. At the time of writing it costs $2.11 per 1M input tokens and $10.55 per 1M output tokens. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model list; any model ID from that list can be added the same way. The catalog lists plain IDs such as `moonshotai/kimi-k3.1-pro`; AstrBot shows them as `payperq/moonshotai/kimi-k3.1-pro`, with your provider ID in front.
 
-The model now appears under **Configured Models** as `payperq/mistralai/mistral-nemo`.
+The model now appears under **Configured Models** as `payperq/moonshotai/kimi-k3.1-pro`.
 
 Next, tell AstrBot to use it for chat:
 
 1. In the sidebar, click **Config** and keep **Default Configuration** selected at the top.
-2. Under **AI**, on the **Model** tab, open the **Chat Model** dropdown (it shows **Not selected**) and choose `payperq/mistralai/mistral-nemo`.
+2. Under **AI**, on the **Model** tab, open the **Chat Model** dropdown (it shows **Not selected**) and choose `payperq/moonshotai/kimi-k3.1-pro`.
 3. Click the round **Save Configuration** button at the bottom right of the page. A green confirmation appears.
    ![Chat Model set to the PayPerQ model](/blog-images/using-astrbot-with-payperq/22-config-saved.png)
 
 ### 7. Check the provider and model
 
-Go back to **Providers**, select the `payperq` source, and click the plug icon (**Test model**) beside `payperq/mistralai/mistral-nemo` under **Configured Models**.
+Go back to **Providers**, select the `payperq` source, and click the plug icon (**Test model**) beside `payperq/moonshotai/kimi-k3.1-pro` under **Configured Models**.
 
-A green message appears: `Model payperq/mistralai/mistral-nemo test passed, latency … ms`.
+A green message appears: `Model payperq/moonshotai/kimi-k3.1-pro test passed, latency … ms`.
 
 ![Test model result](/blog-images/using-astrbot-with-payperq/23-test-model.png)
 

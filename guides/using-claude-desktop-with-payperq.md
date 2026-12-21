@@ -2,7 +2,7 @@
 title: Using Claude Desktop with PayPerQ
 slug: using-claude-desktop-with-payperq
 date: 2026-04-23
-updated: 2026-10-28
+updated: 2026-12-21
 image: /blog-images/using-claude-desktop-with-payperq/cover.jpg
 ogImage: /blog-images/using-claude-desktop-with-payperq/cover.jpg
 intro: Learn how to point Claude Desktop at PayPerQ using the built-in Third-Party Inference Gateway, so you can pay per use with crypto and avoid a Claude subscription.
@@ -109,13 +109,13 @@ Claude Desktop relaunches. Per Anthropic's docs, "the sign-in screen now offers 
 
 ### 8. Check the model list and pick a model
 
-Open the model picker in the message box. It lists the models Claude Desktop discovered from PayPerQ's model list at `https://api.ppq.ai/v1/models`, by their PayPerQ model ID. Look for `anthropic/claude-haiku-5.5` in the list.
+Open the model picker in the message box. It lists the models Claude Desktop discovered from PayPerQ's model list at `https://api.ppq.ai/v1/models`, by their PayPerQ model ID. Look for `anthropic/claude-sonnet-5.5` in the list.
 
 ![Model picker listing PayPerQ model IDs](/blog-images/using-claude-desktop-with-payperq/13-model-picker-ppq-models.png)
 
-Choose `anthropic/claude-haiku-5.5`.
+Choose `anthropic/claude-sonnet-5.5`.
 
-> **Note:** At the time of writing, `anthropic/claude-haiku-5.5` costs $0.1055 per 1M input tokens and $0.5275 per 1M output tokens. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** At the time of writing, `anthropic/claude-sonnet-5.5` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 The IDs above are examples; the full list is the [PayPerQ model catalog](https://api.ppq.ai/v1/models). Claude Desktop reads that catalog directly. Anthropic's docs say auto-discovery shows only models whose IDs are recognizably Claude. They also describe an optional **Model list** setting (below the Test connection panel, under **Models**) that replaces discovery with your own list. Its format is not the catalog's: each entry's `name` must be the exact model `id` the catalog returns.
 
@@ -160,7 +160,7 @@ If you also use Claude Code (the CLI / VS Code companion to Claude Desktop), the
 
 ## Tips for Best Results
 
-- **Feel free to experiment with other models, but fall back to Claude if they misbehave.** Claude Desktop's model discovery lists models with Claude IDs, such as `anthropic/claude-haiku-5.5`, `claude-sonnet-5.5` and `claude-opus-5.5`. Prices differ between them, so check the [catalog](https://api.ppq.ai/v1/models) first.
+- **Feel free to experiment with other models, but fall back to Claude if they misbehave.** Claude Desktop's model discovery lists models with Claude IDs, such as `anthropic/claude-sonnet-5.5`, `anthropic/claude-opus-5.5` and `anthropic/claude-haiku-5.5`. Prices differ between them, so check the [catalog](https://api.ppq.ai/v1/models) first.
 - **Monitor your usage.** [ppq.ai/account-activity](https://ppq.ai/account-activity) shows per-request spend so you can see exactly where your credits are going.
 - **Use Claude Code for coding tasks.** For in-repo coding work, pair Claude Desktop with Claude Code against the same PPQ key.
 

@@ -75,7 +75,7 @@ The PayPerQ test file says: pineapple-42
 3. **Set up your LLM。** 表单默认打开 **Basic** 标签页。点击 **Advanced** 标签页。
    ![已选中 Advanced 标签页的 Set up your LLM 界面](/blog-images/using-openhands-with-payperq/05-set-up-llm-advanced-empty.png)
 4. **Authentication。** 保持 **API key** 不变。
-5. **Custom Model。** 将文本替换为 `openai/upstage/solar-mini-4-5`。
+5. **Custom Model。** 将文本替换为 `openai/moonshotai/kimi-k3.1-pro`。
 6. **Base URL。** 输入 `https://api.ppq.ai/v1`。
 7. **API Key。** 粘贴 `<your PayPerQ API key>`。该字段显示的是圆点,而不是密钥。
    ![已填写 PayPerQ 模型、Base URL 和已遮蔽 API 密钥的 Advanced 标签页](/blog-images/using-openhands-with-payperq/06-set-up-llm-advanced-filled.png)
@@ -86,11 +86,11 @@ The PayPerQ test file says: pineapple-42
 
 ![Agent Canvas 主屏幕](/blog-images/using-openhands-with-payperq/08-home-screen.png)
 
-> **注意:** 模型 ID 由两部分组成。`openai/` 告诉 Agent Canvas 与兼容 OpenAI 的端点通信。`upstage/solar-mini-4-5` 是该模型在 PayPerQ 目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中的 `id`。
+> **注意:** 模型 ID 由两部分组成。`openai/` 告诉 Agent Canvas 与兼容 OpenAI 的端点通信。`moonshotai/kimi-k3.1-pro` 是该模型在 PayPerQ 目录 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) 中的 `id`。
 
-> **注意:** 在目录 JSON 中,`id` 字段是 `openai/` 之后的部分;请查看 `pricing` 和 `supported_parameters` 字段。`solar-mini-4-5` 只是一个示例;目录中任何在 `supported_parameters` 中列出 `tools` 的模型,都可以用同样的方式使用。
+> **注意:** 在目录 JSON 中,`id` 字段是 `openai/` 之后的部分;请查看 `pricing` 和 `supported_parameters` 字段。`kimi-k3.1-pro` 只是一个示例;目录中任何在 `supported_parameters` 中列出 `tools` 的模型,都可以用同样的方式使用。
 
-> **注意:** 在撰写本文时,`upstage/solar-mini-4-5` 的价格为每 100 万输入 token $0.01055,每 100 万输出 token $0.0422。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
+> **注意:** 在撰写本文时,`moonshotai/kimi-k3.1-pro` 的价格为每 100 万输入 token $2.11,每 100 万输出 token $10.55。当前价格请参见 [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models)。
 
 ### 6. 选择工作区
 
@@ -109,7 +109,7 @@ The PayPerQ test file says: pineapple-42
 
 ### 7. 检查当前模型
 
-点击消息框内的模型名称(`solar-mini-4-5`)。右侧会打开一个带有 **LLM PROFILE** 的菜单。其中必须列出 `solar-mini-4-5`,其下方显示 `openai/upstage/solar-mini-4-5`,并带有一个对勾标记。
+点击消息框内的模型名称(`kimi-k3.1-pro`)。右侧会打开一个带有 **LLM PROFILE** 的菜单。其中必须列出 `kimi-k3.1-pro`,其下方显示 `openai/moonshotai/kimi-k3.1-pro`,并带有一个对勾标记。
 
 ![列出 solar-mini-4-5 配置文件及 openai/upstage/solar-mini-4-5 的模型菜单](/blog-images/using-openhands-with-payperq/11-llm-profile-check.png)
 
@@ -139,9 +139,9 @@ Read the file hello.txt and tell me exactly what it says.
 
 **启动时提示端口 8000 已被占用。** 发生了什么:另一个程序正在使用该端口。解决方法:运行 `agent-canvas --port 3000` 并打开 `http://localhost:3000`。
 
-**对话在智能体回答之前失败,并出现身份验证或模型错误。** 发生了什么:LLM 配置文件发送的请求被 PayPerQ 或 Agent Canvas 拒绝。可能原因:API 密钥缺失或输入错误,模型 ID 不是以 `openai/` 开头,或者 Base URL 错误。解决方法:打开 **Agents**,在 `default` 配置文件上点击 **Edit**,点击 LLM 配置文件旁的铅笔图标,检查 **Custom Model**(`openai/upstage/solar-mini-4-5`)、**Base URL**(`https://api.ppq.ai/v1`)以及来自 [ppq.ai/api-docs](https://ppq.ai/api-docs) 的密钥。保存后开始新的对话。
+**对话在智能体回答之前失败,并出现身份验证或模型错误。** 发生了什么:LLM 配置文件发送的请求被 PayPerQ 或 Agent Canvas 拒绝。可能原因:API 密钥缺失或输入错误,模型 ID 不是以 `openai/` 开头,或者 Base URL 错误。解决方法:打开 **Agents**,在 `default` 配置文件上点击 **Edit**,点击 LLM 配置文件旁的铅笔图标,检查 **Custom Model**(`openai/moonshotai/kimi-k3.1-pro`)、**Base URL**(`https://api.ppq.ai/v1`)以及来自 [ppq.ai/api-docs](https://ppq.ai/api-docs) 的密钥。保存后开始新的对话。
 
-**`LLM Provider NOT provided`。** 发生了什么:模型名称不包含提供商信息。可能原因:**Custom Model** 缺少 `openai/` 前缀。解决方法:将其设置为 `openai/` 后跟 PayPerQ 模型 ID,例如 `openai/upstage/solar-mini-4-5`。
+**`LLM Provider NOT provided`。** 发生了什么:模型名称不包含提供商信息。可能原因:**Custom Model** 缺少 `openai/` 前缀。解决方法:将其设置为 `openai/` 后跟 PayPerQ 模型 ID,例如 `openai/moonshotai/kimi-k3.1-pro`。
 
 ## 遇到问题?
 

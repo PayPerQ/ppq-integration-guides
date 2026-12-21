@@ -2,6 +2,7 @@
 title: Using Codewhale with PayPerQ
 slug: using-codewhale-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-codewhale-with-payperq/cover.jpg
 ogImage: /blog-images/using-codewhale-with-payperq/cover.jpg
 intro: Run the Codewhale coding agent on pay-per-use PayPerQ models instead of a single provider subscription.
@@ -64,10 +65,10 @@ codewhale config set providers.openai.base_url https://api.ppq.ai/v1
 Run a command to set the model:
 
 ```bash
-codewhale config set default_text_model qwen/qwen3.7-flash
+codewhale config set default_text_model moonshotai/kimi-k3.1-pro
 ```
 
-> **Note:** `qwen/qwen3.7-flash` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. Check [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. Check [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices.
 
 > **Note:** this is one example model. The catalog at [https://api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) lists every model ID you can use in its `id` field; Codewhale takes that ID as the model name. Pick one whose `supported_parameters` include `tools`, because Codewhale's agent calls tools.
 
@@ -89,7 +90,7 @@ Run a command to see which source Codewhale uses for the key:
 codewhale auth status --provider openai
 ```
 
-You must see `route: https://api.ppq.ai/v1`, `model: qwen/qwen3.7-flash` and `active source: config`, followed by the last four characters of your key.
+You must see `route: https://api.ppq.ai/v1`, `model: moonshotai/kimi-k3.1-pro` and `active source: config`, followed by the last four characters of your key.
 
 ### 5. Start Codewhale and send a test prompt
 
@@ -103,13 +104,13 @@ When Codewhale starts, follow these steps in order:
 
 1. **Trust this workspace?** If Codewhale asks whether it should work with the instructions and files in the folder, press **1** (trust and continue).
    ![Codewhale asking to trust the workspace](/blog-images/using-codewhale-with-payperq/19-trust-workspace.png)
-2. The input box opens, and the footer under it reads `OpenAI-compatible · qwen/qwen3.7-flash`. Type this command in the input box and press Enter:
+2. The input box opens, and the footer under it reads `OpenAI-compatible · moonshotai/kimi-k3.1-pro`. Type this command in the input box and press Enter:
 
    ```text
    /status
    ```
 
-   The `Route:` line must read `openai · qwen/qwen3.7-flash`.
+   The `Route:` line must read `openai · moonshotai/kimi-k3.1-pro`.
 
    ![Codewhale /status showing the route](/blog-images/using-codewhale-with-payperq/21-status.png)
 3. Type this prompt in the input box and press Enter, replacing `calc.py` with a small file in your folder:

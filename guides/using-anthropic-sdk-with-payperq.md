@@ -2,6 +2,7 @@
 title: Using the Anthropic SDK with PayPerQ
 slug: using-anthropic-sdk-with-payperq
 date: 2026-12-15
+updated: 2026-12-21
 image: /blog-images/using-anthropic-sdk-with-payperq/cover.jpg
 ogImage: /blog-images/using-anthropic-sdk-with-payperq/cover.jpg
 intro: Point Anthropic's official Python or TypeScript SDK at PayPerQ with two settings and pay per request for Claude models, with no subscription.
@@ -80,7 +81,7 @@ client = Anthropic(
 )
 
 message = client.messages.create(
-    model="claude-haiku-5.5",
+    model="claude-sonnet-5.5",
     max_tokens=200,
     messages=[{"role": "user", "content": "Say hello in one short sentence."}],
 )
@@ -115,7 +116,7 @@ client = Anthropic(
 )
 
 with client.messages.stream(
-    model="claude-haiku-5.5",
+    model="claude-sonnet-5.5",
     max_tokens=300,
     messages=[{"role": "user", "content": "Count from 1 to 5, one number per line."}],
 ) as stream:
@@ -132,7 +133,7 @@ python stream.py
 
 The numbers 1 to 5 appear one line at a time as the model writes them.
 
-The setup is complete. To use another Claude model, replace `claude-haiku-5.5` with an ID from the [model list](https://ppq.ai/models), for example `claude-sonnet-5.5`. Your requests and their cost are listed on [ppq.ai/account-activity](https://ppq.ai/account-activity).
+The setup is complete. To use another Claude model, replace `claude-sonnet-5.5` with an ID from the [model list](https://ppq.ai/models), for example `claude-opus-5.5`. Your requests and their cost are listed on [ppq.ai/account-activity](https://ppq.ai/account-activity).
 
 ### Troubleshooting
 

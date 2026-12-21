@@ -2,6 +2,7 @@
 title: Using Open Code Review with PayPerQ
 slug: using-open-code-review-with-payperq
 date: 2026-11-17
+updated: 2026-12-21
 image: /blog-images/using-open-code-review-with-payperq/cover.jpg
 ogImage: /blog-images/using-open-code-review-with-payperq/cover.jpg
 intro: Run Open Code Review's AI code reviews on pay-per-use PayPerQ models instead of a separate provider subscription.
@@ -64,11 +65,11 @@ Answer the screens in order:
 6. **API Key.** Paste `<your PayPerQ API key>` and press Enter. The field shows asterisks.
    ![API key field showing asterisks](/blog-images/using-open-code-review-with-payperq/10-apikey-masked.png)
 7. **Auth Header.** Leave it empty (the default is `Authorization`) and press Enter.
-8. **Select a model.** The list has one entry, `Enter custom model name...`. Press Enter, type **qwen/qwen3.7-flash**, and press Enter again. The model now appears in the list above the custom entry: press **Up** to highlight it, then press Enter.
+8. **Select a model.** The list has one entry, `Enter custom model name...`. Press Enter, type **moonshotai/kimi-k3.1-pro**, and press Enter again. The model now appears in the list above the custom entry: press **Up** to highlight it, then press Enter.
    ![Model list with qwen/qwen3.7-flash highlighted](/blog-images/using-open-code-review-with-payperq/16-model-selected.png)
 9. **Enter API Key (payperq).** It shows a masked field and says the saved key is kept unless you type a new one. Press **Enter** to keep it.
 
-> **Note:** `qwen/qwen3.7-flash` costs $0.03165 per 1M input tokens and $0.13715 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices. The model name you type is the `id` field of a catalog entry.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices. The model name you type is the `id` field of a catalog entry.
 
 > **Note:** Open Code Review drives a review through tool calls, so its FAQ says the model must support native tool calling. In the PayPerQ catalog, those models list `tools` in `supported_parameters`.
 
@@ -76,7 +77,7 @@ Expected result: the setup tests the connection by itself and prints:
 
 ![Provider saved and connection tested](/blog-images/using-open-code-review-with-payperq/17-provider-saved-and-tested.png)
 
-The lines to look for are `Provider set to: payperq (custom)`, `Model: qwen/qwen3.7-flash`, `URL:    https://api.ppq.ai/v1`, `✓ Connection test successful` and `✓ Tool-call round trip verified`.
+The lines to look for are `Provider set to: payperq (custom)`, `Model: moonshotai/kimi-k3.1-pro`, `URL:    https://api.ppq.ai/v1`, `✓ Connection test successful` and `✓ Tool-call round trip verified`.
 
 > **Note:** the Open Code Review docs say custom providers need a non-empty `api_key` and have no environment-variable fallback. When several key sources exist, the docs say a static `api_key` always wins; otherwise `api_key_cmd` runs; only if neither is set does Open Code Review fall back to the provider's environment variable.
 

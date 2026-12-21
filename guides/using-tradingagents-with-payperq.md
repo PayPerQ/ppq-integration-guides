@@ -2,6 +2,7 @@
 title: Using TradingAgents with PayPerQ
 slug: using-tradingagents-with-payperq
 date: 2026-11-02
+updated: 2026-12-21
 image: /blog-images/using-tradingagents-with-payperq/cover.jpg
 ogImage: /blog-images/using-tradingagents-with-payperq/cover.jpg
 intro: Run the TradingAgents multi-agent trading research framework on pay-per-use PayPerQ models instead of a single provider subscription.
@@ -106,10 +107,10 @@ You land on Step 7, the model picker.
 
 Step 7 asks for two models. Both pickers show one entry, **Custom model ID**.
 
-1. **Quick-Thinking LLM Engine.** Press Enter on **Custom model ID**, type `openai/gpt-oss-120b` and press Enter.
-2. **Deep-Thinking LLM Engine.** Press Enter on **Custom model ID**, type `openai/gpt-oss-120b` and press Enter.
+1. **Quick-Thinking LLM Engine.** Press Enter on **Custom model ID**, type `moonshotai/kimi-k3.1-pro` and press Enter.
+2. **Deep-Thinking LLM Engine.** Press Enter on **Custom model ID**, type `moonshotai/kimi-k3.1-pro` and press Enter.
 
-> **Note:** `openai/gpt-oss-120b` costs $0.02743 per 1M input tokens and $0.100225 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model list; use a model ID from that catalog whose `supported_parameters` include `tools`, because the analysts call tools.
+> **Note:** `moonshotai/kimi-k3.1-pro` costs $2.11 per 1M input tokens and $10.55 per 1M output tokens at the time of writing. See [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models) for current prices and the full model list; use a model ID from that catalog whose `supported_parameters` include `tools`, because the analysts call tools.
 
 The analysis starts right after the second model ID.
 
@@ -134,7 +135,7 @@ The setup is complete. Check what the run cost on [ppq.ai/account-activity](http
 
 ### Troubleshooting
 
-**`OpenAIModelNotFoundError: Error code: 404 - No allowed providers are available for the selected model`** right after you enter the model IDs. What happened: PayPerQ could not route the request for the model you entered. Fix: start `tradingagents` again and enter `openai/gpt-oss-120b`, or another ID from [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
+**`OpenAIModelNotFoundError: Error code: 404 - No allowed providers are available for the selected model`** right after you enter the model IDs. What happened: PayPerQ could not route the request for the model you entered. Fix: start `tradingagents` again and enter `moonshotai/kimi-k3.1-pro`, or another ID from [api.ppq.ai/v1/models](https://api.ppq.ai/v1/models).
 
 ## Problems?
 
